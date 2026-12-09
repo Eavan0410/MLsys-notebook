@@ -163,14 +163,22 @@ batch 1 时一步 decode 基本就是读一遍权重：实测 22.9 ms，按 250 
 - L4 上的推理模型是随机权重，只用来计时；没有 CUDA Graphs 和 paged attention kernel，decode 会比 vLLM 这类真实引擎慢。
 - kernel 的数字只测了一次；AMP 只测了速度和显存，没有检查精度。
 
-## 代码
+## 代码与复现
 
 ```text
 microbench/   测量基础：CPU 点积、kernel 发射开销、主机与设备之间的数据传输
 kernels/      逐元素、GEMM、attention kernel（CUDA、cuBLAS、Triton）
-training/     训练步、分阶段计时、profiling、AMP、compile、优化器显存
-inference/    模型、量化、剪枝、KV cache、分页 cache、调度器、L4 基准测试和结果
+training/     训练步工具函数 + train_bench.py
+inference/    模型、量化、剪枝、KV cache、分页 cache、调度器、bench_l4.py
+results/      L4 上的原始结果（JSON）
 figures/      make_figures.py 和图
+```
+
+```bash
+pip install -r requirements.txt
+./run_gpu.sh --with-inference           # 复现本文所有 GPU 数字，L4 上约 20 分钟
+cd inference && python -m pytest -q     # 量化、KV cache、调度器的 CPU 测试
+cd figures && python make_figures.py
 ```
 
 ## 来源

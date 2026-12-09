@@ -6,7 +6,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 
 HERE = Path(__file__).parent
-L4_RESULTS = HERE.parent / "inference" / "results" / "l4_results.json"
+L4_RESULTS = HERE.parent / "results" / "l4_results.json"
 
 BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"
 TEXT, GRID = "#191919", "#666666"

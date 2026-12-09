@@ -36,10 +36,8 @@ int main(int argc, char **argv)
         for (long i = 0; i < n; ++i) checksum += z[i];
         bool correct = (checksum == 3.0 * (double)n);
 
-        printf("K=%d n=%ld time_ms=%.3f checksum=%.1f %s\n",
-               K, n, ms, checksum, correct ? "PASSED" : "FAILED");
-        printf("RESULT,program=q1_cpu,K=%d,n=%ld,time_ms=%.3f,checksum=%.1f,correct=%d\n",
-               K, n, ms, checksum, correct ? 1 : 0);
+        printf("{\"bench\": \"launch\", \"memory\": \"cpu\", \"K\": %d, \"ms\": %.3f, \"correct\": %s}\n",
+               K, ms, correct ? "true" : "false");
 
         free(x); free(y); free(z);
     }

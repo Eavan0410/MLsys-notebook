@@ -197,20 +197,21 @@ Code: [inference](inference) (with tests; `bench_l4.py` produces the numbers in 
   attention kernel decode is slower than in a real engine such as vLLM.
 - The kernel numbers come from single runs, and AMP was checked for speed and memory but not accuracy.
 
-## Code
+## Code and reproducing the numbers
 
 ```text
 microbench/   measurement basics: CPU dot products, kernel launch cost, host-device transfer
 kernels/      elementwise, GEMM and attention kernels (CUDA, cuBLAS, Triton)
-training/     training step, per-phase timing, profiling, AMP, compile, optimizer memory
-inference/    model, quantization, pruning, KV caches, paged cache, scheduler, L4 benchmark, results
+training/     training step helpers + train_bench.py
+inference/    model, quantization, pruning, KV caches, paged cache, scheduler, bench_l4.py
+results/      raw results from the L4 (JSON lines / JSON)
 figures/      make_figures.py and the plots
 ```
 
 ```bash
 pip install -r requirements.txt
-cd inference && python -m pytest -q      # CPU only
-cd inference && python bench_l4.py       # needs a GPU, ~10 min on an L4
+./run_gpu.sh --with-inference           # every GPU number in this README, ~20 min on an L4
+cd inference && python -m pytest -q     # CPU tests for quantization, KV caches, scheduler
 cd figures && python make_figures.py
 ```
 

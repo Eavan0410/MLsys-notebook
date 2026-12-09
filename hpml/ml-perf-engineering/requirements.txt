@@ -3,3 +3,5 @@ transformers==4.46.3
 numpy
 matplotlib
 pytest
+datasets
+triton

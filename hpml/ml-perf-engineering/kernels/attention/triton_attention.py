@@ -69,15 +69,18 @@ def my_attention(Q, K, V, scale, BM=64, BN=64):
 
 
 if __name__ == "__main__":
+    import json
+
     torch.manual_seed(0)
     N, d = 2048, 64
     scale = 1.0 / d ** 0.5
     Q, K, V = (torch.randn(N, d, device="cuda") for _ in range(3))
 
     ref = torch.softmax(Q @ K.T * scale, dim=1) @ V
-    out = my_attention(Q, K, V, scale)
-    print("max abs error:", (out - ref).abs().max().item())
+    err = (my_attention(Q, K, V, scale) - ref).abs().max().item()
 
     sdpa = lambda: torch.nn.functional.scaled_dot_product_attention(Q[None, None], K[None, None], V[None, None])
-    print(f"triton: {do_bench(lambda: my_attention(Q, K, V, scale)):.3f} ms")
-    print(f"sdpa:   {do_bench(sdpa):.3f} ms")
+    for name, fn in [("triton", lambda: my_attention(Q, K, V, scale)), ("sdpa", sdpa)]:
+        med, p10, p90 = do_bench(fn, quantiles=[0.5, 0.1, 0.9])
+        print(json.dumps({"bench": "attention_fp32", "variant": name, "N": N, "d": d, "median_ms": med,
+                          "p10_ms": p10, "p90_ms": p90, "max_abs_err": err if name == "triton" else None}))

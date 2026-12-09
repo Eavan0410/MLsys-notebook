@@ -1,13 +1,17 @@
 # Kernels
 
-The three kinds of op inside a transformer layer, written by hand in CUDA (and Triton).
-NVIDIA L4 (sm_89), nvcc 12.8, `-O3 -arch=sm_89`, timed with CUDA events.
+The three kinds of op inside a transformer layer, written by hand. Each file is a complete program:
+it builds the inputs, checks the result against a reference, and prints one JSON line per variant
+(median and p10–p90 over 20 runs after 3 warm-up runs, timed with CUDA events).
 
-| Folder | Op type | Files | Result |
-| --- | --- | --- | --- |
-| `elementwise` | memory bound | `vecadd_coalesced.cu` | grid-stride indexing, 72 → 220 GB/s |
-| `gemm` | compute side | `matmul_regblock.cu` | shared-memory tiles + 2×2 register blocking, 1.85× at 1024² |
-| `attention` | depends on N | `attn_naive.cu`, `attn_tiled.cu`, `attn_cublas.cu`, `triton_attention.py` | online-softmax tiling avoids the N×N matrix, 1.74× |
+| File | Op type | Variants |
+| --- | --- | --- |
+| `elementwise/vecadd.cu` | memory bound | strided vs coalesced index mapping |
+| `gemm/matmul.cu` | compute side | 16×16 shared-memory tiles, 2×2 register blocking, cuBLAS (256² to 4096²) |
+| `attention/attention.cu` | depends on N | naive (full N×N), tiled online softmax, cuBLAS GEMMs + softmax (fp64) |
+| `attention/triton_attention.py` | | the tiled version in Triton (fp32) vs PyTorch SDPA |
 
-The small headers these files include (`vecaddKernel.h`, `matmultKernel.h`, `common.h`) and the host
-drivers came with the course starter code and are not copied here. `triton_attention.py` runs on its own.
+```bash
+make            # from the project root, ARCH=sm_89 by default
+./build/matmul
+```

@@ -9,3 +9,4 @@ results/smoke.json
 *.out
 data/hf/
 .pytest_cache/
+build/
