@@ -11,12 +11,6 @@
 | --- | --- | --- |
 | [ml-perf-engineering](ml-perf-engineering) | 高性能机器学习（COMS 6998），2026 秋 | 以 Roofline 为主线的 ML 负载性能分析：训练剖析、CUDA 算子、LLM 推理显存 |
 
-## 笔记
-
-| 文件夹 | 课程 |
-| --- | --- |
-| [notes/hpml](notes/hpml) | 高性能机器学习：每周英文复习笔记 + 中文详解 |
-
 ## 目录结构
 
 ```text

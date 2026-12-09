@@ -8,3 +8,4 @@ results/smoke.json
 *.o
 *.out
 data/hf/
+.pytest_cache/
