@@ -210,7 +210,7 @@ figures/      make_figures.py and the plots
 
 ```bash
 pip install -r requirements.txt
-./run_gpu.sh                            # every GPU number in this README, ~40 min on an RTX 4090
+./run_all.sh                            # every number in this README, ~45 min on an RTX 4090 machine
 cd inference && python -m pytest -q     # CPU tests for quantization, KV caches, scheduler
 cd figures && python make_figures.py
 ```

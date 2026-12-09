@@ -5,3 +5,4 @@ triton
 numpy
 matplotlib
 pytest
+mkl-devel

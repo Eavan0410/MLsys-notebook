@@ -8,6 +8,6 @@ Small programs used to learn how to measure before measuring anything big.
 | `launch_and_transfer` | Vector add on the CPU and on the GPU with one launch per element, per 256 elements, or one launch in total; and explicit `cudaMemcpy` vs `cudaMallocManaged` page migration on first touch. |
 
 ```bash
-gcc -O3 -o dp1 cpu_dot_product/dp1.c && ./dp1 1000000 1000
-make && ./build/launch_transfer      # from the project root
+make cpu && python microbench/cpu_dot_product/run.py     # from the project root
+make && ./build/launch_transfer
 ```

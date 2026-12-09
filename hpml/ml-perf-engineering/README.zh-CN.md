@@ -176,7 +176,7 @@ figures/      make_figures.py 和图
 
 ```bash
 pip install -r requirements.txt
-./run_gpu.sh                            # 复现本文所有 GPU 数字，RTX 4090 上约 40 分钟
+./run_all.sh                            # 复现本文所有数字，RTX 4090 机器上约 45 分钟
 cd inference && python -m pytest -q     # 量化、KV cache、调度器的 CPU 测试
 cd figures && python make_figures.py
 ```

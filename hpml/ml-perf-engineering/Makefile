@@ -22,10 +22,24 @@ build/launch_transfer: microbench/launch_and_transfer/launch_transfer.cu kernels
 build/vecadd_cpu: microbench/launch_and_transfer/vecadd_cpu.cpp | build
 	g++ -O2 -o $@ $<
 
+# CPU dot products; dp3 needs MKL (pip install mkl-devel puts it under the python prefix)
+MKLROOT ?= $(shell python3 -c "import sys; print(sys.prefix)")
+cpu: build/dp1 build/dp2 build/dp3
+
+build/dp1: microbench/cpu_dot_product/dp1.c | build
+	gcc -O3 -Wall -o $@ $<
+
+build/dp2: microbench/cpu_dot_product/dp2.c | build
+	gcc -O3 -Wall -o $@ $<
+
+build/dp3: microbench/cpu_dot_product/dp3.c | build
+	gcc -O3 -Wall -I$(MKLROOT)/include -Wl,-rpath,$(MKLROOT)/lib -o $@ $< \
+		$(firstword $(wildcard $(MKLROOT)/lib/libmkl_rt.so) $(wildcard $(MKLROOT)/lib/libmkl_rt.so.*))
+
 build:
 	mkdir -p build
 
 clean:
 	rm -rf build
 
-.PHONY: all clean
+.PHONY: all cpu clean
