@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+*.trace.json
+traces/
+results/smoke.json
+*.o
+*.out
+data/hf/
