@@ -252,5 +252,4 @@ SGLang 参照不在 `run_all.sh` 里，因为它需要单独的环境：
 
 这个项目来自 High Performance Machine Learning（COMS 6998，哥伦比亚大学，2026 秋季，Dr. Kaoutar El Maghraoui）
 的四次作业。作业当时跑在 GCP L4 和 CPU 上。做这个仓库时，我把结果围绕同一个负载重新组织，把实验改写成独立的
-benchmark，在一台 RTX 4090 上重跑了全部内容，并加上了更大的模型、CUDA graph 优化和 Qwen3-14B 验证。课程的
-starter 文件（讲义、autograder、host driver）没有放进来。
+benchmark，在一台 RTX 4090 上重跑了全部内容，并加上了更大的模型、CUDA graph 优化和 Qwen3-14B 验证。
