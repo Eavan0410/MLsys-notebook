@@ -97,7 +97,17 @@ def main():
         # static cache + CUDA graphs through torch.compile
         try:
             model.generation_config.cache_implementation = "static"
-            model.forward = torch.compile(orig_forward, mode="reduce-overhead", fullgraph=True)
+            compiled = torch.compile(orig_forward, mode="reduce-overhead", fullgraph=True)
+
+            def graphed_forward(*a, **k):
+                # each replay writes its outputs into the same memory, but generate() still reads the
+                # previous step's logits afterwards, so start a new graph step and keep a copy of them
+                torch.compiler.cudagraph_mark_step_begin()
+                out = compiled(*a, **k)
+                out.logits = out.logits.clone()
+                return out
+
+            model.forward = graphed_forward
             t = time.perf_counter()
             for _ in range(3):  # compile + capture
                 model.generate(**inputs, max_new_tokens=args.new_tokens, min_new_tokens=args.new_tokens,
