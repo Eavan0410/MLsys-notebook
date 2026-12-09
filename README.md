@@ -2,19 +2,25 @@
 
 **English** | [中文](README.zh-CN.md)
 
-Technical write-ups that grew out of my coursework at Columbia (MS in AI), plus my course notes.
-Each project folder is self-contained: a report, the code, and the measurements behind it.
+Projects and notes from the ML and ML-systems courses I take or study on my own.
+Each course has its own folder. Inside it, every project is self-contained (report, code,
+measurements), and `notes/` holds my lecture notes.
 
-## Projects
+## Courses
 
-| Folder | Course | What it is |
+| Folder | Course | Projects |
 | --- | --- | --- |
-| [ml-perf-engineering](ml-perf-engineering) | High Performance Machine Learning (COMS 6998), Fall 2026 | Roofline-guided performance study of ML workloads: training profiling, CUDA kernels, LLM inference memory |
+| [hpml](hpml) | High Performance Machine Learning (COMS 6998), Columbia, Fall 2026 | [ml-perf-engineering](hpml/ml-perf-engineering): roofline-guided study of training, CUDA kernels and LLM inference |
+
+More courses will be added (Machine Learning, Quantum Machine Learning, Stanford CS336).
 
 ## Layout
 
 ```text
 MLsys-notebook/
-├── <project>/          # one folder per project
-└── notes/<course>/     # lecture notes
+├── <course>/
+│   ├── README.md        # course info + list of projects
+│   ├── <project>/       # one folder per project
+│   └── notes/           # lecture notes
+└── ...
 ```
