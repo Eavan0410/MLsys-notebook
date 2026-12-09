@@ -9,7 +9,7 @@
 
 | 文件夹 | 课程 | 项目 |
 | --- | --- | --- |
-| [hpml](hpml) | 高性能机器学习（COMS 6998），哥大，2026 秋 | [ml-perf-engineering](hpml/ml-perf-engineering)：以 Roofline 为主线的训练、CUDA 算子、LLM 推理性能分析 |
+| [hpml](hpml) | 高性能机器学习（COMS 6998），哥大，2026 秋 | [ml-perf-engineering](hpml/ml-perf-engineering)：一张 GPU 上 Transformer 的时间花在哪（算子 → 训练 → LLM 推理） |
 
 之后会陆续加入：机器学习、量子机器学习、Stanford CS336。
 

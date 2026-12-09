@@ -1,6 +1,6 @@
-# HW4 prefill/decode experiment on the L4
-# python run_l4.py          full run
-# python run_l4.py --smoke  small test, works on cpu
+# prefill vs decode on one GPU, read against a measured roofline
+# python bench_l4.py          full run
+# python bench_l4.py --smoke  small test, works on cpu
 import argparse
 import json
 import platform
@@ -13,11 +13,12 @@ import torch
 import torch.nn as nn
 from torch.profiler import ProfilerActivity, profile
 
-from model_gpu import ContiguousKVCache, TinyGPT
+from kv_cache import ContiguousKVCache
+from model import TinyGPT
 
 VOCAB = 40
 MODELS = {
-    # same as speed_model in HW4
+    # ~100M params
     "small": dict(d_model=1536, n_layers=4, n_heads=24, n_kv_heads=6, max_len=1024),
     # bigger model, ~1.4B params
     "large": dict(d_model=4096, n_layers=8, n_heads=32, n_kv_heads=8, max_len=1024),

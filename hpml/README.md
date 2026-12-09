@@ -4,4 +4,4 @@ COMS 6998, Columbia University, Fall 2026. Instructor: Dr. Kaoutar El Maghraoui.
 
 | Project | What it is |
 | --- | --- |
-| [ml-perf-engineering](ml-perf-engineering) | The four homeworks reorganized by bottleneck type: measurement, compute-bound training, bandwidth-bound CUDA kernels, bandwidth/capacity-bound LLM inference. All on one NVIDIA L4. |
+| [ml-perf-engineering](ml-perf-engineering) | Where the time goes: one transformer workload on an NVIDIA L4, from the ops inside a layer to a training step to LLM inference, read against a measured roofline. |

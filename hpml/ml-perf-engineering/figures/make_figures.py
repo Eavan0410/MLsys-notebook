@@ -6,7 +6,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 
 HERE = Path(__file__).parent
-L4_RESULTS = HERE.parent / "experiments" / "l4_inference" / "results" / "l4_results.json"
+L4_RESULTS = HERE.parent / "inference" / "results" / "l4_results.json"
 
 BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"
 TEXT, GRID = "#191919", "#666666"
@@ -30,7 +30,7 @@ def roofline():
     ax.annotate(f"L4 fp32 roof (measured)\nridge ≈ {ridge:.0f} FLOP/B", (ridge, L4_FP32 / 1e12), xytext=(-150, 14),
                 textcoords="offset points", color=GRID, fontsize=8)
 
-    # (label, FLOP/byte, achieved TFLOP/s) from HW3, fp32
+    # (label, FLOP/byte, achieved TFLOP/s) for the hand-written kernels, fp32
     kernels = [
         ("vector add, strided", 1 / 12, 72e9 / 12 / 1e12),
         ("vector add, coalesced", 1 / 12, 220e9 / 12 / 1e12),
@@ -40,7 +40,7 @@ def roofline():
     for label, x, y in kernels:
         ax.scatter(x, y, s=40, color=BLUE, edgecolor="white", linewidth=1.5, zorder=3)
         ax.annotate(label, (x, y), xytext=(6, -3), textcoords="offset points", fontsize=8, color=TEXT)
-    handles = [ax.scatter([], [], s=40, color=BLUE, label="CUDA kernels (HW3)")]
+    handles = [ax.scatter([], [], s=40, color=BLUE, label="hand-written CUDA kernels")]
 
     for r in RES["phases"]:
         if r["dtype"] != "fp32" or r["prompt"] != 128:
@@ -60,8 +60,8 @@ def roofline():
         else:
             ax.annotate(label, (r["flop_per_byte"], y), xytext=(6, -3), textcoords="offset points", fontsize=8,
                         color=TEXT)
-    handles.append(ax.scatter([], [], s=40, color=ORANGE, label="LLM 1.4B, prompt 128 (L4)"))
-    handles.append(ax.scatter([], [], s=40, color=AQUA, label="LLM 100M (L4), launch bound"))
+    handles.append(ax.scatter([], [], s=40, color=ORANGE, label="LLM 1.4B, prompt 128"))
+    handles.append(ax.scatter([], [], s=40, color=AQUA, label="LLM 100M, launch bound"))
 
     ax.set_xscale("log")
     ax.set_yscale("log")
@@ -75,7 +75,7 @@ def roofline():
 
 
 def training():
-    # HW2 C6/C7: DistilBERT, batch 32 x 256, median step time on the L4
+    # DistilBERT training step, batch 32 x 256, median step time on the L4
     labels = ["fp32", "torch.compile", "TF32 matmul", "AMP fp16"]
     ms = [299.6, 292.5, 164.8, 104.7]
     fig, ax = plt.subplots(figsize=(6, 2.8))
@@ -92,7 +92,7 @@ def training():
 
 
 def kv_memory():
-    # HW4 C5/C6: bytes held by KV cache for the same sequences
+    # bytes held by the KV cache for the same sequences
     groups = [
         ("3 seqs × 37 tokens", [("contiguous, max_len 128", 196_608), ("paged pool", 131_072),
                                 ("paged, occupied", 61_440), ("actual payload", 56_832)]),

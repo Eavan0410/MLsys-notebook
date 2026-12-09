@@ -10,7 +10,7 @@ measurements).
 
 | Folder | Course | Projects |
 | --- | --- | --- |
-| [hpml](hpml) | High Performance Machine Learning (COMS 6998), Columbia, Fall 2026 | [ml-perf-engineering](hpml/ml-perf-engineering): roofline-guided study of training, CUDA kernels and LLM inference |
+| [hpml](hpml) | High Performance Machine Learning (COMS 6998), Columbia, Fall 2026 | [ml-perf-engineering](hpml/ml-perf-engineering): where the time goes for a transformer on one GPU (kernels → training → LLM inference) |
 
 More courses will be added (Machine Learning, Quantum Machine Learning, Stanford CS336).
 

@@ -1,4 +1,4 @@
-# TinyGPT from HW4 (runs on CPU or GPU)
+# small GPT-style decoder with grouped-query attention (runs on CPU or GPU)
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
