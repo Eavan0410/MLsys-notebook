@@ -286,4 +286,3 @@ This project grew out of the four homework assignments of High Performance Machi
 Columbia, Fall 2026, Dr. Kaoutar El Maghraoui). The homeworks ran on a GCP L4 and on CPUs. For this repo I
 reorganized the results around one workload, rewrote the experiments as standalone benchmarks, re-ran
 everything on one RTX 4090 machine, and added the larger models, the CUDA graph fix and the Qwen3-14B check.
-Course starter files (handouts, autograders, host drivers) are not included.
