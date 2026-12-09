@@ -1,0 +1,1402 @@
+{
+ "environment": {
+  "python": "3.11.17",
+  "torch": "2.9.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA L4",
+  "driver": "580.178.04"
+ },
+ "models": {
+  "small": {
+   "config": {
+    "d_model": 1536,
+    "n_layers": 4,
+    "n_heads": 24,
+    "n_kv_heads": 6,
+    "max_len": 1024
+   },
+   "params": 100813824,
+   "linear_weights": 99151872
+  },
+  "large": {
+   "config": {
+    "d_model": 4096,
+    "n_layers": 8,
+    "n_heads": 32,
+    "n_kv_heads": 8,
+    "max_len": 1024
+   },
+   "params": 1413947392,
+   "linear_weights": 1409449984
+  }
+ },
+ "check": {
+  "max_abs_err": 1.7881393432617188e-06,
+  "passed": true,
+  "syncs_in_decode_step": []
+ },
+ "calibration": {
+  "fp32": {
+   "bandwidth": 249721913666.0767,
+   "peak": 12215493179782.08,
+   "ridge": 48.91638463141205,
+   "rows": [
+    {
+     "batch": 1,
+     "flop_per_byte": 0.4998779594825482,
+     "time": {
+      "median": 0.0010751999616622925,
+      "p10": 0.0010690560340881347,
+      "p90": 0.0010844160318374634,
+      "n": 10
+     },
+     "gflops": 124.83048064147549,
+     "gbps": 249.7219136660767
+    },
+    {
+     "batch": 2,
+     "flop_per_byte": 0.9995119570522206,
+     "time": {
+      "median": 0.0012462400197982787,
+      "p10": 0.001235967993736267,
+      "p90": 0.0012502720355987548,
+      "n": 10
+     },
+     "gflops": 215.39627337874288,
+     "gbps": 215.5014473403536
+    },
+    {
+     "batch": 4,
+     "flop_per_byte": 1.9980487804878049,
+     "time": {
+      "median": 0.0012666879892349243,
+      "p10": 0.0012503039836883544,
+      "p90": 0.0012759040594100951,
+      "n": 10
+     },
+     "gflops": 423.838322114563,
+     "gbps": 212.12611336300154
+    },
+    {
+     "batch": 8,
+     "flop_per_byte": 3.992202729044834,
+     "time": {
+      "median": 0.0012707840204238892,
+      "p10": 0.0012595200538635255,
+      "p90": 0.0012799999713897705,
+      "n": 10
+     },
+     "gflops": 844.9443860978337,
+     "gbps": 211.64866702548275
+    },
+    {
+     "batch": 16,
+     "flop_per_byte": 7.968871595330739,
+     "time": {
+      "median": 0.0012687360048294067,
+      "p10": 0.0012625600099563598,
+      "p90": 0.0012799999713897705,
+      "n": 10
+     },
+     "gflops": 1692.6166198686456,
+     "gbps": 212.40355044250092
+    },
+    {
+     "batch": 32,
+     "flop_per_byte": 15.875968992248062,
+     "time": {
+      "median": 0.0012851200103759766,
+      "p10": 0.001269760012626648,
+      "p90": 0.001287168025970459,
+      "n": 10
+     },
+     "gflops": 3342.074873414708,
+     "gbps": 210.51155208520376
+    },
+    {
+     "batch": 64,
+     "flop_per_byte": 31.50769230769231,
+     "time": {
+      "median": 0.0013158400058746339,
+      "p10": 0.00130457603931427,
+      "p90": 0.0013209600448608398,
+      "n": 10
+     },
+     "gflops": 6528.099581749913,
+     "gbps": 207.1906605535861
+    },
+    {
+     "batch": 128,
+     "flop_per_byte": 62.06060606060606,
+     "time": {
+      "median": 0.0022067201137542726,
+      "p10": 0.0015697920322418214,
+      "p90": 0.0022220799922943115,
+      "n": 10
+     },
+     "gflops": 7785.250642761418,
+     "gbps": 125.445933208558
+    },
+    {
+     "batch": 256,
+     "flop_per_byte": 120.47058823529412,
+     "time": {
+      "median": 0.0037007360458374025,
+      "p10": 0.0034856960773468016,
+      "p90": 0.004084735870361328,
+      "n": 10
+     },
+     "gflops": 9284.568783728288,
+     "gbps": 77.06917447430706
+    },
+    {
+     "batch": 512,
+     "flop_per_byte": 227.55555555555554,
+     "time": {
+      "median": 0.0061265921592712404,
+      "p10": 0.006110208034515381,
+      "p90": 0.006207488059997559,
+      "n": 10
+     },
+     "gflops": 11216.590716261126,
+     "gbps": 49.2916584210694
+    },
+    {
+     "batch": 1024,
+     "flop_per_byte": 409.6,
+     "time": {
+      "median": 0.01141759967803955,
+      "p10": 0.011398143768310547,
+      "p90": 0.011520000457763671,
+      "n": 10
+     },
+     "gflops": 12037.464734058607,
+     "gbps": 29.388341635885272
+    },
+    {
+     "batch": 2048,
+     "flop_per_byte": 682.6666666666666,
+     "time": {
+      "median": 0.022502399444580077,
+      "p10": 0.022012928009033202,
+      "p90": 0.022756351470947265,
+      "n": 10
+     },
+     "gflops": 12215.493179782081,
+     "gbps": 17.893788837571407
+    },
+    {
+     "batch": 4096,
+     "flop_per_byte": 1024.0,
+     "time": {
+      "median": 0.04675788879394531,
+      "p10": 0.04617830276489258,
+      "p90": 0.048263168334960936,
+      "n": 10
+     },
+     "gflops": 11757.49863965603,
+     "gbps": 11.481932265289092
+    }
+   ]
+  },
+  "bf16": {
+   "bandwidth": 269761314398.3338,
+   "peak": 70344722039003.83,
+   "ridge": 260.76653057499453,
+   "rows": [
+    {
+     "batch": 1,
+     "flop_per_byte": 0.9997559189650964,
+     "time": {
+      "median": 0.0004976640045642852,
+      "p10": 0.0004915199875831604,
+      "p90": 0.0005109760165214538,
+      "n": 10
+     },
+     "gflops": 269.69547077753856,
+     "gbps": 269.7613143983338
+    },
+    {
+     "batch": 2,
+     "flop_per_byte": 1.9990239141044412,
+     "time": {
+      "median": 0.000567296028137207,
+      "p10": 0.0005631999969482422,
+      "p90": 0.0005775359869003296,
+      "n": 10
+     },
+     "gflops": 473.1840920540974,
+     "gbps": 236.70756948702285
+    },
+    {
+     "batch": 4,
+     "flop_per_byte": 3.9960975609756098,
+     "time": {
+      "median": 0.0005704640150070191,
+      "p10": 0.0005631999969482422,
+      "p90": 0.0005888959765434265,
+      "n": 10
+     },
+     "gflops": 941.1126694702982,
+     "gbps": 235.50793120289444
+    },
+    {
+     "batch": 8,
+     "flop_per_byte": 7.984405458089668,
+     "time": {
+      "median": 0.0006184960007667541,
+      "p10": 0.0006123520135879517,
+      "p90": 0.0006256639957427978,
+      "n": 10
+     },
+     "gflops": 1736.0529779802525,
+     "gbps": 217.43046330660877
+    },
+    {
+     "batch": 16,
+     "flop_per_byte": 15.937743190661479,
+     "time": {
+      "median": 0.0006184960007667541,
+      "p10": 0.0006144000291824341,
+      "p90": 0.0006399999856948852,
+      "n": 10
+     },
+     "gflops": 3472.105955960505,
+     "gbps": 217.85430436568598
+    },
+    {
+     "batch": 32,
+     "flop_per_byte": 31.751937984496124,
+     "time": {
+      "median": 0.0006174719929695129,
+      "p10": 0.0006123520135879517,
+      "p90": 0.0006195200085639954,
+      "n": 10
+     },
+     "gflops": 6955.728105731364,
+     "gbps": 219.06467911116846
+    },
+    {
+     "batch": 64,
+     "flop_per_byte": 63.01538461538462,
+     "time": {
+      "median": 0.000634880006313324,
+      "p10": 0.0006297600269317627,
+      "p90": 0.0006420480012893677,
+      "n": 10
+     },
+     "gflops": 13530.012768681712,
+     "gbps": 214.7096752842557
+    },
+    {
+     "batch": 128,
+     "flop_per_byte": 124.12121212121212,
+     "time": {
+      "median": 0.000634880006313324,
+      "p10": 0.0006318079829216003,
+      "p90": 0.0006379520297050476,
+      "n": 10
+     },
+     "gflops": 27060.025537363425,
+     "gbps": 218.0129010578596
+    },
+    {
+     "batch": 256,
+     "flop_per_byte": 240.94117647058823,
+     "time": {
+      "median": 0.0006983680129051209,
+      "p10": 0.000694208025932312,
+      "p90": 0.0007086079716682434,
+      "n": 10
+     },
+     "gflops": 49200.046011654966,
+     "gbps": 204.19940971634142
+    },
+    {
+     "batch": 512,
+     "flop_per_byte": 455.1111111111111,
+     "time": {
+      "median": 0.0009768959879875184,
+      "p10": 0.0009738240242004395,
+      "p90": 0.0009799360036849977,
+      "n": 10
+     },
+     "gflops": 70344.72203900383,
+     "gbps": 154.566039636483
+    },
+    {
+     "batch": 1024,
+     "flop_per_byte": 819.2,
+     "time": {
+      "median": 0.0022896640300750734,
+      "p10": 0.0017346559762954712,
+      "p90": 0.002305023908615112,
+      "n": 10
+     },
+     "gflops": 60025.816742857976,
+     "gbps": 73.27370207868405
+    },
+    {
+     "batch": 2048,
+     "flop_per_byte": 1365.3333333333333,
+     "time": {
+      "median": 0.004733952045440673,
+      "p10": 0.0046561279296875,
+      "p90": 0.0047861762046813965,
+      "n": 10
+     },
+     "gflops": 58065.2073163137,
+     "gbps": 42.528228014878195
+    },
+    {
+     "batch": 4096,
+     "flop_per_byte": 2048.0,
+     "time": {
+      "median": 0.011034624099731445,
+      "p10": 0.010668031692504883,
+      "p90": 0.011043840408325196,
+      "n": 10
+     },
+     "gflops": 49820.982474734206,
+     "gbps": 24.32665159899131
+    }
+   ]
+  }
+ },
+ "phases": [
+  {
+   "model": "small",
+   "dtype": "fp32",
+   "prompt": 128,
+   "batch": 1,
+   "phase": "prefill",
+   "flop_per_byte": 64.0,
+   "time": {
+    "median": 0.0037847039699554445,
+    "p10": 0.003487744092941284,
+    "p90": 0.0038297600746154785,
+    "n": 10
+   },
+   "roofline_s": 0.002077925046367454,
+   "tokens_per_s": 33820.34658882631
+  },
+  {
+   "model": "small",
+   "dtype": "fp32",
+   "prompt": 128,
+   "batch": 1,
+   "phase": "decode",
+   "flop_per_byte": 0.5,
+   "time": {
+    "median": 0.003072000026702881,
+    "p10": 0.0030382080078125,
+    "p90": 0.0030996479988098144,
+    "n": 20
+   },
+   "roofline_s": 0.0015881965750524235,
+   "tokens_per_s": 325.5208305037943
+  },
+  {
+   "model": "small",
+   "dtype": "fp32",
+   "prompt": 128,
+   "batch": 8,
+   "phase": "prefill",
+   "flop_per_byte": 512.0,
+   "time": {
+    "median": 0.02535321617126465,
+    "p10": 0.0249354248046875,
+    "p90": 0.025611263275146484,
+    "n": 10
+   },
+   "roofline_s": 0.016623400370939633,
+   "tokens_per_s": 40389.353093616664
+  },
+  {
+   "model": "small",
+   "dtype": "fp32",
+   "prompt": 128,
+   "batch": 8,
+   "phase": "decode",
+   "flop_per_byte": 4.0,
+   "time": {
+    "median": 0.003597311973571777,
+    "p10": 0.0035327999591827394,
+    "p90": 0.003895296096801758,
+    "n": 20
+   },
+   "roofline_s": 0.0015881965750524235,
+   "tokens_per_s": 2223.8827376589156
+  },
+  {
+   "model": "small",
+   "dtype": "fp32",
+   "prompt": 128,
+   "batch": 32,
+   "phase": "prefill",
+   "flop_per_byte": 2048.0,
+   "time": {
+    "median": 0.1037475814819336,
+    "p10": 0.09923174285888672,
+    "p90": 0.1068584976196289,
+    "n": 10
+   },
+   "roofline_s": 0.06649360148375853,
+   "tokens_per_s": 39480.438401479936
+  },
+  {
+   "model": "small",
+   "dtype": "fp32",
+   "prompt": 128,
+   "batch": 32,
+   "phase": "decode",
+   "flop_per_byte": 16.0,
+   "time": {
+    "median": 0.005438464164733887,
+    "p10": 0.0052336640357971195,
+    "p90": 0.00601087999343872,
+    "n": 20
+   },
+   "roofline_s": 0.0015881965750524235,
+   "tokens_per_s": 5884.014131692971
+  },
+  {
+   "model": "small",
+   "dtype": "fp32",
+   "prompt": 512,
+   "batch": 1,
+   "phase": "prefill",
+   "flop_per_byte": 256.0,
+   "time": {
+    "median": 0.014569472312927247,
+    "p10": 0.01438003158569336,
+    "p90": 0.015553536415100098,
+    "n": 10
+   },
+   "roofline_s": 0.008311700185469817,
+   "tokens_per_s": 35141.97281844663
+  },
+  {
+   "model": "small",
+   "dtype": "fp32",
+   "prompt": 512,
+   "batch": 1,
+   "phase": "decode",
+   "flop_per_byte": 0.5,
+   "time": {
+    "median": 0.0030167040824890137,
+    "p10": 0.002994175910949707,
+    "p90": 0.0030760960578918458,
+    "n": 20
+   },
+   "roofline_s": 0.0015881965750524235,
+   "tokens_per_s": 331.4876012548512
+  },
+  {
+   "model": "small",
+   "dtype": "fp32",
+   "prompt": 512,
+   "batch": 8,
+   "phase": "prefill",
+   "flop_per_byte": 2048.0,
+   "time": {
+    "median": 0.10976461029052734,
+    "p10": 0.10395136260986328,
+    "p90": 0.11185868835449218,
+    "n": 10
+   },
+   "roofline_s": 0.06649360148375853,
+   "tokens_per_s": 37316.216849480166
+  },
+  {
+   "model": "small",
+   "dtype": "fp32",
+   "prompt": 512,
+   "batch": 8,
+   "phase": "decode",
+   "flop_per_byte": 4.0,
+   "time": {
+    "median": 0.005134335994720459,
+    "p10": 0.004908031940460205,
+    "p90": 0.005635072231292724,
+    "n": 20
+   },
+   "roofline_s": 0.0015881965750524235,
+   "tokens_per_s": 1558.137217397975
+  },
+  {
+   "model": "small",
+   "dtype": "fp32",
+   "prompt": 512,
+   "batch": 32,
+   "phase": "prefill",
+   "flop_per_byte": 8192.0,
+   "time": {
+    "median": 0.40532684326171875,
+    "p10": 0.40201422119140623,
+    "p90": 0.40992462158203125,
+    "n": 10
+   },
+   "roofline_s": 0.26597440593503413,
+   "tokens_per_s": 40421.699851299716
+  },
+  {
+   "model": "small",
+   "dtype": "fp32",
+   "prompt": 512,
+   "batch": 32,
+   "phase": "decode",
+   "flop_per_byte": 16.0,
+   "time": {
+    "median": 0.01294438362121582,
+    "p10": 0.012908543586730957,
+    "p90": 0.013175807952880859,
+    "n": 20
+   },
+   "roofline_s": 0.0015881965750524235,
+   "tokens_per_s": 2472.1146202397817
+  },
+  {
+   "model": "small",
+   "dtype": "bf16",
+   "prompt": 128,
+   "batch": 1,
+   "phase": "prefill",
+   "flop_per_byte": 128.0,
+   "time": {
+    "median": 0.0031894400119781494,
+    "p10": 0.0031216959953308107,
+    "p90": 0.0032311999797821045,
+    "n": 10
+   },
+   "roofline_s": 0.0007351081619775235,
+   "tokens_per_s": 40132.43689151941
+  },
+  {
+   "model": "small",
+   "dtype": "bf16",
+   "prompt": 128,
+   "batch": 1,
+   "phase": "decode",
+   "flop_per_byte": 1.0,
+   "time": {
+    "median": 0.003333983898162842,
+    "p10": 0.003294559955596924,
+    "p90": 0.0034226560592651367,
+    "n": 20
+   },
+   "roofline_s": 0.0007351081619775235,
+   "tokens_per_s": 299.9414605904485
+  },
+  {
+   "model": "small",
+   "dtype": "bf16",
+   "prompt": 128,
+   "batch": 8,
+   "phase": "prefill",
+   "flop_per_byte": 1024.0,
+   "time": {
+    "median": 0.004658400058746338,
+    "p10": 0.004230048179626465,
+    "p90": 0.005011519908905029,
+    "n": 10
+   },
+   "roofline_s": 0.0028866847145036447,
+   "tokens_per_s": 219817.9604770951
+  },
+  {
+   "model": "small",
+   "dtype": "bf16",
+   "prompt": 128,
+   "batch": 8,
+   "phase": "decode",
+   "flop_per_byte": 8.0,
+   "time": {
+    "median": 0.0034929919242858887,
+    "p10": 0.003471776008605957,
+    "p90": 0.003537791967391968,
+    "n": 20
+   },
+   "roofline_s": 0.0007351081619775235,
+   "tokens_per_s": 2290.3001705724037
+  },
+  {
+   "model": "small",
+   "dtype": "bf16",
+   "prompt": 128,
+   "batch": 32,
+   "phase": "prefill",
+   "flop_per_byte": 4096.0,
+   "time": {
+    "median": 0.019023008346557617,
+    "p10": 0.018802879333496093,
+    "p90": 0.019069440841674806,
+    "n": 10
+   },
+   "roofline_s": 0.011546738858014579,
+   "tokens_per_s": 215318.20442801877
+  },
+  {
+   "model": "small",
+   "dtype": "bf16",
+   "prompt": 128,
+   "batch": 32,
+   "phase": "decode",
+   "flop_per_byte": 32.0,
+   "time": {
+    "median": 0.003553600072860718,
+    "p10": 0.003523072004318237,
+    "p90": 0.003577536106109619,
+    "n": 20
+   },
+   "roofline_s": 0.0007351081619775235,
+   "tokens_per_s": 9004.952539366472
+  },
+  {
+   "model": "small",
+   "dtype": "bf16",
+   "prompt": 512,
+   "batch": 1,
+   "phase": "prefill",
+   "flop_per_byte": 512.0,
+   "time": {
+    "median": 0.003204864025115967,
+    "p10": 0.0031859519481658937,
+    "p90": 0.0032172799110412598,
+    "n": 10
+   },
+   "roofline_s": 0.0014433423572518223,
+   "tokens_per_s": 159757.1678509741
+  },
+  {
+   "model": "small",
+   "dtype": "bf16",
+   "prompt": 512,
+   "batch": 1,
+   "phase": "decode",
+   "flop_per_byte": 1.0,
+   "time": {
+    "median": 0.003341408014297485,
+    "p10": 0.0033102400302886963,
+    "p90": 0.0033809919357299803,
+    "n": 20
+   },
+   "roofline_s": 0.0007351081619775235,
+   "tokens_per_s": 299.27503487186226
+  },
+  {
+   "model": "small",
+   "dtype": "bf16",
+   "prompt": 512,
+   "batch": 8,
+   "phase": "prefill",
+   "flop_per_byte": 4096.0,
+   "time": {
+    "median": 0.020513664245605467,
+    "p10": 0.02006166458129883,
+    "p90": 0.021215295791625975,
+    "n": 10
+   },
+   "roofline_s": 0.011546738858014579,
+   "tokens_per_s": 199671.7871053907
+  },
+  {
+   "model": "small",
+   "dtype": "bf16",
+   "prompt": 512,
+   "batch": 8,
+   "phase": "decode",
+   "flop_per_byte": 8.0,
+   "time": {
+    "median": 0.0035722239017486573,
+    "p10": 0.0035346240997314454,
+    "p90": 0.0036056640148162842,
+    "n": 20
+   },
+   "roofline_s": 0.0007351081619775235,
+   "tokens_per_s": 2239.5012798844664
+  },
+  {
+   "model": "small",
+   "dtype": "bf16",
+   "prompt": 512,
+   "batch": 32,
+   "phase": "prefill",
+   "flop_per_byte": 16384.0,
+   "time": {
+    "median": 0.08424297332763672,
+    "p10": 0.08112831878662109,
+    "p90": 0.08662694549560547,
+    "n": 10
+   },
+   "roofline_s": 0.046186955432058314,
+   "tokens_per_s": 194485.06329755898
+  },
+  {
+   "model": "small",
+   "dtype": "bf16",
+   "prompt": 512,
+   "batch": 32,
+   "phase": "decode",
+   "flop_per_byte": 32.0,
+   "time": {
+    "median": 0.006844607830047608,
+    "p10": 0.006613120079040528,
+    "p90": 0.007009151935577392,
+    "n": 20
+   },
+   "roofline_s": 0.0007351081619775235,
+   "tokens_per_s": 4675.213072036214
+  },
+  {
+   "model": "large",
+   "dtype": "fp32",
+   "prompt": 128,
+   "batch": 1,
+   "phase": "prefill",
+   "flop_per_byte": 64.0,
+   "time": {
+    "median": 0.054770526885986326,
+    "p10": 0.05454937744140625,
+    "p90": 0.055088993072509765,
+    "n": 10
+   },
+   "roofline_s": 0.0295378328646766,
+   "tokens_per_s": 2337.023345903767
+  },
+  {
+   "model": "large",
+   "dtype": "fp32",
+   "prompt": 128,
+   "batch": 1,
+   "phase": "decode",
+   "flop_per_byte": 0.5,
+   "time": {
+    "median": 0.022911935806274413,
+    "p10": 0.022843040466308594,
+    "p90": 0.023032320022583007,
+    "n": 20
+   },
+   "roofline_s": 0.022576312399795066,
+   "tokens_per_s": 43.64537368013011
+  },
+  {
+   "model": "large",
+   "dtype": "fp32",
+   "prompt": 128,
+   "batch": 8,
+   "phase": "prefill",
+   "flop_per_byte": 512.0,
+   "time": {
+    "median": 0.3208215026855469,
+    "p10": 0.3149209289550781,
+    "p90": 0.32221661376953126,
+    "n": 10
+   },
+   "roofline_s": 0.2363026629174128,
+   "tokens_per_s": 3191.8060087252734
+  },
+  {
+   "model": "large",
+   "dtype": "fp32",
+   "prompt": 128,
+   "batch": 8,
+   "phase": "decode",
+   "flop_per_byte": 4.0,
+   "time": {
+    "median": 0.029441055297851564,
+    "p10": 0.02938604736328125,
+    "p90": 0.02952828788757324,
+    "n": 20
+   },
+   "roofline_s": 0.022576312399795066,
+   "tokens_per_s": 271.7293901004898
+  },
+  {
+   "model": "large",
+   "dtype": "fp32",
+   "prompt": 128,
+   "batch": 32,
+   "phase": "prefill",
+   "flop_per_byte": 2048.0,
+   "time": {
+    "median": 1.285236572265625,
+    "p10": 1.2790714111328125,
+    "p90": 1.299874267578125,
+    "n": 10
+   },
+   "roofline_s": 0.9452106516696512,
+   "tokens_per_s": 3186.961909105605
+  },
+  {
+   "model": "large",
+   "dtype": "fp32",
+   "prompt": 128,
+   "batch": 32,
+   "phase": "decode",
+   "flop_per_byte": 16.0,
+   "time": {
+    "median": 0.04326448059082031,
+    "p10": 0.04296835327148438,
+    "p90": 0.043700927734375,
+    "n": 20
+   },
+   "roofline_s": 0.022576312399795066,
+   "tokens_per_s": 739.6367542845212
+  },
+  {
+   "model": "large",
+   "dtype": "fp32",
+   "prompt": 512,
+   "batch": 1,
+   "phase": "prefill",
+   "flop_per_byte": 256.0,
+   "time": {
+    "median": 0.18052508544921875,
+    "p10": 0.17916680908203125,
+    "p90": 0.18211334228515624,
+    "n": 10
+   },
+   "roofline_s": 0.1181513314587064,
+   "tokens_per_s": 2836.1709328425954
+  },
+  {
+   "model": "large",
+   "dtype": "fp32",
+   "prompt": 512,
+   "batch": 1,
+   "phase": "decode",
+   "flop_per_byte": 0.5,
+   "time": {
+    "median": 0.02370707130432129,
+    "p10": 0.023671199798583984,
+    "p90": 0.023790815353393554,
+    "n": 20
+   },
+   "roofline_s": 0.022576312399795066,
+   "tokens_per_s": 42.18150724580313
+  },
+  {
+   "model": "large",
+   "dtype": "fp32",
+   "prompt": 512,
+   "batch": 8,
+   "phase": "prefill",
+   "flop_per_byte": 2048.0,
+   "time": {
+    "median": 1.3382406005859375,
+    "p10": 1.3306505126953125,
+    "p90": 1.3407125244140625,
+    "n": 10
+   },
+   "roofline_s": 0.9452106516696512,
+   "tokens_per_s": 3060.7351160969115
+  },
+  {
+   "model": "large",
+   "dtype": "fp32",
+   "prompt": 512,
+   "batch": 8,
+   "phase": "decode",
+   "flop_per_byte": 4.0,
+   "time": {
+    "median": 0.039989246368408206,
+    "p10": 0.03974185562133789,
+    "p90": 0.04005212783813476,
+    "n": 20
+   },
+   "roofline_s": 0.022576312399795066,
+   "tokens_per_s": 200.0537826169202
+  },
+  {
+   "model": "large",
+   "dtype": "fp32",
+   "prompt": 512,
+   "batch": 32,
+   "phase": "prefill",
+   "flop_per_byte": 8192.0,
+   "time": {
+    "median": 5.16580029296875,
+    "p10": 5.1403232421875,
+    "p90": 5.18168017578125,
+    "n": 10
+   },
+   "roofline_s": 3.780842606678605,
+   "tokens_per_s": 3171.6286094722855
+  },
+  {
+   "model": "large",
+   "dtype": "fp32",
+   "prompt": 512,
+   "batch": 32,
+   "phase": "decode",
+   "flop_per_byte": 16.0,
+   "time": {
+    "median": 0.08110659027099609,
+    "p10": 0.08038652801513672,
+    "p90": 0.08170240020751954,
+    "n": 20
+   },
+   "roofline_s": 0.022576312399795066,
+   "tokens_per_s": 394.54253832001217
+  },
+  {
+   "model": "large",
+   "dtype": "bf16",
+   "prompt": 128,
+   "batch": 1,
+   "phase": "prefill",
+   "flop_per_byte": 128.0,
+   "time": {
+    "median": 0.014737248420715332,
+    "p10": 0.014666208267211914,
+    "p90": 0.014773632049560547,
+    "n": 10
+   },
+   "roofline_s": 0.01044960792205204,
+   "tokens_per_s": 8685.474814964611
+  },
+  {
+   "model": "large",
+   "dtype": "bf16",
+   "prompt": 128,
+   "batch": 1,
+   "phase": "decode",
+   "flop_per_byte": 1.0,
+   "time": {
+    "median": 0.012160703659057618,
+    "p10": 0.012104640007019043,
+    "p90": 0.012187552452087403,
+    "n": 20
+   },
+   "roofline_s": 0.01044960792205204,
+   "tokens_per_s": 82.23208360604801
+  },
+  {
+   "model": "large",
+   "dtype": "bf16",
+   "prompt": 128,
+   "batch": 8,
+   "phase": "prefill",
+   "flop_per_byte": 1024.0,
+   "time": {
+    "median": 0.06171459197998047,
+    "p10": 0.05712524795532226,
+    "p90": 0.0625024642944336,
+    "n": 10
+   },
+   "roofline_s": 0.041034401495417115,
+   "tokens_per_s": 16592.51024996121
+  },
+  {
+   "model": "large",
+   "dtype": "bf16",
+   "prompt": 128,
+   "batch": 8,
+   "phase": "decode",
+   "flop_per_byte": 8.0,
+   "time": {
+    "median": 0.014138879776000977,
+    "p10": 0.014094783782958984,
+    "p90": 0.014336319923400878,
+    "n": 20
+   },
+   "roofline_s": 0.01044960792205204,
+   "tokens_per_s": 565.8156888482088
+  },
+  {
+   "model": "large",
+   "dtype": "bf16",
+   "prompt": 128,
+   "batch": 32,
+   "phase": "prefill",
+   "flop_per_byte": 4096.0,
+   "time": {
+    "median": 0.2260433349609375,
+    "p10": 0.21870758056640624,
+    "p90": 0.2355688018798828,
+    "n": 10
+   },
+   "roofline_s": 0.16413760598166846,
+   "tokens_per_s": 18120.419258138394
+  },
+  {
+   "model": "large",
+   "dtype": "bf16",
+   "prompt": 128,
+   "batch": 32,
+   "phase": "decode",
+   "flop_per_byte": 32.0,
+   "time": {
+    "median": 0.019665855407714844,
+    "p10": 0.019573856353759765,
+    "p90": 0.01973574447631836,
+    "n": 20
+   },
+   "roofline_s": 0.01044960792205204,
+   "tokens_per_s": 1627.1857662213115
+  },
+  {
+   "model": "large",
+   "dtype": "bf16",
+   "prompt": 512,
+   "batch": 1,
+   "phase": "prefill",
+   "flop_per_byte": 512.0,
+   "time": {
+    "median": 0.03679545593261719,
+    "p10": 0.03560019302368164,
+    "p90": 0.03797900772094726,
+    "n": 10
+   },
+   "roofline_s": 0.020517200747708558,
+   "tokens_per_s": 13914.761674311518
+  },
+  {
+   "model": "large",
+   "dtype": "bf16",
+   "prompt": 512,
+   "batch": 1,
+   "phase": "decode",
+   "flop_per_byte": 1.0,
+   "time": {
+    "median": 0.012531999588012696,
+    "p10": 0.012493056297302246,
+    "p90": 0.012752960205078125,
+    "n": 20
+   },
+   "roofline_s": 0.01044960792205204,
+   "tokens_per_s": 79.79572557252041
+  },
+  {
+   "model": "large",
+   "dtype": "bf16",
+   "prompt": 512,
+   "batch": 8,
+   "phase": "prefill",
+   "flop_per_byte": 4096.0,
+   "time": {
+    "median": 0.23477261352539064,
+    "p10": 0.22946067810058593,
+    "p90": 0.23897120666503907,
+    "n": 10
+   },
+   "roofline_s": 0.16413760598166846,
+   "tokens_per_s": 17446.6686658792
+  },
+  {
+   "model": "large",
+   "dtype": "bf16",
+   "prompt": 512,
+   "batch": 8,
+   "phase": "decode",
+   "flop_per_byte": 8.0,
+   "time": {
+    "median": 0.01811507225036621,
+    "p10": 0.01803487968444824,
+    "p90": 0.018204896926879884,
+    "n": 20
+   },
+   "roofline_s": 0.01044960792205204,
+   "tokens_per_s": 441.62120301994787
+  },
+  {
+   "model": "large",
+   "dtype": "bf16",
+   "prompt": 512,
+   "batch": 32,
+   "phase": "prefill",
+   "flop_per_byte": 16384.0,
+   "time": {
+    "median": 0.9526739501953125,
+    "p10": 0.9434281616210938,
+    "p90": 0.9595616455078125,
+    "n": 10
+   },
+   "roofline_s": 0.6565504239266738,
+   "tokens_per_s": 17197.909102732403
+  },
+  {
+   "model": "large",
+   "dtype": "bf16",
+   "prompt": 512,
+   "batch": 32,
+   "phase": "decode",
+   "flop_per_byte": 32.0,
+   "time": {
+    "median": 0.0398317756652832,
+    "p10": 0.03970809555053711,
+    "p90": 0.03992668914794922,
+    "n": 20
+   },
+   "roofline_s": 0.01044960792205204,
+   "tokens_per_s": 803.3786961672095
+  }
+ ],
+ "profile": [
+  {
+   "wall_ms": 28.90089699999976,
+   "kernel_ms": 18.416488,
+   "n_kernels": 107,
+   "gpu_busy": 0.6372289413716175,
+   "top_ops_ms": [
+    [
+     "aten::mm",
+     16.771298
+    ],
+    [
+     "ampere_sgemm_128x64_tn",
+     16.717475000000007
+    ],
+    [
+     "aten::_efficient_attention_forward",
+     0.5078419999999951
+    ],
+    [
+     "fmha_cutlassF_f32_aligned_64x64_rf_sm80(PyTorchMemEffAttention::AttentionKernel<float, cutlass::arch::Sm80, true, 64, 64, 64, true, true>::Params)",
+     0.5078419999999951
+    ],
+    [
+     "aten::gelu",
+     0.42454500000000006
+    ]
+   ],
+   "model": "small",
+   "dtype": "fp32",
+   "phase": "prefill",
+   "prompt": 128,
+   "batch": 8
+  },
+  {
+   "wall_ms": 7.095988000003217,
+   "kernel_ms": 2.831552000000001,
+   "n_kernels": 122,
+   "gpu_busy": 0.39903562407359167,
+   "top_ops_ms": [
+    [
+     "aten::mm",
+     2.249819999999998
+    ],
+    [
+     "ampere_sgemm_64x32_sliced1x4_tn",
+     2.0643810000000005
+    ],
+    [
+     "aten::_efficient_attention_forward",
+     0.31206500000000004
+    ],
+    [
+     "fmha_cutlassF_f32_aligned_64x64_rf_sm80(PyTorchMemEffAttention::AttentionKernel<float, cutlass::arch::Sm80, true, 64, 64, 64, true, true>::Params)",
+     0.31206500000000004
+    ],
+    [
+     "ampere_sgemm_32x32_sliced1x4_tn",
+     0.12214399999999954
+    ]
+   ],
+   "model": "small",
+   "dtype": "fp32",
+   "phase": "decode",
+   "prompt": 128,
+   "batch": 8
+  },
+  {
+   "wall_ms": 5.835177999983898,
+   "kernel_ms": 3.9232630000000004,
+   "n_kernels": 86,
+   "gpu_busy": 0.6723467561762171,
+   "top_ops_ms": [
+    [
+     "aten::mm",
+     3.0988190000000024
+    ],
+    [
+     "ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_32x1_tn",
+     2.3123209999999994
+    ],
+    [
+     "ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn",
+     0.5915859999999998
+    ],
+    [
+     "aten::gelu",
+     0.2685420000000004
+    ],
+    [
+     "void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#4}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul> >(int, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#4}::operator()() const::{lambda(c10::BFloat16)#1}, std::array<char*, 2ul>)",
+     0.2685420000000004
+    ]
+   ],
+   "model": "small",
+   "dtype": "bf16",
+   "phase": "prefill",
+   "prompt": 128,
+   "batch": 8
+  },
+  {
+   "wall_ms": 6.503596000015932,
+   "kernel_ms": 1.335177000000001,
+   "n_kernels": 106,
+   "gpu_busy": 0.20529826883415422,
+   "top_ops_ms": [
+    [
+     "aten::mm",
+     0.9861789999999998
+    ],
+    [
+     "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params)",
+     0.645921000000001
+    ],
+    [
+     "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x1_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x1_tn_align8::Params)",
+     0.3279379999999997
+    ],
+    [
+     "aten::cat",
+     0.08982399999999825
+    ],
+    [
+     "void at::native::(anonymous namespace)::CatArrayBatchedCopy<at::native::(anonymous namespace)::OpaqueType<2u>, unsigned int, 4, 64, 64>(at::native::(anonymous namespace)::OpaqueType<2u>*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<2u>, unsigned int, 64, 64>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+     0.08982399999999825
+    ]
+   ],
+   "model": "small",
+   "dtype": "bf16",
+   "phase": "decode",
+   "prompt": 128,
+   "batch": 8
+  },
+  {
+   "wall_ms": 331.59714499998927,
+   "kernel_ms": 323.4368909999999,
+   "n_kernels": 187,
+   "gpu_busy": 0.975391060740316,
+   "top_ops_ms": [
+    [
+     "aten::mm",
+     313.0607999999998
+    ],
+    [
+     "ampere_sgemm_128x128_tn",
+     242.34688
+    ],
+    [
+     "ampere_sgemm_128x64_tn",
+     70.56271900000002
+    ],
+    [
+     "aten::gelu",
+     3.661705000000027
+    ],
+    [
+     "void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::GeluType)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>)",
+     3.661705000000027
+    ]
+   ],
+   "model": "large",
+   "dtype": "fp32",
+   "phase": "prefill",
+   "prompt": 128,
+   "batch": 8
+  },
+  {
+   "wall_ms": 30.813349999959883,
+   "kernel_ms": 27.796116000000026,
+   "n_kernels": 211,
+   "gpu_busy": 0.9020802996115714,
+   "top_ops_ms": [
+    [
+     "aten::mm",
+     25.10628100000001
+    ],
+    [
+     "ampere_sgemm_64x32_sliced1x4_tn",
+     20.113467
+    ],
+    [
+     "void gemmSN_TN_kernel<float, 128, 16, 2, 4, 8, 9, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float> >(cublasGemmSmallNParams<cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float>)",
+     4.909196
+    ],
+    [
+     "aten::_efficient_attention_forward",
+     1.548582000000004
+    ],
+    [
+     "fmha_cutlassF_f32_aligned_64x128_rf_sm80(PyTorchMemEffAttention::AttentionKernel<float, cutlass::arch::Sm80, true, 64, 128, 128, true, true>::Params)",
+     1.548582000000004
+    ]
+   ],
+   "model": "large",
+   "dtype": "fp32",
+   "phase": "decode",
+   "prompt": 128,
+   "batch": 8
+  },
+  {
+   "wall_ms": 60.47846999996409,
+   "kernel_ms": 56.94930999999998,
+   "n_kernels": 184,
+   "gpu_busy": 0.9416460105560507,
+   "top_ops_ms": [
+    [
+     "aten::mm",
+     52.33742599999998
+    ],
+    [
+     "ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn",
+     20.338219999999993
+    ],
+    [
+     "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)",
+     19.559978999999984
+    ],
+    [
+     "ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_32x1_tn",
+     12.357531000000007
+    ],
+    [
+     "aten::gelu",
+     1.3515229999999991
+    ]
+   ],
+   "model": "large",
+   "dtype": "bf16",
+   "phase": "prefill",
+   "prompt": 128,
+   "batch": 8
+  },
+  {
+   "wall_ms": 16.129481999996642,
+   "kernel_ms": 13.149210999999998,
+   "n_kernels": 192,
+   "gpu_busy": 0.8152283501728533,
+   "top_ops_ms": [
+    [
+     "aten::mm",
+     11.889204999999995
+    ],
+    [
+     "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params)",
+     11.837682999999997
+    ],
+    [
+     "aten::_efficient_attention_forward",
+     0.45280099999999945
+    ],
+    [
+     "fmha_cutlassF_bf16_aligned_64x128_rf_sm80(PyTorchMemEffAttention::AttentionKernel<cutlass::bfloat16_t, cutlass::arch::Sm80, true, 64, 128, 128, true, true>::Params)",
+     0.45280099999999945
+    ],
+    [
+     "aten::copy_",
+     0.2931190000000011
+    ]
+   ],
+   "model": "large",
+   "dtype": "bf16",
+   "phase": "decode",
+   "prompt": 128,
+   "batch": 8
+  }
+ ]
+}
