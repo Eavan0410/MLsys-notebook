@@ -106,9 +106,12 @@ Code: [training](training).
 
 ## 4. Inference
 
-The same weights behave very differently in inference, because the number of tokens that share each
-weight changes. I used a GPT-style decoder with grouped-query attention at two sizes: 100M parameters
-and 1.4B (d_model 4096, 8 layers, 32 query / 8 KV heads), with random weights.
+For inference I switch from DistilBERT to a decoder-only model, because generation needs causal
+attention and a KV cache. The layers are built from the same three ops as before, and the profiler
+confirms that matrix multiplies are still most of the work: 90–97% of GPU kernel time on the 1.4B model,
+in both prefill and decode. What changes is how many tokens share each weight. I used a GPT-style
+decoder with grouped-query attention at two sizes, 100M and 1.4B parameters (d_model 4096, 8 layers,
+32 query / 8 KV heads), with random weights since only timing matters here.
 
 ### 4.1 Prefill looks like training, decode does not
 
@@ -125,12 +128,8 @@ Decode makes one token per sequence per step, so each weight is used only `batch
 At batch 1 a decode step is just reading the weights: 22.9 ms against 22.6 ms to read 5.6 GB at
 250 GB/s. More compute would not help. Two things do:
 
-- **Fewer bytes.** bf16 halves the weight bytes and the step time drops by 1.88×. Going further, I
-  implemented group-wise int4 quantization with packing (two codes per byte). On a small trained model,
-  group size 16 gave the lowest KL under a size budget (0.0088), at 5 bits per weight including scales,
-  which raises the decode bandwidth limit 3.2× over 16-bit. Quantization-aware training with a
-  straight-through estimator brought 2-bit KL from 1.82 down to 0.15. Pruning was less useful: sparse
-  CSR matmul only beat dense at 99% sparsity.
+- **Fewer bytes.** bf16 halves the weight bytes and the step time drops by 1.88×. Going below 16 bits
+  is the subject of 4.4.
 - **More reuse.** Batch 1 → 32 makes each step 1.6× slower but gives 20× more tokens per second.
 
 ### 4.2 Falling below the roof
@@ -161,6 +160,21 @@ To manage this memory I implemented the core of a paged KV cache:
   p99 latency.
 
 ![kv cache](figures/kv_cache_memory.png)
+
+### 4.4 Going below 16 bits
+
+If decode is limited by weight bytes, the next step after bf16 is fewer bits per weight, as long as the
+model stays accurate. Accuracy needs a trained model, so this part uses a small trained decoder
+(100K parameters, CPU) and measures KL divergence from the original outputs.
+
+- **Group-wise int4.** Symmetric quantization with one scale per group, and two 4-bit codes packed per
+  byte. Under a size budget, group size 16 gave the lowest KL (0.0088). With the scales it is 5 bits per
+  weight, so the bandwidth limit on decode is 16 / 5 = 3.2× higher than bf16.
+- **Lower still.** At 2 bits post-training quantization breaks the model (KL 1.82). Quantization-aware
+  training with a straight-through estimator brings it back to 0.15.
+- **Pruning helps less.** Removing 50% of the weights hurt more than int4, and a CSR sparse matmul was
+  only faster than dense at 99% sparsity, because index reads and scattered access cost more than the
+  skipped FLOPs.
 
 Code: [inference](inference) (with tests; `bench_l4.py` produces the numbers in 4.1–4.3).
 
