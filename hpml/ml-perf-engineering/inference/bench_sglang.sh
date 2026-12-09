@@ -5,9 +5,10 @@
 #   python -m venv ~/sgl && source ~/sgl/bin/activate && pip install "sglang[all]"
 set -e
 cd "$(dirname "$0")/.."
+mkdir -p results
 MODEL=${QWEN_MODEL:-Qwen/Qwen2.5-7B-Instruct}
 # use the prompt length that bench_qwen.py measured, so the numbers line up
-IN=$(python -c "import json; print(json.load(open('results/qwen.json'))['runs'][0]['prompt_len'])" 2>/dev/null || echo 320)
+IN=${INPUT_LEN:-$(python -c "import json; print(json.load(open('results/qwen.json'))['runs'][0]['prompt_len'])" 2>/dev/null || echo 297)}
 echo "model $MODEL, input length $IN"
 rm -f results/sglang.jsonl
 
