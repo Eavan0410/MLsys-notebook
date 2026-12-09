@@ -132,7 +132,7 @@ def main():
 
         try:
             # 2. eager, static cache (fixed shapes, position as a tensor)
-            cache = make_static_cache(model, batch, P + n)
+            cache = make_static_cache(model, batch, P + n + 8)  # a few spare slots for warm-up calls
             prefill(model, ids, cache)
 
             def static_step(t, i):
@@ -151,6 +151,7 @@ def main():
                 return model(input_ids=static_tok, past_key_values=cache, cache_position=static_pos,
                              use_cache=True).logits
 
+            reset_static()  # the timing runs above left the counter at P + n
             s = torch.cuda.Stream()
             s.wait_stream(torch.cuda.current_stream())
             with torch.cuda.stream(s), torch.no_grad():
@@ -169,6 +170,7 @@ def main():
                 return static_logits
 
             run["graph_ms"], toks_graph = time_loop(lambda: decode_loop(graph_step, first, n), n, setup=reset_static)
+            reset_static()
             run["graph_profile"] = profile_step(graph_step, first)
             reset_static()
             # bf16 rounding differs between the paths: compare top-1 with the same inputs,
