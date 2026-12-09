@@ -10,11 +10,10 @@ def attn_kernel(
     Q, K, V, O,
     N, scale,
     sqm, sqd, skn, skd, svn, svd, som, sod,
-    BM: tl.constexpr, BN: tl.constexpr, BD: tl.constexpr,
+    BM: tl.constexpr, BN: tl.constexpr, BD: tl.constexpr, PAD_D: tl.constexpr,
     DOT_PRECISION: tl.constexpr = "ieee",
 ):
-    # one program handles BM query rows
-    PAD_D: tl.constexpr = triton.next_power_of_2(BD) if BD >= 16 else 16
+    # one program handles BM query rows; PAD_D = head dim rounded up to a power of two (>= 16)
     rows = tl.program_id(0) * BM + tl.arange(0, BM)
     cols = tl.arange(0, PAD_D)
     keys = tl.arange(0, BN)
@@ -62,7 +61,7 @@ def my_attention(Q, K, V, scale, BM=64, BN=64):
     attn_kernel[(triton.cdiv(n, BM),)](
         Q, K, V, O, n, scale,
         *Q.stride(), *K.stride(), *V.stride(), *O.stride(),
-        BM=BM, BN=BN, BD=head_dim, DOT_PRECISION=precision,
+        BM=BM, BN=BN, BD=head_dim, PAD_D=max(16, triton.next_power_of_2(head_dim)), DOT_PRECISION=precision,
         num_warps=4,
     )
     return O

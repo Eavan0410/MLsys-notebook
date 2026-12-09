@@ -60,7 +60,7 @@ def main():
 
     rows = []
     print(f"{'model':>6} {'batch':>5} {'eager ms':>9} {'static ms':>10} {'graph ms':>9} {'weights ms':>10} "
-          f"{'gen eager tok/s':>15} {'gen graph tok/s':>15} {'max err':>8} {'same tokens':>11}")
+          f"{'gen eager tok/s':>15} {'gen graph tok/s':>15} {'max err':>8} {'top1 agree':>11}")
     for mname, cfg in models.items():
         model = build(cfg, device, dtype)
         weight_ms = linear_weight_count(model) * torch.finfo(dtype).bits / 8 / bw * 1e3 if bw else None
@@ -108,27 +108,33 @@ def main():
                         toks.append(tok)
                 return torch.cat(toks, 1)
 
-            def gen_graph():
+            def gen_graph(force=None):
+                # force: feed these tokens instead of our own argmax (same inputs as eager)
                 static.load(prefilled)
                 tok, toks = nxt, []
                 with torch.no_grad():
                     for i in range(n_gen):
                         logits = graph(tok, P + i) if use_graph else decode_step(
                             model, tok, static, torch.tensor([P + i], device=device), slots)
-                        tok = logits[:, -1:].argmax(-1)
-                        toks.append(tok)
+                        toks.append(logits[:, -1:].argmax(-1))
+                        tok = toks[-1] if force is None else force[:, i:i + 1]
                 return torch.cat(toks, 1)
 
             gen_eager()
             gen_graph()  # warm-up
             ms_e, toks_e = time_loop(gen_eager, device, n_gen)
             ms_g, toks_g = time_loop(gen_graph, device, n_gen)
-            same = (toks_e == toks_g).float().mean().item()
+            # bf16 rounding differs between the two paths, so free-running generations can split after
+            # a near tie. Compare top-1 with identical inputs, and report how long they stay identical.
+            same = (gen_graph(force=toks_e) == toks_e).float().mean().item()
+            diff = (toks_e != toks_g).any(0).nonzero()
+            prefix = int(diff[0]) if len(diff) else n_gen
 
             row = {"model": mname, "batch": b, "prompt": P, "dtype": str(dtype).split(".")[-1],
                    "eager_s": t_eager, "static_s": t_static, "graph_s": t_graph, "weight_read_ms": weight_ms,
                    "gen_tokens": n_gen, "gen_eager_tok_s": b * n_gen / (ms_e / 1e3),
-                   "gen_graph_tok_s": b * n_gen / (ms_g / 1e3), "max_abs_err": max_err, "same_tokens": same}
+                   "gen_graph_tok_s": b * n_gen / (ms_g / 1e3), "max_abs_err": max_err, "top1_agree_same_inputs": same,
+                   "identical_prefix_tokens": prefix}
             rows.append(row)
             g = f"{t_graph['median'] * 1e3:9.2f}" if t_graph else f"{'-':>9}"
             w = f"{weight_ms:10.2f}" if weight_ms else f"{'-':>10}"

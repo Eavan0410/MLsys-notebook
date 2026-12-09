@@ -59,7 +59,7 @@ def time_fn(fn, device, warmup, repeats, setup=None):
 
 
 def check(device, cfg):
-    torch.backends.cuda.matmul.allow_tf32 = False
+    torch.set_float32_matmul_precision("highest")  # plain fp32, no TF32
     torch.manual_seed(0)
     cpu_model = TinyGPT(VOCAB, **cfg).eval()
     dev_model = TinyGPT(VOCAB, **cfg).eval()
@@ -199,8 +199,7 @@ def main():
         width, batches = 8192, [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096]
         prompt_lens, phase_batches = [128, 512], [1, 8, 32]
         warmup, repeats = 3, 10
-    torch.backends.cuda.matmul.allow_tf32 = False
-    torch.backends.cudnn.allow_tf32 = False
+    torch.set_float32_matmul_precision("highest")  # fp32 stays real fp32
 
     results = {"environment": environment(device), "models": {}, "check": None,
                "calibration": {}, "phases": [], "profile": []}

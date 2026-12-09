@@ -68,13 +68,19 @@ def main():
     orig_forward = model.forward
     if hasattr(model.generation_config, "disable_compile"):
         model.generation_config.disable_compile = True  # newer transformers compile static caches on their own
-    n_params = sum(p.numel() for p in model.parameters())  # lm_head is tied to the embedding
-    res = {"model": args.model, "params": n_params, "weight_gb": n_params * 2 / 1e9, "runs": []}
+    n_params = sum(p.numel() for p in model.parameters())
+    # a decode step reads every weight once, except the input embedding (one row per token).
+    # if lm_head shares the embedding, it is read in full anyway.
+    emb = model.get_input_embeddings().weight.numel()
+    tied = getattr(model.config, "tie_word_embeddings", False)
+    read_params = n_params if tied else n_params - emb
+    res = {"model": args.model, "params": n_params, "params_read_per_step": read_params,
+           "weight_gb": read_params * 2 / 1e9, "runs": []}
 
     l4 = Path(args.out) / "decode_results.json"
     if l4.exists():
         bw = json.loads(l4.read_text())["calibration"]["bf16"]["bandwidth"]
-        res["weight_read_ms"] = n_params * 2 / bw * 1e3
+        res["weight_read_ms"] = read_params * 2 / bw * 1e3
         print(f"{n_params / 1e9:.2f}B params, reading the weights once takes {res['weight_read_ms']:.1f} ms")
 
     for batch in [1, 8]:
@@ -101,7 +107,9 @@ def main():
             graph_ms, graph_out = per_token_ms(model, inputs, args.new_tokens)
             new = slice(prompt_len, None)
             run["graph_ms_per_token"] = graph_ms
-            run["same_tokens"] = (eager_out[:, new] == graph_out[:, new]).float().mean().item()
+            # bf16 rounding differs between the two paths; report how many leading tokens are identical
+            diff = (eager_out[:, new] != graph_out[:, new]).any(0).nonzero()
+            run["identical_prefix_tokens"] = int(diff[0]) if len(diff) else args.new_tokens
         except Exception as e:
             run["graph_error"] = f"{type(e).__name__}: {e}"[:500]
         finally:
