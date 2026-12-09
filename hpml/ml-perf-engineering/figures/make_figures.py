@@ -18,13 +18,14 @@ plt.rcParams.update({
 
 
 def jsonl(name):
-    return [json.loads(l) for l in (RESULTS / name).read_text().splitlines() if l.startswith("{")]
+    return [json.loads(l)
+            for l in (RESULTS / name).read_text().splitlines() if l.startswith("{")]
 
 
 DEC = json.loads((RESULTS / "decode_results.json").read_text())
 BW = DEC["calibration"]["fp32"]["bandwidth"]
 PEAK = DEC["calibration"]["fp32"]["peak"]
-GPU = DEC["environment"].get("gpu", "GPU")
+GPU = DEC["environment"].get("gpu", "GPU").replace("NVIDIA GeForce ", "")
 
 
 def params_label(model):
@@ -41,8 +42,8 @@ def roofline():
     xs = [10 ** (i / 20) for i in range(-50, 81)]
     ax.plot(xs, [min(PEAK, x * BW) / 1e12 for x in xs], color=GRID, lw=2)
     ridge = PEAK / BW
-    ax.annotate(f"{GPU} fp32 roof (measured)\nridge ≈ {ridge:.0f} FLOP/B", (ridge, PEAK / 1e12), xytext=(-170, 14),
-                textcoords="offset points", color=GRID, fontsize=8)
+    ax.text(ridge * 3, 0.02, f"{GPU} fp32 roof (measured)\n{BW / 1e9:.0f} GB/s, {PEAK / 1e12:.1f} TFLOP/s\n"
+            f"ridge ≈ {ridge:.0f} FLOP/B", color=GRID, fontsize=8)
 
     # hand-written kernels, fp32
     vec = [r for r in jsonl("vecadd.jsonl")]
@@ -55,10 +56,12 @@ def roofline():
     for r in jsonl("matmul.jsonl"):
         if r["n"] == 4096:
             ax.scatter(r["n"] / 6, r["tflops"], s=40, color=BLUE, edgecolor="white", linewidth=1.5, zorder=3)
-            label_point(ax, r["n"] / 6, r["tflops"], f"matmul 4096², {r['variant']}")
+            name = "cuBLAS" if r["variant"] == "cublas" else r["variant"]
+            label_point(ax, r["n"] / 6, r["tflops"], f"matmul 4096², {name}", 6, -20 if name == "cuBLAS" else -10)
     handles = [ax.scatter([], [], s=40, color=BLUE, label="matmul / vector add kernels")]
 
     # LLM decoder, fp32, prompt 128
+    prefill_pts = []
     for r in DEC["phases"]:
         if r["dtype"] != "fp32" or r["prompt"] != 128:
             continue
@@ -70,10 +73,13 @@ def roofline():
         color = ORANGE if r["model"] == "large" else AQUA
         ax.scatter(r["flop_per_byte"], y, s=40, color=color, edgecolor="white", linewidth=1.5, zorder=3)
         if r["phase"] == "prefill":
-            dx, ha = {1: (0, "center"), 8: (-4, "right"), 32: (4, "left")}.get(r["batch"], (0, "center"))
-            label_point(ax, r["flop_per_byte"], y, f"prefill b={r['batch']}", dx, 8, ha)
+            prefill_pts.append((r["flop_per_byte"], y))
         else:
             label_point(ax, r["flop_per_byte"], y, f"decode b={r['batch']}")
+    if prefill_pts:  # one label above the roof for all prefill points
+        ax.annotate("prefill, batch 1 / 8 / 32", (prefill_pts[-1][0], prefill_pts[-1][1]),
+                    xytext=(-40, 34), textcoords="offset points", fontsize=8, color=TEXT, ha="center",
+                    arrowprops=dict(arrowstyle="-", color=GRID, lw=0.6))
     handles.append(ax.scatter([], [], s=40, color=ORANGE, label=f"LLM {params_label('large')}, prompt 128"))
     handles.append(ax.scatter([], [], s=40, color=AQUA, label=f"LLM {params_label('small')}"))
 

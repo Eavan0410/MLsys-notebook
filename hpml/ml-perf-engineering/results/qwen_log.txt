@@ -1,0 +1,23 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/443 [00:00<?, ?it/s]Loading weights: 100%|██████████| 443/443 [00:00<00:00, 18775.66it/s]
+/usr/local/miniconda3/envs/py312/lib/python3.12/site-packages/torch/nn/modules/module.py:1789: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+USDT:2026-12-09 11:26:12 3131:3131 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-09 11:26:12 3131:3131 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-09 11:26:37 3131:3131 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-09 11:26:37 3131:3131 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-09 11:26:41 3131:3131 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-09 11:26:41 3131:3131 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-09 11:27:09 3131:3131 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-09 11:27:09 3131:3131 SyncActivityProfilerHandler.cpp:59] profiler_stop
+14.77B params, reading the weights once takes 30.9 ms
+batch 1: eager dynamic 40.86 ms/token
+batch 1: eager static 49.51 ms/token
+batch 1: CUDA graph 37.16 ms/token, top-1 agreement 100%
+{"batch": 1, "prompt_len": 297, "new_tokens": 64, "eager_dynamic_profile": {"n_kernels": 2301, "kernel_ms": 36.90413300000001, "wall_ms": 63.370279999617196, "gpu_busy": 0.5823571080989849}, "eager_dynamic_ms": 40.85516357421875, "eager_static_ms": 49.512176513671875, "graph_ms": 37.15654373168945, "graph_profile": {"n_kernels": 2630, "kernel_ms": 37.305677999999844, "wall_ms": 42.85918999994465, "gpu_busy": 0.8704242427364592}, "top1_agree_same_inputs": 1.0, "identical_prefix_tokens": 64}
+batch 8: eager dynamic 42.74 ms/token
+batch 8: eager static 49.60 ms/token
+batch 8: CUDA graph 39.49 ms/token, top-1 agreement 100%
+{"batch": 8, "prompt_len": 297, "new_tokens": 64, "eager_dynamic_profile": {"n_kernels": 2381, "kernel_ms": 40.19250200000006, "wall_ms": 62.815516000227944, "gpu_busy": 0.6398499058712533}, "eager_dynamic_ms": 42.73719024658203, "eager_static_ms": 49.60488510131836, "graph_ms": 39.494911193847656, "graph_profile": {"n_kernels": 2710, "kernel_ms": 39.65345400000002, "wall_ms": 45.94410599975163, "gpu_busy": 0.8630803263472878}, "top1_agree_same_inputs": 1.0, "identical_prefix_tokens": 64}
+wrote results/qwen.json

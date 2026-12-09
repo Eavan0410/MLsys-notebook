@@ -1,0 +1,174 @@
+{
+ "vocab": 24,
+ "params": 102016,
+ "eval_loss": 0.3148443102836609,
+ "ptq": [
+  {
+   "config": "fp16",
+   "eval_loss": 0.3148443102836609,
+   "kl": 0.0,
+   "bytes": 204032
+  },
+  {
+   "config": "int8 per-row",
+   "bits": 8,
+   "group": null,
+   "eval_loss": 0.31512904167175293,
+   "kl": 4.3263677071081474e-05,
+   "bytes": 114480
+  },
+  {
+   "config": "int4 per-row",
+   "bits": 4,
+   "group": null,
+   "eval_loss": 0.33365848660469055,
+   "kl": 0.01759916916489601,
+   "bytes": 68656
+  },
+  {
+   "config": "int4 g32",
+   "bits": 4,
+   "group": 32,
+   "eval_loss": 0.3402474820613861,
+   "kl": 0.018115106970071793,
+   "bytes": 72288
+  },
+  {
+   "config": "int4 g16",
+   "bits": 4,
+   "group": 16,
+   "eval_loss": 0.32739460468292236,
+   "kl": 0.00991321261972189,
+   "bytes": 78016
+  },
+  {
+   "config": "int3 g16",
+   "bits": 3,
+   "group": 16,
+   "eval_loss": 0.39242151379585266,
+   "kl": 0.07164256274700165,
+   "bytes": 66560
+  },
+  {
+   "config": "int2 g16",
+   "bits": 2,
+   "group": 16,
+   "eval_loss": 1.9165139198303223,
+   "kl": 1.5991871356964111,
+   "bytes": 55104
+  }
+ ],
+ "qat": [
+  {
+   "config": "int4 per-row",
+   "ptq_loss": 0.33365848660469055,
+   "ptq_kl": 0.01759916916489601,
+   "qat_loss": 0.28989115357398987,
+   "qat_kl": 0.06220660358667374
+  },
+  {
+   "config": "int3 g16",
+   "ptq_loss": 0.39242151379585266,
+   "ptq_kl": 0.07164256274700165,
+   "qat_loss": 0.2951073944568634,
+   "qat_kl": 0.06075109541416168
+  },
+  {
+   "config": "int2 g16",
+   "ptq_loss": 1.9165139198303223,
+   "ptq_kl": 1.5991871356964111,
+   "qat_loss": 0.4292834401130676,
+   "qat_kl": 0.1638714224100113
+  }
+ ],
+ "pruning": [
+  {
+   "method": "magnitude",
+   "sparsity": 0.3,
+   "eval_loss": 0.337252676486969,
+   "kl": 0.024528099223971367
+  },
+  {
+   "method": "wanda",
+   "sparsity": 0.3,
+   "eval_loss": 0.3359646201133728,
+   "kl": 0.023149462416768074
+  },
+  {
+   "method": "magnitude",
+   "sparsity": 0.5,
+   "eval_loss": 0.6444814205169678,
+   "kl": 0.3244171738624573
+  },
+  {
+   "method": "wanda",
+   "sparsity": 0.5,
+   "eval_loss": 0.6600337028503418,
+   "kl": 0.33996033668518066
+  },
+  {
+   "method": "magnitude",
+   "sparsity": 0.7,
+   "eval_loss": 1.9998712539672852,
+   "kl": 1.6631399393081665
+  },
+  {
+   "method": "wanda",
+   "sparsity": 0.7,
+   "eval_loss": 2.138869047164917,
+   "kl": 1.8074009418487549
+  },
+  {
+   "method": "2:4",
+   "sparsity": 0.5,
+   "eval_loss": 1.181991696357727,
+   "kl": 0.8514718413352966
+  }
+ ],
+ "sparse_matmul_ms": [
+  {
+   "sparsity": 0.5,
+   "dense": 1.2527359999694454,
+   "csr": 3.4089920000042184
+  },
+  {
+   "sparsity": 0.9,
+   "dense": 1.2567239998588775,
+   "csr": 0.6947300000774703
+  },
+  {
+   "sparsity": 0.99,
+   "dense": 1.2457799998628616,
+   "csr": 0.0889030000053026
+  }
+ ],
+ "paged": {
+  "matches_uncached": true,
+  "occupied": 61440,
+  "payload": 56832,
+  "pool": 131072,
+  "contiguous_max_len_128": 196608
+ },
+ "prefix_sharing": {
+  "shared": 38912,
+  "independent": 81920
+ },
+ "scheduling": [
+  {
+   "block_size": 16,
+   "blocks": 48,
+   "mean_wasted_slots": 6.63,
+   "tokens_per_step": 3.422206506364922,
+   "mean_latency": 644.969970703125,
+   "p99_latency": 1162.1199951171875
+  },
+  {
+   "block_size": 128,
+   "blocks": 6,
+   "mean_wasted_slots": 69.51,
+   "tokens_per_step": 2.5522151898734178,
+   "mean_latency": 878.8599853515625,
+   "p99_latency": 1595.4901123046875
+  }
+ ]
+}

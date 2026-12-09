@@ -1,0 +1,6 @@
+{"bench": "vecadd", "variant": "strided", "n": 61440000, "median_ms": 3.8953, "p10_ms": 3.8768, "p90_ms": 3.9096, "reps": 20, "gbps": 189.3, "correct": true}
+{"bench": "vecadd", "variant": "coalesced", "n": 61440000, "median_ms": 0.9748, "p10_ms": 0.9717, "p90_ms": 0.9779, "reps": 20, "gbps": 756.4, "correct": true}
+{"bench": "vecadd", "variant": "strided", "n": 122880000, "median_ms": 7.6667, "p10_ms": 7.6227, "p90_ms": 7.6892, "reps": 20, "gbps": 192.3, "correct": true}
+{"bench": "vecadd", "variant": "coalesced", "n": 122880000, "median_ms": 1.9649, "p10_ms": 1.9558, "p90_ms": 1.9690, "reps": 20, "gbps": 750.5, "correct": true}
+{"bench": "vecadd", "variant": "strided", "n": 245760000, "median_ms": 15.4407, "p10_ms": 15.3825, "p90_ms": 15.5904, "reps": 20, "gbps": 191.0, "correct": true}
+{"bench": "vecadd", "variant": "coalesced", "n": 245760000, "median_ms": 3.9803, "p10_ms": 3.9687, "p90_ms": 3.9936, "reps": 20, "gbps": 740.9, "correct": true}

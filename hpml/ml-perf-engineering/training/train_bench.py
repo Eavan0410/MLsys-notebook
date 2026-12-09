@@ -1,5 +1,5 @@
 # DistilBERT fine-tuning step on IMDB: where the time goes and what makes it faster
-# python train_bench.py          full run on a GPU (~5 min on an L4, downloads model + IMDB once)
+# python train_bench.py          full run on a GPU (~5 min on an RTX 4090, downloads model + IMDB once)
 # python train_bench.py --smoke  tiny random model and fake data, works on cpu
 import argparse
 import json

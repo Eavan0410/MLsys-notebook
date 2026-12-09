@@ -1,0 +1,5 @@
+{"bench": "attention", "variant": "naive", "N": 2048, "d": 64, "first_run_ms": 4.418, "median_ms": 4.2362, "p10_ms": 4.2332, "p90_ms": 4.2383, "n": 20, "max_abs_err_vs_naive": 0.00e+00}
+{"bench": "attention", "variant": "tiled", "N": 2048, "d": 64, "first_run_ms": 1.585, "median_ms": 1.5256, "p10_ms": 1.5225, "p90_ms": 1.5288, "n": 20, "max_abs_err_vs_naive": 1.32e-16}
+{"bench": "attention", "variant": "cublas", "N": 2048, "d": 64, "first_run_ms": 94.459, "median_ms": 4.3551, "p10_ms": 4.3510, "p90_ms": 4.3574, "n": 20, "max_abs_err_vs_naive": 0.00e+00}
+{"bench": "attention_fp32", "variant": "triton", "N": 2048, "d": 64, "median_ms": 0.19865599274635315, "p10_ms": 0.19763199985027313, "p90_ms": 0.1994752049446106, "max_abs_err": 3.0547380447387695e-07}
+{"bench": "attention_fp32", "variant": "sdpa", "N": 2048, "d": 64, "median_ms": 0.27750399708747864, "p10_ms": 0.2764799892902374, "p90_ms": 0.27750399708747864, "max_abs_err": null}

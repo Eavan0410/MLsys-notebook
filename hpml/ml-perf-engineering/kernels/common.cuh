@@ -66,5 +66,5 @@ float time_once_ms(F fn)
 // results are printed as one JSON object per line
 inline void print_stats(const Stats &s)
 {
-    printf("\"median_ms\": %.4f, \"p10_ms\": %.4f, \"p90_ms\": %.4f, \"n\": %d", s.median, s.p10, s.p90, s.n);
+    printf("\"median_ms\": %.4f, \"p10_ms\": %.4f, \"p90_ms\": %.4f, \"reps\": %d", s.median, s.p10, s.p90, s.n);
 }

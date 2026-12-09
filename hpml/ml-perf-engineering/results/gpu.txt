@@ -1,0 +1,2 @@
+name, driver_version, memory.total [MiB], clocks.max.sm [MHz]
+NVIDIA GeForce RTX 4090, 595.80, 46068 MiB, 3105 MHz

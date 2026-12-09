@@ -1,0 +1,90 @@
+/usr/local/miniconda3/envs/py312/lib/python3.12/site-packages/torch/cuda/__init__.py:1333: UserWarning: Synchronization debug mode is a prototype feature and does not yet detect all synchronizing operations (Triggered internally at /__w/pytorch/pytorch/torch/csrc/cuda/Module.cpp:1028.)
+  torch._C._cuda_set_sync_debug_mode(debug_mode)
+USDT:2026-12-09 10:57:26 1736:1736 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-09 10:57:26 1736:1736 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-09 10:57:26 1736:1736 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-09 10:57:26 1736:1736 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-09 10:57:28 1736:1736 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-09 10:57:28 1736:1736 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-09 10:57:28 1736:1736 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-09 10:57:28 1736:1736 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-09 10:59:59 1736:1736 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-09 10:59:59 1736:1736 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-09 10:59:59 1736:1736 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-09 11:00:00 1736:1736 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-09 11:01:09 1736:1736 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-09 11:01:09 1736:1736 SyncActivityProfilerHandler.cpp:59] profiler_stop
+USDT:2026-12-09 11:01:10 1736:1736 SyncActivityProfilerHandler.cpp:52] profiler_start
+USDT:2026-12-09 11:01:10 1736:1736 SyncActivityProfilerHandler.cpp:59] profiler_stop
+{"python": "3.12.11", "torch": "2.13.0+cu132", "cuda": "13.2", "gpu": "NVIDIA GeForce RTX 4090", "driver": "595.80"}
+
+[0] check
+{'max_abs_err': 1.5497207641601562e-06, 'passed': True, 'syncs_in_decode_step': []}
+
+[1] calibrate
+fp32: bandwidth 814 GB/s, peak 53.76 TFLOP/s, ridge 66.0 FLOP/byte
+bf16: bandwidth 904 GB/s, peak 154.90 TFLOP/s, ridge 171.3 FLOP/byte
+
+[2] phases
+ model dtype prompt batch    phase  FLOP/B  median ms      p10-p90 ms roofline ms of roofline   tokens/s
+ small  fp32    128     1  prefill    64.0       1.46    1.45-1.49           0.49         33%     87,600
+ small  fp32    128     1   decode     0.5       1.45    1.42-1.61           0.49         34%        690
+ small  fp32    128     8  prefill   512.0       7.11    6.88-7.12           3.78         53%    144,009
+ small  fp32    128     8   decode     4.0       1.57    1.53-1.62           0.49         31%      5,096
+ small  fp32    128    32  prefill  2048.0      24.42   24.39-24.45         15.11         62%    167,736
+ small  fp32    128    32   decode    16.0       2.10    2.06-2.14           0.49         23%     15,222
+ small  fp32    512     1  prefill   256.0       4.02    3.96-4.03           1.89         47%    127,453
+ small  fp32    512     1   decode     0.5       1.45    1.43-1.50           0.49         33%        688
+ small  fp32    512     8  prefill  2048.0      26.47   26.42-26.52         15.11         57%    154,715
+ small  fp32    512     8   decode     4.0       1.97    1.95-2.07           0.49         25%      4,059
+ small  fp32    512    32  prefill  8192.0      97.82   96.32-100.38        60.44         62%    167,495
+ small  fp32    512    32   decode    16.0       4.28    4.26-4.48           0.49         11%      7,485
+ small  bf16    128     1  prefill   128.0       1.93    1.88-1.93           0.22         11%     66,461
+ small  bf16    128     1   decode     1.0       1.99    1.95-2.03           0.22         11%        502
+ small  bf16    128     8  prefill  1024.0       2.09    2.06-2.10           1.31         63%    489,933
+ small  bf16    128     8   decode     8.0       2.02    1.97-2.05           0.22         11%      3,953
+ small  bf16    128    32  prefill  4096.0       6.77    6.76-6.77           5.24         77%    604,949
+ small  bf16    128    32   decode    32.0       2.15    2.12-2.19           0.22         10%     14,884
+ small  bf16    512     1  prefill   512.0       1.86    1.80-1.87           0.66         35%    275,572
+ small  bf16    512     1   decode     1.0       1.99    1.94-2.02           0.22         11%        504
+ small  bf16    512     8  prefill  4096.0       7.06    7.04-7.07           5.24         74%    580,004
+ small  bf16    512     8   decode     8.0       2.02    1.98-2.05           0.22         11%      3,968
+ small  bf16    512    32  prefill 16384.0      27.92   27.88-28.01         20.97         75%    586,780
+ small  bf16    512    32   decode    32.0       2.16    2.13-2.20           0.22         10%     14,806
+ large  fp32    128     1  prefill    64.0      47.56   47.30-47.79         27.69         58%      2,691
+ large  fp32    128     1   decode     0.5      27.34   27.34-27.36         27.69        101%         37
+ large  fp32    128     8  prefill   512.0     318.74  304.59-320.66       214.77         67%      3,213
+ large  fp32    128     8   decode     4.0      33.53   33.52-33.56         27.69         83%        239
+ large  fp32    128    32  prefill  2048.0    1147.30 1138.16-1149.30      859.09         75%      3,570
+ large  fp32    128    32   decode    16.0      41.92   41.88-41.97         27.69         66%        763
+ large  fp32    512     1  prefill   256.0     181.96  179.53-182.92       107.39         59%      2,814
+ large  fp32    512     1   decode     0.5      28.19   28.18-28.20         27.69         98%         35
+ large  fp32    512     8  prefill  2048.0    1230.87 1221.37-1234.15      859.09         70%      3,328
+ large  fp32    512     8   decode     4.0      39.45   39.41-39.46         27.69         70%        203
+ large  fp32    512    32  prefill  8192.0    4925.21 4911.64-4933.40     3436.35         70%      3,327
+ large  fp32    512    32   decode    16.0      65.65   65.58-65.89         27.69         42%        487
+ large  bf16    128     1  prefill   128.0      18.05   18.02-18.07         12.47         69%      7,091
+ large  bf16    128     1   decode     1.0      14.03   14.02-14.07         12.47         89%         71
+ large  bf16    128     8  prefill  1024.0      77.06   76.98-80.53         74.54         97%     13,288
+ large  bf16    128     8   decode     8.0      16.25   16.24-16.28         12.47         77%        492
+ large  bf16    128    32  prefill  4096.0     318.12  313.33-321.13       298.14         94%     12,876
+ large  bf16    128    32   decode    32.0      20.35   20.33-20.38         12.47         61%      1,572
+ large  bf16    512     1  prefill   512.0      41.05   40.98-41.20         37.27         91%     12,474
+ large  bf16    512     1   decode     1.0      14.38   14.35-14.46         12.47         87%         70
+ large  bf16    512     8  prefill  4096.0     323.25  317.23-326.08       298.14         92%     12,671
+ large  bf16    512     8   decode     8.0      19.19   19.16-19.29         12.47         65%        417
+ large  bf16    512    32  prefill 16384.0    1306.47 1302.11-1308.24     1192.56         91%     12,541
+ large  bf16    512    32   decode    32.0      31.96   31.94-31.97         12.47         39%      1,001
+
+[3] profile (prompt 128, batch 8)
+ model dtype    phase   wall ms  kernel ms  kernels  GPU busy  top ops
+ small  fp32  prefill     15.70       6.72      107       43%  aten::mm 6.19, ampere_sgemm_128x64_tn 3.53, ampere_sgemm_128x128_tn 2.19
+ small  fp32   decode      3.91       1.13      118       29%  aten::mm 0.81, ampere_sgemm_32x32_sliced1x4_tn 0.48, ampere_sgemm_64x32_sliced1x4_tn 0.29
+ small  bf16  prefill      3.65       1.75       87       48%  aten::mm 1.51, ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f_tn 0.54, ampere_bf16_s1688gemm_bf16_128x64_sliced1x2_ldg8_f2f_tn 0.54
+ small  bf16   decode      4.10       0.59      106       14%  aten::mm 0.40, void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params) 0.38, aten::_efficient_attention_forward 0.05
+ large  fp32  prefill    338.04     336.27      183       99%  aten::mm 328.68, ampere_sgemm_128x128_tn 253.64, ampere_sgemm_128x64_tn 74.95
+ large  fp32   decode     34.95      33.27      215       95%  aten::mm 31.00, ampere_sgemm_128x32_sliced1x4_tn 23.07, ampere_sgemm_32x32_sliced1x4_tn 6.38
+ large  bf16  prefill     79.54      77.72      207       98%  aten::mm 74.92, ampere_bf16_s1688gemm_bf16_128x64_sliced1x2_ldg8_f2f_tn 42.69, ampere_bf16_s1688gemm_bf16_64x128_sliced1x2_ldg8_f2f_tn 32.15
+ large  bf16   decode     17.68      16.03      199       91%  aten::mm 14.93, void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params) 9.41, void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_128x2_tn_align8::Params) 5.52
+
+wrote results/decode_results.json

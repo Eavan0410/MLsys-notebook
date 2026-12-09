@@ -1,5 +1,5 @@
 torch>=2.5
-transformers>=4.46
+transformers>=5.0
 datasets
 triton
 numpy

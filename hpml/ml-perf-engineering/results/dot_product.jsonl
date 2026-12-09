@@ -1,0 +1,10 @@
+{"bench": "dot_product", "variant": "C loop", "n": 1000000, "reps": 1000, "cpu": "INTEL(R) XEON(R) GOLD 6530", "time_s": 0.000749, "gbps": 10.676, "gflops": 2.66888874073}
+{"bench": "dot_product", "variant": "C loop", "n": 300000000, "reps": 20, "cpu": "INTEL(R) XEON(R) GOLD 6530", "time_s": 0.291325, "gbps": 8.238, "gflops": 2.059554775142}
+{"bench": "dot_product", "variant": "C unrolled x4", "n": 1000000, "reps": 1000, "cpu": "INTEL(R) XEON(R) GOLD 6530", "time_s": 0.000324, "gbps": 24.713, "gflops": 6.178203063583999}
+{"bench": "dot_product", "variant": "C unrolled x4", "n": 300000000, "reps": 20, "cpu": "INTEL(R) XEON(R) GOLD 6530", "time_s": 0.241026, "gbps": 9.957, "gflops": 2.489359949698}
+{"bench": "dot_product", "variant": "MKL cblas_sdot", "n": 1000000, "reps": 1000, "cpu": "INTEL(R) XEON(R) GOLD 6530", "time_s": 4e-05, "gbps": 200.096, "gflops": 50.024099109746004}
+{"bench": "dot_product", "variant": "MKL cblas_sdot", "n": 300000000, "reps": 20, "cpu": "INTEL(R) XEON(R) GOLD 6530", "time_s": 0.025752, "gbps": 93.196, "gflops": 23.298884560465}
+{"bench": "dot_product", "variant": "Python loop", "n": 1000000, "reps": 20, "cpu": "INTEL(R) XEON(R) GOLD 6530", "time_s": 0.231962, "gbps": 0.034, "gflops": 0.008622089648}
+{"bench": "dot_product", "variant": "Python loop", "n": 300000000, "reps": 4, "cpu": "INTEL(R) XEON(R) GOLD 6530", "time_s": 67.965572, "gbps": 0.035, "gflops": 0.008827998937999999}
+{"bench": "dot_product", "variant": "numpy.dot", "n": 1000000, "reps": 1000, "cpu": "INTEL(R) XEON(R) GOLD 6530", "time_s": 0.000313, "gbps": 25.562, "gflops": 6.390568951761}
+{"bench": "dot_product", "variant": "numpy.dot", "n": 300000000, "reps": 20, "cpu": "INTEL(R) XEON(R) GOLD 6530", "time_s": 0.158289, "gbps": 15.162, "gflops": 3.790525651639}

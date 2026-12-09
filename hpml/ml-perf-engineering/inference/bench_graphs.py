@@ -54,9 +54,9 @@ def main():
     max_len = P + n_gen
 
     bw = None
-    l4 = Path(args.out) / "decode_results.json"
-    if l4.exists():
-        bw = json.loads(l4.read_text())["calibration"]["bf16"]["bandwidth"]
+    dec = Path(args.out) / "decode_results.json"
+    if dec.exists():
+        bw = json.loads(dec.read_text())["calibration"]["bf16"]["bandwidth"]
 
     rows = []
     print(f"{'model':>6} {'batch':>5} {'eager ms':>9} {'static ms':>10} {'graph ms':>9} {'weights ms':>10} "
@@ -99,7 +99,6 @@ def main():
             max_err = (out.float() - ref.float()).abs().max().item()
             t_graph = time_fn(lambda: graph(nxt, P), device, warmup, repeats) if use_graph else None
 
-            # generate n_gen tokens greedily both ways and compare tokens/s and the tokens themselves
             def gen_eager():
                 c, tok, toks = copy_cache(prefilled), nxt, []
                 with torch.no_grad():
@@ -109,7 +108,6 @@ def main():
                 return torch.cat(toks, 1)
 
             def gen_graph(force=None):
-                # force: feed these tokens instead of our own argmax (same inputs as eager)
                 static.load(prefilled)
                 tok, toks = nxt, []
                 with torch.no_grad():
@@ -121,11 +119,10 @@ def main():
                 return torch.cat(toks, 1)
 
             gen_eager()
-            gen_graph()  # warm-up
+            gen_graph()
             ms_e, toks_e = time_loop(gen_eager, device, n_gen)
             ms_g, toks_g = time_loop(gen_graph, device, n_gen)
-            # bf16 rounding differs between the two paths, so free-running generations can split after
-            # a near tie. Compare top-1 with identical inputs, and report how long they stay identical.
+            # bf16 rounding differs a bit, so compare top-1 on the same inputs
             same = (gen_graph(force=toks_e) == toks_e).float().mean().item()
             diff = (toks_e != toks_g).any(0).nonzero()
             prefix = int(diff[0]) if len(diff) else n_gen

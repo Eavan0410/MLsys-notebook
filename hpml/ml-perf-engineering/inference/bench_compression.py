@@ -21,7 +21,7 @@ torch.set_num_threads(1)  # small CPU workloads are noisy with many threads
 BLOCK = 64
 
 
-# ---------------------------------------------------------------- data: a tiny grammar, one token per character
+# data: a tiny grammar, one token per character
 def make_text(seed):
     who = ["the gpu", "a kernel", "the cache", "each warp", "the host", "a tensor", "the scheduler", "one block"]
     verb = ["loads", "stores", "copies", "reuses", "evicts", "fuses", "splits", "streams"]
@@ -75,7 +75,7 @@ def time_it(fn, repeats=5):
     return sorted(ts)[repeats // 2]
 
 
-# ---------------------------------------------------------------- paged cache adapter for the model
+# paged cache adapter for the model
 class PagedBatchCache:
     # one sequence per batch row; looks like ContiguousKVCache to the model
     def __init__(self, paged, seq_ids):

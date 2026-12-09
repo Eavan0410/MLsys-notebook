@@ -26,9 +26,7 @@ __global__ void mm_tiled(const float *A, const float *B, float *C, int n)
     C[row * n + col] = acc;
 }
 
-// 16x16 threads compute a 32x32 tile of C, 4 outputs per thread.
-// thread (r, c) owns (r, c), (r, c+16), (r+16, c), (r+16, c+16) so warp accesses stay coalesced.
-// rows of As/Bs are padded by BLOCK to avoid bank conflicts
+// 16x16 threads, 32x32 tile of C, each thread does (r,c) (r,c+16) (r+16,c) (r+16,c+16)
 __global__ void mm_regblock(const float *A, const float *B, float *C, int n)
 {
     __shared__ float As[FOOTPRINT][FOOTPRINT + BLOCK];

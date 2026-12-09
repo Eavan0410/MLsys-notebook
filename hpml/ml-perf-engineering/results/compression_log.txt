@@ -1,0 +1,29 @@
+/root/MLsys-notebook/hpml/ml-perf-engineering/inference/bench_compression.py:203: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  Wc = Wp.to_sparse_csr()
+TinyGPT 102,016 params, eval loss 0.315
+config            loss       KL     bytes
+fp16             0.315   0.0000   204,032
+int8 per-row     0.315   0.0000   114,480
+int4 per-row     0.334   0.0176    68,656
+int4 g32         0.340   0.0181    72,288
+int4 g16         0.327   0.0099    78,016
+int3 g16         0.392   0.0716    66,560
+int2 g16         1.917   1.5992    55,104
+QAT int4 per-row: KL 0.0176 -> 0.0622
+QAT int3 g16: KL 0.0716 -> 0.0608
+QAT int2 g16: KL 1.5992 -> 0.1639
+prune magnitude 30%: KL 0.0245
+prune wanda 30%: KL 0.0231
+prune magnitude 50%: KL 0.3244
+prune wanda 50%: KL 0.3400
+prune magnitude 70%: KL 1.6631
+prune wanda 70%: KL 1.8074
+prune 2:4 50%: KL 0.8515
+50% zeros: dense 1.25 ms, CSR 3.41 ms
+90% zeros: dense 1.26 ms, CSR 0.69 ms
+99% zeros: dense 1.25 ms, CSR 0.09 ms
+paged: {'matches_uncached': True, 'occupied': 61440, 'payload': 56832, 'pool': 131072, 'contiguous_max_len_128': 196608}
+prefix sharing: {'shared': 38912, 'independent': 81920}
+scheduling: {'block_size': 16, 'blocks': 48, 'mean_wasted_slots': 6.63, 'tokens_per_step': 3.422206506364922, 'mean_latency': 644.969970703125, 'p99_latency': 1162.1199951171875}
+scheduling: {'block_size': 128, 'blocks': 6, 'mean_wasted_slots': 69.51, 'tokens_per_step': 2.5522151898734178, 'mean_latency': 878.8599853515625, 'p99_latency': 1595.4901123046875}
+wrote results/compression.json

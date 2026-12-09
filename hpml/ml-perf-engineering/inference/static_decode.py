@@ -1,7 +1,4 @@
-# decode step with fixed shapes so it can be captured in a CUDA graph
-# - KV cache is preallocated to max_len, new keys/values are written with index_copy_
-# - the position is a tensor on the GPU, not a python int, so nothing changes between steps
-# - attention always runs over max_len slots, slots after the current position are masked
+# fixed-shape decode step (preallocated cache, position as a GPU tensor) for CUDA graph capture
 import torch
 import torch.nn.functional as F
 
@@ -14,7 +11,6 @@ class StaticKVCache:
         self.max_len = max_len
 
     def load(self, cache):
-        # copy a prefilled ContiguousKVCache into the first slots
         for i in range(len(self.k)):
             n = cache.k[i].shape[2]
             self.k[i][:, :, :n].copy_(cache.k[i])
@@ -22,7 +18,6 @@ class StaticKVCache:
 
 
 def decode_step(model, tokens, cache, pos, slots):
-    """tokens (B, 1), pos (1,) long tensor, slots = arange(max_len) on the same device."""
     B = tokens.shape[0]
     x = model.tok_emb(tokens) + model.pos_emb(pos)
     mask = (slots <= pos).view(1, 1, 1, -1)
@@ -34,8 +29,7 @@ def decode_step(model, tokens, cache, pos, slots):
         v = a.v_proj(h).view(B, a.n_kv_heads, 1, a.head_dim)
         cache.k[i].index_copy_(2, pos, k)
         cache.v[i].index_copy_(2, pos, v)
-        # GQA without copying the cache: the query heads that share a KV head are stacked
-        # as if they were query positions, (B, kv_heads, heads per group, head_dim)
+        # GQA: stack the query heads of each KV group instead of repeating k/v
         rep = a.n_heads // a.n_kv_heads
         q = q.view(B, a.n_kv_heads, rep, a.head_dim)
         out = F.scaled_dot_product_attention(q, cache.k[i], cache.v[i], attn_mask=mask)
@@ -45,15 +39,12 @@ def decode_step(model, tokens, cache, pos, slots):
 
 
 class GraphedDecode:
-    """Captures decode_step once; each call copies the inputs in and replays the graph."""
-
     def __init__(self, model, cache, batch):
         device = cache.k[0].device
         self.tokens = torch.zeros(batch, 1, dtype=torch.long, device=device)
         self.pos = torch.full((1,), cache.max_len - 1, dtype=torch.long, device=device)
         self.slots = torch.arange(cache.max_len, device=device)
-        # warm up on a side stream (required before capture). It writes to the last slot,
-        # which is masked until decoding reaches it, and then overwritten first.
+        # warm-up writes to the last slot, which stays masked until it is overwritten
         s = torch.cuda.Stream()
         s.wait_stream(torch.cuda.current_stream())
         with torch.cuda.stream(s), torch.no_grad():

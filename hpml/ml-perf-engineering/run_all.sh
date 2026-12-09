@@ -1,7 +1,6 @@
 #!/bin/bash
-# builds and runs every benchmark in this project on one machine, results go to results/
-# about 45 min on an RTX 4090 machine (CPU parts run on the same machine's CPU)
-# in mainland China set HF_ENDPOINT=https://hf-mirror.com first (DistilBERT, IMDB, Qwen2.5-7B are downloaded once)
+# runs every benchmark, results go to results/ (about 1 h on an RTX 4090)
+# QWEN_MODEL=/path/to/Qwen3-14B ./run_all.sh
 set -e
 cd "$(dirname "$0")"
 mkdir -p results
@@ -33,7 +32,7 @@ python inference/bench_decode.py --out results 2>&1 | tee results/decode_log.txt
 echo "== inference: CUDA graphs"
 python inference/bench_graphs.py --out results 2>&1 | tee results/graphs_log.txt
 
-echo "== inference: Qwen2.5-7B"
+echo "== inference: Qwen3-14B"
 python inference/bench_qwen.py --out results ${QWEN_MODEL:+--model $QWEN_MODEL} 2>&1 | tee results/qwen_log.txt
 
 echo "done, see results/"

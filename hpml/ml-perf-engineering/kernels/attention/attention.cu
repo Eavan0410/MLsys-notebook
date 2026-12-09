@@ -44,8 +44,7 @@ __global__ void output_kernel(int N, int d, const double *P, const double *V, do
     O[row * d + col] = sum;
 }
 
-// one block per query row; keys/values in tiles of TILE, running max m and sum l,
-// old partial results are rescaled by alpha = exp(m_old - m_new) when the max grows
+// one block per query row, online softmax over key tiles (running max m, sum l)
 __global__ void attn_tiled(int N, int d, double scale, const double *Q, const double *K, const double *V, double *O)
 {
     extern __shared__ double smem[];

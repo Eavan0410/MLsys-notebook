@@ -1,0 +1,53 @@
+{
+ "model": "/model/ModelScope/Qwen/Qwen3-14B",
+ "params": 14768307200,
+ "params_read_per_step": 13990394880,
+ "weight_gb": 27.98078976,
+ "runs": [
+  {
+   "batch": 1,
+   "prompt_len": 297,
+   "new_tokens": 64,
+   "eager_dynamic_profile": {
+    "n_kernels": 2301,
+    "kernel_ms": 36.90413300000001,
+    "wall_ms": 63.370279999617196,
+    "gpu_busy": 0.5823571080989849
+   },
+   "eager_dynamic_ms": 40.85516357421875,
+   "eager_static_ms": 49.512176513671875,
+   "graph_ms": 37.15654373168945,
+   "graph_profile": {
+    "n_kernels": 2630,
+    "kernel_ms": 37.305677999999844,
+    "wall_ms": 42.85918999994465,
+    "gpu_busy": 0.8704242427364592
+   },
+   "top1_agree_same_inputs": 1.0,
+   "identical_prefix_tokens": 64
+  },
+  {
+   "batch": 8,
+   "prompt_len": 297,
+   "new_tokens": 64,
+   "eager_dynamic_profile": {
+    "n_kernels": 2381,
+    "kernel_ms": 40.19250200000006,
+    "wall_ms": 62.815516000227944,
+    "gpu_busy": 0.6398499058712533
+   },
+   "eager_dynamic_ms": 42.73719024658203,
+   "eager_static_ms": 49.60488510131836,
+   "graph_ms": 39.494911193847656,
+   "graph_profile": {
+    "n_kernels": 2710,
+    "kernel_ms": 39.65345400000002,
+    "wall_ms": 45.94410599975163,
+    "gpu_busy": 0.8630803263472878
+   },
+   "top1_agree_same_inputs": 1.0,
+   "identical_prefix_tokens": 64
+  }
+ ],
+ "weight_read_ms": 30.94653453443755
+}

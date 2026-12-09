@@ -1,0 +1,15 @@
+{"bench": "matmul", "variant": "tiled", "n": 256, "median_ms": 0.0110, "p10_ms": 0.0100, "p90_ms": 0.0113, "reps": 20, "tflops": 3.039, "max_abs_err_vs_cublas": 3.34e-06}
+{"bench": "matmul", "variant": "regblock", "n": 256, "median_ms": 0.0102, "p10_ms": 0.0092, "p90_ms": 0.0113, "reps": 20, "tflops": 3.277, "max_abs_err_vs_cublas": 3.34e-06}
+{"bench": "matmul", "variant": "cublas", "n": 256, "median_ms": 0.0123, "p10_ms": 0.0113, "p90_ms": 0.0123, "reps": 20, "tflops": 2.731, "max_abs_err_vs_cublas": 0.00e+00}
+{"bench": "matmul", "variant": "tiled", "n": 512, "median_ms": 0.0451, "p10_ms": 0.0448, "p90_ms": 0.0461, "reps": 20, "tflops": 5.958, "max_abs_err_vs_cublas": 8.11e-06}
+{"bench": "matmul", "variant": "regblock", "n": 512, "median_ms": 0.0264, "p10_ms": 0.0255, "p90_ms": 0.0266, "reps": 20, "tflops": 10.168, "max_abs_err_vs_cublas": 8.11e-06}
+{"bench": "matmul", "variant": "cublas", "n": 512, "median_ms": 0.0183, "p10_ms": 0.0174, "p90_ms": 0.0192, "reps": 20, "tflops": 14.640, "max_abs_err_vs_cublas": 0.00e+00}
+{"bench": "matmul", "variant": "tiled", "n": 1024, "median_ms": 0.3133, "p10_ms": 0.3113, "p90_ms": 0.3133, "reps": 20, "tflops": 6.854, "max_abs_err_vs_cublas": 0.00e+00}
+{"bench": "matmul", "variant": "regblock", "n": 1024, "median_ms": 0.1610, "p10_ms": 0.1597, "p90_ms": 0.1620, "reps": 20, "tflops": 13.339, "max_abs_err_vs_cublas": 0.00e+00}
+{"bench": "matmul", "variant": "cublas", "n": 1024, "median_ms": 0.0551, "p10_ms": 0.0531, "p90_ms": 0.0562, "reps": 20, "tflops": 38.994, "max_abs_err_vs_cublas": 0.00e+00}
+{"bench": "matmul", "variant": "tiled", "n": 2048, "median_ms": 2.5999, "p10_ms": 2.5979, "p90_ms": 2.6010, "reps": 20, "tflops": 6.608, "max_abs_err_vs_cublas": 4.20e-05}
+{"bench": "matmul", "variant": "regblock", "n": 2048, "median_ms": 1.3097, "p10_ms": 1.3087, "p90_ms": 1.3107, "reps": 20, "tflops": 13.117, "max_abs_err_vs_cublas": 4.20e-05}
+{"bench": "matmul", "variant": "cublas", "n": 2048, "median_ms": 0.3327, "p10_ms": 0.3287, "p90_ms": 0.3369, "reps": 20, "tflops": 51.632, "max_abs_err_vs_cublas": 0.00e+00}
+{"bench": "matmul", "variant": "tiled", "n": 4096, "median_ms": 19.2679, "p10_ms": 19.2205, "p90_ms": 20.5780, "reps": 20, "tflops": 7.133, "max_abs_err_vs_cublas": 9.35e-05}
+{"bench": "matmul", "variant": "regblock", "n": 4096, "median_ms": 9.7464, "p10_ms": 9.7114, "p90_ms": 9.7534, "reps": 20, "tflops": 14.101, "max_abs_err_vs_cublas": 9.35e-05}
+{"bench": "matmul", "variant": "cublas", "n": 4096, "median_ms": 2.7146, "p10_ms": 2.5825, "p90_ms": 2.7218, "reps": 20, "tflops": 50.629, "max_abs_err_vs_cublas": 0.00e+00}
