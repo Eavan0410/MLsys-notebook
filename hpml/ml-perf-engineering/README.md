@@ -19,7 +19,7 @@ arithmetic intensity and the roofline model, instead of keeping them as four sep
 | Measurement itself | dot product, training step | warm-up, sync, distributions | correct timing first | forward looks like 5 ms without sync, really 106 ms |
 | Compute | DistilBERT training step | batch ×8 → time ×6.3, GPU busy 98.6% | lower precision | AMP 2.86×, TF32 1.82×, `torch.compile` only 1.02× |
 | Memory bandwidth | vector add, matmul, attention | achieved GB/s far below peak | coalescing, on-chip reuse, tiling | 3.06×, 1.85×, 1.74× |
-| Memory bandwidth (inference) | LLM decode | 4 FLOP/B vs 512 for prefill | fewer weight bytes (int4) | 3.2× higher decode limit, KL 0.0088 |
+| Memory bandwidth (inference) | LLM decode | 4 FLOP/B vs 512 for prefill; on the L4, batch-1 decode runs at 99% of the bandwidth roof | fewer weight bytes (int4, bf16) | bf16 decode 1.88× faster on the L4; int4 limit 3.2× higher, KL 0.0088 |
 | Memory capacity | KV cache | reserved but unused memory | paging, prefix sharing, scheduling | −33%, −52%, +19% throughput |
 
 Every number is a median over repeated runs after warm-up. Hardware: GCP g2-standard-12,
@@ -102,9 +102,45 @@ Built from scratch on TinyGPT (decoder with grouped-query attention).
 
 ![kv cache](figures/kv_cache_memory.png)
 
-**On the L4.** HW4 ran on a CPU. [experiments/l4_inference](experiments/l4_inference) repeats the
-prefill/decode study on the L4 with the HW4 model and a 1.4B model, in fp32 and bf16. Results will be
-added here.
+### 4.1 Prefill and decode on the L4
+
+HW4 ran on a CPU, so I repeated the prefill/decode study on the L4
+([experiments/l4_inference](experiments/l4_inference)). Two models with random weights: the HW4 timing
+model (100M parameters) and a larger one (1.4B: d_model 4096, 8 layers, 32 query / 8 KV heads), in fp32
+and bf16, prompts of 128 and 512 tokens, batch 1, 8 and 32. I first measured the roof with a large
+`W @ X`: fp32 250 GB/s and 12.2 TFLOP/s (ridge 49 FLOP/B), bf16 270 GB/s and 70.3 TFLOP/s (ridge 261).
+GPU logits match the CPU (max error 1.8e-6), and after removing a `.item()` call in the model there is
+no GPU→CPU sync inside a decode step.
+
+- **Decode is bandwidth bound.** For the 1.4B model at batch 1, an fp32 decode step takes 22.9 ms and
+  reading the weights once at 250 GB/s takes 22.6 ms, so it runs at 99% of the bandwidth roof.
+  bf16 halves the bytes and the step drops to 12.2 ms (1.88×). This is the same lever as int4 in HW4,
+  now measured on a GPU.
+- **Batching buys throughput almost for free.** bf16, batch 1 → 32: step time 12.2 → 19.7 ms (1.6×),
+  throughput 82 → 1,627 tokens/s (20×). Prefill at batch 32 reaches 18,120 tokens/s, 73% of the compute roof.
+- **A small model is launch bound, not bandwidth bound.** In bf16 the 100M model takes 3.3–3.6 ms per
+  decode step at batch 1, 8 and 32, although reading its weights takes only 0.7 ms. bf16 does not
+  help at all (3.07 → 3.33 ms). The profiler shows ~106 kernels per step and the GPU busy only 21% of
+  the time, so the CPU launching kernels is the limit. The fix would be CUDA Graphs or `torch.compile`,
+  not fewer bytes. Same lesson as the launch overhead in HW2 and HW3.
+- **Long context adds KV traffic.** 1.4B bf16 at batch 32: 19.7 ms with 128-token prompts, 39.8 ms
+  with 512. The roofline above only counts weights. The KV cache for 32 × 512 tokens is 512 MiB in bf16,
+  and the simple contiguous cache uses `torch.cat`, which copies all of it every step. This is exactly
+  the cost the paged cache in this section avoids.
+
+![l4 decode](figures/l4_decode.png)
+
+## Limitations
+
+- The attention kernels in HW3 are single-head and fp64, written to learn the idea, not to compete
+  with FlashAttention. The Triton vs SDPA timing is one small case (N = 2048, fp32), where SDPA probably
+  does not use its fastest backend.
+- HW4 quantization uses fake quantization (weights are dequantized back to fp32), so the int4 speed-up
+  is the bandwidth limit, not a measured int4 kernel. The paged cache and the scheduler run on a tiny
+  model on the CPU.
+- The L4 models have random weights (timing only). The contiguous KV cache and the missing CUDA Graphs
+  make decode slower than a real serving engine such as vLLM.
+- Most HW3 numbers come from a single run, and I only measured AMP speed and memory, not its accuracy.
 
 ## Code
 
@@ -120,6 +156,7 @@ figures/             make_figures.py and the plots above
 ```
 
 ```bash
+pip install -r requirements.txt
 cd src/inference && python -m pytest -q        # CPU only
 cd experiments/l4_inference && python run_l4.py
 cd figures && python make_figures.py

@@ -1,5 +1,5 @@
-# makes the figures in this folder from the measured numbers in docs/
-# python make_figures.py   (adds the L4 inference points if experiments/.../results/l4_results.json exists)
+# makes the figures in this folder from the measured numbers
+# python make_figures.py
 import json
 from pathlib import Path
 
@@ -16,9 +16,10 @@ plt.rcParams.update({
     "ytick.color": GRID, "axes.spines.top": False, "axes.spines.right": False, "figure.dpi": 150,
 })
 
-# L4 datasheet numbers (fp32)
-L4_BW = 300e9
-L4_FP32 = 30.3e12
+RES = json.loads(L4_RESULTS.read_text())
+# L4 roof measured by run_l4.py (fp32, TF32 off)
+L4_BW = RES["calibration"]["fp32"]["bandwidth"]
+L4_FP32 = RES["calibration"]["fp32"]["peak"]
 
 
 def roofline():
@@ -26,7 +27,7 @@ def roofline():
     xs = [10 ** (i / 20) for i in range(-50, 81)]
     ax.plot(xs, [min(L4_FP32, x * L4_BW) / 1e12 for x in xs], color=GRID, lw=2)
     ridge = L4_FP32 / L4_BW
-    ax.annotate(f"L4 fp32 roof\nridge ≈ {ridge:.0f} FLOP/B", (ridge, L4_FP32 / 1e12), xytext=(8, -28),
+    ax.annotate(f"L4 fp32 roof (measured)\nridge ≈ {ridge:.0f} FLOP/B", (ridge, L4_FP32 / 1e12), xytext=(-150, 14),
                 textcoords="offset points", color=GRID, fontsize=8)
 
     # (label, FLOP/byte, achieved TFLOP/s) from HW3, fp32
@@ -41,22 +42,32 @@ def roofline():
         ax.annotate(label, (x, y), xytext=(6, -3), textcoords="offset points", fontsize=8, color=TEXT)
     handles = [ax.scatter([], [], s=40, color=BLUE, label="CUDA kernels (HW3)")]
 
-    if L4_RESULTS.exists():
-        res = json.loads(L4_RESULTS.read_text())
-        pts = [r for r in res["phases"] if r["dtype"] == "fp32" and r["model"] == "large" and r["prompt"] == 128]
-        for r in pts:
-            n_lin = res["models"]["large"]["linear_weights"]
-            tokens = r["batch"] * (r["prompt"] if r["phase"] == "prefill" else 1)
-            y = 2 * tokens * n_lin / r["time"]["median"] / 1e12
-            ax.scatter(r["flop_per_byte"], y, s=40, color=ORANGE, edgecolor="white", linewidth=1.5, zorder=3)
-            ax.annotate(f"{r['phase']} b={r['batch']}", (r["flop_per_byte"], y), xytext=(6, -3),
-                        textcoords="offset points", fontsize=8, color=TEXT)
-        handles.append(ax.scatter([], [], s=40, color=ORANGE, label="LLM prefill / decode, 1.4B fp32 (L4)"))
+    for r in RES["phases"]:
+        if r["dtype"] != "fp32" or r["prompt"] != 128:
+            continue
+        if r["model"] == "small" and not (r["phase"] == "decode" and r["batch"] == 1):
+            continue
+        n_lin = RES["models"][r["model"]]["linear_weights"]
+        tokens = r["batch"] * (r["prompt"] if r["phase"] == "prefill" else 1)
+        y = 2 * tokens * n_lin / r["time"]["median"] / 1e12
+        color = ORANGE if r["model"] == "large" else AQUA
+        ax.scatter(r["flop_per_byte"], y, s=40, color=color, edgecolor="white", linewidth=1.5, zorder=3)
+        label = f"{r['phase']} b={r['batch']}" if r["model"] == "large" else "decode b=1"
+        if r["phase"] == "prefill":
+            dx, ha = {1: (0, "center"), 8: (-4, "right"), 32: (4, "left")}[r["batch"]]
+            ax.annotate(label, (r["flop_per_byte"], y), xytext=(dx, 8), textcoords="offset points", fontsize=8,
+                        color=TEXT, ha=ha)
+        else:
+            ax.annotate(label, (r["flop_per_byte"], y), xytext=(6, -3), textcoords="offset points", fontsize=8,
+                        color=TEXT)
+    handles.append(ax.scatter([], [], s=40, color=ORANGE, label="LLM 1.4B, prompt 128 (L4)"))
+    handles.append(ax.scatter([], [], s=40, color=AQUA, label="LLM 100M (L4), launch bound"))
 
     ax.set_xscale("log")
     ax.set_yscale("log")
     ax.set_xlabel("arithmetic intensity (FLOP / byte)")
     ax.set_ylabel("achieved TFLOP/s")
+    ax.set_ylim(5e-4, 60)
     ax.grid(True, which="major", color="#e5e5e5", lw=0.8)
     ax.legend(handles=handles, frameon=False, loc="upper left", fontsize=8)
     fig.tight_layout()
@@ -103,8 +114,43 @@ def kv_memory():
     fig.savefig(HERE / "kv_cache_memory.png")
 
 
+def l4_decode():
+    # decode step time and throughput vs batch, bf16, prompt 128
+    rows = [r for r in RES["phases"] if r["dtype"] == "bf16" and r["prompt"] == 128 and r["phase"] == "decode"]
+    bw = RES["calibration"]["bf16"]["bandwidth"]
+    names = {"large": "1.4B model", "small": "100M model"}
+    colors = {"large": ORANGE, "small": AQUA}
+    fig, axes = plt.subplots(1, 2, figsize=(8, 3))
+    for model in ["large", "small"]:
+        pts = sorted((r["batch"], r["time"]["median"] * 1e3) for r in rows if r["model"] == model)
+        b, ms = [p[0] for p in pts], [p[1] for p in pts]
+        weight_ms = RES["models"][model]["linear_weights"] * 2 / bw * 1e3
+        axes[0].plot(b, ms, marker="o", lw=2, color=colors[model])
+        axes[0].axhline(weight_ms, color=colors[model], lw=1, ls="--")
+        axes[0].annotate(names[model], (b[-1], ms[-1]), xytext=(6, 0), textcoords="offset points",
+                         fontsize=8, color=TEXT, va="center")
+        tps = [x * 1e3 / t for x, t in zip(b, ms)]
+        axes[1].plot(b, tps, marker="o", lw=2, color=colors[model])
+        axes[1].annotate(names[model], (b[-1], tps[-1]), xytext=(6, 0), textcoords="offset points",
+                         fontsize=8, color=TEXT, va="center")
+    axes[0].set_title("decode step time (dashed: time to read the weights once)", fontsize=8, loc="left", color=TEXT)
+    axes[0].set_ylabel("ms")
+    axes[0].set_ylim(0, 22)
+    axes[1].set_title("decode throughput", fontsize=8, loc="left", color=TEXT)
+    axes[1].set_ylabel("tokens/s")
+    for ax in axes:
+        ax.set_xscale("log", base=2)
+        ax.set_xticks([1, 8, 32], ["1", "8", "32"])
+        ax.set_xlabel("batch size")
+        ax.set_xlim(0.8, 110)
+        ax.grid(True, color="#e5e5e5", lw=0.8)
+    fig.tight_layout()
+    fig.savefig(HERE / "l4_decode.png")
+
+
 if __name__ == "__main__":
     roofline()
+    l4_decode()
     training()
     kv_memory()
     print("done")
