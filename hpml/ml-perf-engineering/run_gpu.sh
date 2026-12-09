@@ -1,11 +1,11 @@
 #!/bin/bash
-# builds and runs every GPU benchmark, results go to results/
-#   ./run_gpu.sh                    kernels, microbenchmarks, training (~10 min on an L4)
-#   ./run_gpu.sh --with-inference   also the LLM prefill/decode benchmark (~10 min more)
+# builds and runs every GPU benchmark, results go to results/   (~40 min on an RTX 4090)
+# in mainland China set HF_ENDPOINT=https://hf-mirror.com first (DistilBERT, IMDB, Qwen2.5-7B are downloaded once)
 set -e
 cd "$(dirname "$0")"
 mkdir -p results
 make ARCH=${ARCH:-sm_89}
+nvidia-smi --query-gpu=name,driver_version,memory.total,clocks.max.sm --format=csv > results/gpu.txt
 
 echo "== kernels"
 ./build/vecadd | tee results/vecadd.jsonl
@@ -20,10 +20,13 @@ echo "== launch overhead and transfers"
 echo "== training"
 python training/train_bench.py --out results 2>&1 | tee results/train_log.txt
 
-if [ "$1" == "--with-inference" ]; then
-    echo "== inference"
-    python inference/bench_l4.py --out results 2>&1 | tee results/results_log.txt
-fi
+echo "== inference: roofline, prefill vs decode"
+python inference/bench_decode.py --out results 2>&1 | tee results/decode_log.txt
 
-nvidia-smi --query-gpu=name,driver_version,clocks.max.sm --format=csv > results/gpu.txt
+echo "== inference: CUDA graphs"
+python inference/bench_graphs.py --out results 2>&1 | tee results/graphs_log.txt
+
+echo "== inference: Qwen2.5-7B"
+python inference/bench_qwen.py --out results ${QWEN_MODEL:+--model $QWEN_MODEL} 2>&1 | tee results/qwen_log.txt
+
 echo "done, see results/"

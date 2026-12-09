@@ -1,6 +1,6 @@
 # prefill vs decode on one GPU, read against a measured roofline
-# python bench_l4.py          full run
-# python bench_l4.py --smoke  small test, works on cpu
+# python bench_decode.py          full run
+# python bench_decode.py --smoke  small test, works on cpu
 import argparse
 import json
 import platform
@@ -20,8 +20,8 @@ VOCAB = 40
 MODELS = {
     # ~100M params
     "small": dict(d_model=1536, n_layers=4, n_heads=24, n_kv_heads=6, max_len=1024),
-    # bigger model, ~1.4B params
-    "large": dict(d_model=4096, n_layers=8, n_heads=32, n_kv_heads=8, max_len=1024),
+    # ~5.6B params, few wide layers so reading the weights dominates a decode step
+    "large": dict(d_model=8192, n_layers=8, n_heads=64, n_kv_heads=16, max_len=1024),
 }
 DTYPES = {"fp32": torch.float32, "bf16": torch.bfloat16}
 
@@ -284,7 +284,7 @@ def main():
 
     out = Path(args.out)
     out.mkdir(exist_ok=True)
-    name = "smoke.json" if args.smoke else "l4_results.json"
+    name = "smoke.json" if args.smoke else "decode_results.json"
     (out / name).write_text(json.dumps(results, indent=1))
     print(f"\nwrote {out / name}")
 

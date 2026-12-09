@@ -7,7 +7,7 @@ training step, to LLM inference. At every level I ask the same question: **is th
 by memory bandwidth, or by something outside the GPU?** Every answer is read against the same roofline,
 which I measured on this GPU, and every optimization is chosen from that answer.
 
-![roofline](figures/roofline_l4.png)
+![roofline](figures/roofline.png)
 
 **Main findings**
 
@@ -140,7 +140,7 @@ kernels per step and the GPU busy only 21% of the time. The limit is the CPU dis
 the same overhead measured in section 1. Fewer bytes cannot fix this; CUDA Graphs or `torch.compile`
 would.
 
-![decode](figures/l4_decode.png)
+![decode](figures/decode.png)
 
 ### 4.3 The KV cache
 
@@ -210,7 +210,7 @@ figures/      make_figures.py and the plots
 
 ```bash
 pip install -r requirements.txt
-./run_gpu.sh --with-inference           # every GPU number in this README, ~20 min on an L4
+./run_gpu.sh                            # every GPU number in this README, ~40 min on an RTX 4090
 cd inference && python -m pytest -q     # CPU tests for quantization, KV caches, scheduler
 cd figures && python make_figures.py
 ```

@@ -6,7 +6,7 @@
 每一层都问同一个问题：**它受计算限制、受显存带宽限制，还是卡在 GPU 之外？** 所有答案都对照同一条在这张 GPU 上实测的
 Roofline，每个优化手段都根据这个答案来选。
 
-![roofline](figures/roofline_l4.png)
+![roofline](figures/roofline.png)
 
 **主要结论**
 
@@ -117,7 +117,7 @@ batch 1 时一步 decode 基本就是读一遍权重：实测 22.9 ms，按 250 
 （3.33 vs 3.07 ms）。profiler 显示每步约 106 个 kernel，GPU 只有 21% 的时间在忙。瓶颈是 CPU 发射小 kernel，也就是第 1 节测过
 的那种开销。减少字节解决不了，CUDA Graphs 或 `torch.compile` 才行。
 
-![decode](figures/l4_decode.png)
+![decode](figures/decode.png)
 
 ### 4.3 KV cache
 
@@ -176,7 +176,7 @@ figures/      make_figures.py 和图
 
 ```bash
 pip install -r requirements.txt
-./run_gpu.sh --with-inference           # 复现本文所有 GPU 数字，L4 上约 20 分钟
+./run_gpu.sh                            # 复现本文所有 GPU 数字，RTX 4090 上约 40 分钟
 cd inference && python -m pytest -q     # 量化、KV cache、调度器的 CPU 测试
 cd figures && python make_figures.py
 ```

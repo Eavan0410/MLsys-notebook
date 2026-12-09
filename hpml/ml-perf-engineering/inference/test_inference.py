@@ -66,3 +66,23 @@ def test_scheduler_respects_memory():
     finish = memory_aware_batching(reqs, max_batch=8, num_blocks=8)
     assert all(f is not None for f in finish)
     assert max(finish) > 5  # pool only fits 2 requests at a time
+
+
+def test_static_decode_matches_contiguous():
+    from static_decode import StaticKVCache, decode_step
+
+    torch.manual_seed(0)
+    m = TinyGPT(30, d_model=64, n_layers=2, n_heads=8, n_kv_heads=2, max_len=64).eval()
+    prompt = torch.randint(0, 30, (3, 10))
+    with torch.no_grad():
+        ref = ContiguousKVCache()
+        nxt = m(prompt, ref)[:, -1:].argmax(-1)
+        static = StaticKVCache(m, batch=3, max_len=32, device="cpu", dtype=torch.float32)
+        static.load(ref)
+        slots = torch.arange(32)
+        for step in range(5):  # several steps, so the cache writes are checked too
+            pos = 10 + step
+            a = m(nxt, ref, pos_offset=pos)
+            b = decode_step(m, nxt, static, torch.tensor([pos]), slots)
+            assert torch.allclose(a, b, atol=1e-5)
+            nxt = a[:, -1:].argmax(-1)
