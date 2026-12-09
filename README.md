@@ -2,9 +2,9 @@
 
 **English** | [中文](README.zh-CN.md)
 
-Projects and notes from the ML and ML-systems courses I take or study on my own.
-Each course has its own folder. Inside it, every project is self-contained (report, code,
-measurements), and `notes/` holds my lecture notes.
+Technical projects from the ML and ML-systems courses I take or study on my own.
+Each course has its own folder, and every project inside it is self-contained (report, code,
+measurements).
 
 ## Courses
 
@@ -20,7 +20,6 @@ More courses will be added (Machine Learning, Quantum Machine Learning, Stanford
 MLsys-notebook/
 ├── <course>/
 │   ├── README.md        # course info + list of projects
-│   ├── <project>/       # one folder per project
-│   └── notes/           # lecture notes
+│   └── <project>/       # one folder per project
 └── ...
 ```
