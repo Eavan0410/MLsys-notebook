@@ -11,7 +11,7 @@
 | --- | --- | --- |
 | [hpml](hpml) | 高性能机器学习（COMS 6998），哥大，2026 秋 | [ml-perf-engineering](hpml/ml-perf-engineering)：一张 GPU 上 Transformer 的时间花在哪（算子 → 训练 → LLM 推理） |
 
-之后会陆续加入：机器学习、量子机器学习、Stanford CS336。
+之后会陆续加入更多课程：机器学习、深度学习、量子优化与机器学习、强化学习、Stanford CS336......
 
 ## 目录结构
 
