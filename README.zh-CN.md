@@ -6,8 +6,8 @@
 
 | 项目 | 课程 | 研究问题 |
 | --- | --- | --- |
-| [hpml--ml-perf-engineering](hpml--ml-perf-engineering/README.zh-CN.md) | 高性能机器学习 · COMS 6998 | 从单个算子到训练和推理，Transformer 在一张 GPU 上的时间花在哪里？ |
-| [ai--intelligent-agents](ai--intelligent-agents/README.zh-CN.md) | 人工智能 · COMS W4701 | 搜索、学到的表示和环境反馈如何影响智能体的决策？ |
+| [ml-perf-engineering](ml-perf-engineering/README.zh-CN.md) | 高性能机器学习 · COMS 6998 | 从单个算子到训练和推理，Transformer 在一张 GPU 上的时间花在哪里？ |
+| [intelligent-agents](intelligent-agents/README.zh-CN.md) | 人工智能 · COMS W4701 | 搜索、学到的表示和环境反馈如何影响智能体的决策？ |
 
 这两门课都开设于哥伦比亚大学 2026 年秋季学期。点击项目名可查看实验结果和复现步骤。
 
