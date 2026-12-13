@@ -1,0 +1,10333 @@
+{
+  "prediction": {
+    "n": 12034,
+    "mean_points": 249.814525511052,
+    "errors": {
+      "constant": {
+        "mae": 150.8156463387528,
+        "rmse": 250.5489692365455
+      },
+      "raw": {
+        "mae": 143.93893906662984,
+        "rmse": 237.72372413224386
+      },
+      "scaled": {
+        "mae": 412.35528312981444,
+        "rmse": 597.3347242605806
+      }
+    }
+  },
+  "decisions": [
+    {
+      "seed": 300,
+      "turn": 0,
+      "best": 89.5,
+      "best_with_move": 89.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 86.0,
+        "raw": 83.5,
+        "scaled": 83.5
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 25,
+      "best": 205.25,
+      "best_with_move": 209.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 196.5,
+        "raw": 199.5,
+        "scaled": 199.5
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 50,
+      "best": 179.0,
+      "best_with_move": 179.0,
+      "immediate": {
+        "hand": 40,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 98.75,
+        "raw": 179.0,
+        "scaled": 179.0
+      },
+      "empties": {
+        "hand": 11,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 75,
+      "best": 357.5,
+      "best_with_move": 365.25,
+      "immediate": {
+        "hand": 20,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 344.5,
+        "raw": 289.25,
+        "scaled": 289.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 100,
+      "best": 178.0,
+      "best_with_move": 178.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 172.75,
+        "raw": 156.5,
+        "scaled": 156.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 125,
+      "best": 325.25,
+      "best_with_move": 325.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 216.75,
+        "raw": 325.25,
+        "scaled": 325.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 150,
+      "best": 302.0,
+      "best_with_move": 310.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 239.0,
+        "raw": 268.25,
+        "scaled": 268.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 175,
+      "best": 320.5,
+      "best_with_move": 324.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 320.5,
+        "raw": 194.0,
+        "scaled": 194.0
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 200,
+      "best": 161.25,
+      "best_with_move": 165.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 135.5,
+        "raw": 129.5,
+        "scaled": 129.5
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 225,
+      "best": 133.75,
+      "best_with_move": 141.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 133.75,
+        "raw": 127.25,
+        "scaled": 127.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 250,
+      "best": 1086.75,
+      "best_with_move": 1086.75,
+      "immediate": {
+        "hand": 72,
+        "raw": 72,
+        "scaled": 72
+      },
+      "chosen": {
+        "hand": 1013.75,
+        "raw": 489.25,
+        "scaled": 489.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 275,
+      "best": 226.0,
+      "best_with_move": 226.0,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 193.75,
+        "raw": 201.0,
+        "scaled": 201.0
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 300,
+      "best": 328.75,
+      "best_with_move": 340.0,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 324.0,
+        "raw": 226.0,
+        "scaled": 226.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 325,
+      "best": 178.0,
+      "best_with_move": 178.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 165.75,
+        "raw": 165.5,
+        "scaled": 165.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 350,
+      "best": 360.75,
+      "best_with_move": 360.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 223.75,
+        "raw": 327.5,
+        "scaled": 327.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 375,
+      "best": 633.25,
+      "best_with_move": 637.25,
+      "immediate": {
+        "hand": 32,
+        "raw": 32,
+        "scaled": 32
+      },
+      "chosen": {
+        "hand": 464.5,
+        "raw": 534.0,
+        "scaled": 534.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 400,
+      "best": 159.25,
+      "best_with_move": 159.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 159.25,
+        "raw": 132.75,
+        "scaled": 132.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 425,
+      "best": 300.0,
+      "best_with_move": 300.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 204.0,
+        "raw": 300.0,
+        "scaled": 300.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 450,
+      "best": 309.25,
+      "best_with_move": 309.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 309.25,
+        "raw": 162.25,
+        "scaled": 162.25
+      },
+      "empties": {
+        "hand": 2,
+        "raw": 2,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 475,
+      "best": 222.0,
+      "best_with_move": 222.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 149.5,
+        "raw": 222.0,
+        "scaled": 222.0
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 2,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 500,
+      "best": 216.0,
+      "best_with_move": 216.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 181.5,
+        "raw": 216.0,
+        "scaled": 206.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 5,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 525,
+      "best": 205.0,
+      "best_with_move": 237.0,
+      "immediate": {
+        "hand": 32,
+        "raw": 32,
+        "scaled": 32
+      },
+      "chosen": {
+        "hand": 173.25,
+        "raw": 189.25,
+        "scaled": 189.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 550,
+      "best": 362.0,
+      "best_with_move": 366.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 362.0,
+        "raw": 362.0,
+        "scaled": 362.0
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 575,
+      "best": 183.0,
+      "best_with_move": 191.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 183.0,
+        "raw": 178.25,
+        "scaled": 178.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 600,
+      "best": 591.5,
+      "best_with_move": 591.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 591.5,
+        "raw": 226.5,
+        "scaled": 226.5
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 625,
+      "best": 178.75,
+      "best_with_move": 181.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 163.75,
+        "raw": 160.25,
+        "scaled": 177.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 650,
+      "best": 182.75,
+      "best_with_move": 182.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 151.75,
+        "raw": 169.25,
+        "scaled": 169.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 675,
+      "best": 250.0,
+      "best_with_move": 250.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 235.75,
+        "raw": 181.5,
+        "scaled": 181.5
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 700,
+      "best": 187.75,
+      "best_with_move": 207.75,
+      "immediate": {
+        "hand": 20,
+        "raw": 20,
+        "scaled": 20
+      },
+      "chosen": {
+        "hand": 137.75,
+        "raw": 187.75,
+        "scaled": 187.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 725,
+      "best": 131.5,
+      "best_with_move": 139.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 111.25,
+        "raw": 131.5,
+        "scaled": 131.5
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 750,
+      "best": 185.75,
+      "best_with_move": 189.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 144.5,
+        "raw": 144.0,
+        "scaled": 144.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 775,
+      "best": 331.25,
+      "best_with_move": 339.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 331.25,
+        "raw": 244.75,
+        "scaled": 244.75
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 800,
+      "best": 139.25,
+      "best_with_move": 139.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 131.25,
+        "raw": 108.0,
+        "scaled": 108.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 825,
+      "best": 245.75,
+      "best_with_move": 245.75,
+      "immediate": {
+        "hand": 20,
+        "raw": 20,
+        "scaled": 20
+      },
+      "chosen": {
+        "hand": 202.75,
+        "raw": 209.5,
+        "scaled": 209.5
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 850,
+      "best": 279.75,
+      "best_with_move": 283.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 258.5,
+        "raw": 190.0,
+        "scaled": 190.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 875,
+      "best": 571.75,
+      "best_with_move": 571.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 340.5,
+        "raw": 571.75,
+        "scaled": 571.75
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 900,
+      "best": 160.25,
+      "best_with_move": 168.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 160.25,
+        "raw": 28.5,
+        "scaled": 28.5
+      },
+      "empties": {
+        "hand": 2,
+        "raw": 2,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 300,
+      "turn": 925,
+      "best": 188.0,
+      "best_with_move": 188.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 181.25,
+        "raw": 188.0,
+        "scaled": 181.25
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 2,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 0,
+      "best": 90.0,
+      "best_with_move": 90.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 89.75,
+        "raw": 88.75,
+        "scaled": 88.75
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 25,
+      "best": 198.75,
+      "best_with_move": 206.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 196.0,
+        "raw": 187.0,
+        "scaled": 187.0
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 50,
+      "best": 230.0,
+      "best_with_move": 230.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 130.0,
+        "raw": 230.0,
+        "scaled": 230.0
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 75,
+      "best": 348.5,
+      "best_with_move": 360.5,
+      "immediate": {
+        "hand": 32,
+        "raw": 12,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 317.0,
+        "raw": 342.0,
+        "scaled": 342.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 100,
+      "best": 167.25,
+      "best_with_move": 167.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 134.25,
+        "raw": 167.25,
+        "scaled": 167.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 125,
+      "best": 399.5,
+      "best_with_move": 399.5,
+      "immediate": {
+        "hand": 256,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 137.75,
+        "raw": 392.25,
+        "scaled": 392.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 150,
+      "best": 201.5,
+      "best_with_move": 201.5,
+      "immediate": {
+        "hand": 12,
+        "raw": 12,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 173.5,
+        "raw": 171.25,
+        "scaled": 171.25
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 175,
+      "best": 240.75,
+      "best_with_move": 240.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 231.75,
+        "raw": 185.0,
+        "scaled": 185.0
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 200,
+      "best": 354.0,
+      "best_with_move": 371.5,
+      "immediate": {
+        "hand": 72,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 295.5,
+        "raw": 320.75,
+        "scaled": 320.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 225,
+      "best": 229.75,
+      "best_with_move": 229.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 226.75,
+        "raw": 218.0,
+        "scaled": 218.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 250,
+      "best": 162.25,
+      "best_with_move": 166.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 162.25,
+        "raw": 141.25,
+        "scaled": 141.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 275,
+      "best": 606.75,
+      "best_with_move": 614.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 606.75,
+        "raw": 524.75,
+        "scaled": 524.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 300,
+      "best": 147.75,
+      "best_with_move": 147.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 139.0,
+        "raw": 147.75,
+        "scaled": 147.75
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 325,
+      "best": 247.25,
+      "best_with_move": 251.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 235.75,
+        "raw": 228.0,
+        "scaled": 228.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 350,
+      "best": 546.0,
+      "best_with_move": 546.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 546.0,
+        "raw": 546.0,
+        "scaled": 546.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 375,
+      "best": 217.0,
+      "best_with_move": 225.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 217.0,
+        "raw": 205.25,
+        "scaled": 205.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 400,
+      "best": 154.25,
+      "best_with_move": 158.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 154.25,
+        "raw": 144.25,
+        "scaled": 144.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 425,
+      "best": 206.0,
+      "best_with_move": 206.0,
+      "immediate": {
+        "hand": 12,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 186.25,
+        "raw": 206.0,
+        "scaled": 206.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 450,
+      "best": 307.75,
+      "best_with_move": 307.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 307.75,
+        "raw": 307.75,
+        "scaled": 307.75
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 301,
+      "turn": 475,
+      "best": 192.0,
+      "best_with_move": 192.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 96.75,
+        "raw": 0.0,
+        "scaled": 0.0
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 0,
+      "best": 85.0,
+      "best_with_move": 85.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 83.5,
+        "raw": 81.0,
+        "scaled": 81.0
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 25,
+      "best": 199.5,
+      "best_with_move": 199.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 187.25,
+        "raw": 179.5,
+        "scaled": 179.5
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 10,
+        "scaled": 10
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 50,
+      "best": 174.25,
+      "best_with_move": 174.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 174.25,
+        "raw": 134.25,
+        "scaled": 134.25
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 75,
+      "best": 367.0,
+      "best_with_move": 382.5,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 366.5,
+        "raw": 323.5,
+        "scaled": 323.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 100,
+      "best": 223.5,
+      "best_with_move": 227.5,
+      "immediate": {
+        "hand": 44,
+        "raw": 44,
+        "scaled": 44
+      },
+      "chosen": {
+        "hand": 182.5,
+        "raw": 140.0,
+        "scaled": 140.0
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 125,
+      "best": 298.5,
+      "best_with_move": 306.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 219.5,
+        "raw": 298.5,
+        "scaled": 298.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 150,
+      "best": 649.25,
+      "best_with_move": 657.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 649.25,
+        "raw": 485.0,
+        "scaled": 485.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 175,
+      "best": 194.0,
+      "best_with_move": 198.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 194.0,
+        "raw": 146.75,
+        "scaled": 146.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 200,
+      "best": 358.5,
+      "best_with_move": 374.5,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 358.5,
+        "raw": 222.25,
+        "scaled": 222.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 225,
+      "best": 219.25,
+      "best_with_move": 223.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 217.0,
+        "raw": 200.5,
+        "scaled": 200.5
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 250,
+      "best": 582.5,
+      "best_with_move": 582.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 363.0,
+        "raw": 417.5,
+        "scaled": 417.5
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 275,
+      "best": 213.25,
+      "best_with_move": 234.25,
+      "immediate": {
+        "hand": 40,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 170.5,
+        "raw": 213.25,
+        "scaled": 213.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 300,
+      "best": 301.75,
+      "best_with_move": 301.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 272.75,
+        "raw": 301.75,
+        "scaled": 301.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 325,
+      "best": 193.0,
+      "best_with_move": 197.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 193.0,
+        "raw": 172.75,
+        "scaled": 172.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 350,
+      "best": 203.75,
+      "best_with_move": 203.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 195.0,
+        "raw": 154.25,
+        "scaled": 154.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 375,
+      "best": 202.75,
+      "best_with_move": 206.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 110.25,
+        "raw": 202.75,
+        "scaled": 202.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 400,
+      "best": 266.5,
+      "best_with_move": 270.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 266.5,
+        "raw": 231.25,
+        "scaled": 231.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 425,
+      "best": 449.0,
+      "best_with_move": 453.0,
+      "immediate": {
+        "hand": 20,
+        "raw": 20,
+        "scaled": 20
+      },
+      "chosen": {
+        "hand": 370.5,
+        "raw": 369.5,
+        "scaled": 369.5
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 302,
+      "turn": 450,
+      "best": 8.0,
+      "best_with_move": 12.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 8.0,
+        "raw": 8.0,
+        "scaled": 8.0
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 0,
+      "best": 97.25,
+      "best_with_move": 97.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 81.5,
+        "raw": 97.25,
+        "scaled": 97.25
+      },
+      "empties": {
+        "hand": 15,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 25,
+      "best": 193.0,
+      "best_with_move": 193.0,
+      "immediate": {
+        "hand": 24,
+        "raw": 24,
+        "scaled": 24
+      },
+      "chosen": {
+        "hand": 165.75,
+        "raw": 155.25,
+        "scaled": 155.25
+      },
+      "empties": {
+        "hand": 11,
+        "raw": 11,
+        "scaled": 11
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 50,
+      "best": 218.25,
+      "best_with_move": 218.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 154.75,
+        "raw": 218.25,
+        "scaled": 218.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 75,
+      "best": 341.5,
+      "best_with_move": 341.5,
+      "immediate": {
+        "hand": 64,
+        "raw": 64,
+        "scaled": 64
+      },
+      "chosen": {
+        "hand": 237.5,
+        "raw": 149.5,
+        "scaled": 149.5
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 100,
+      "best": 160.0,
+      "best_with_move": 160.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 151.5,
+        "raw": 123.5,
+        "scaled": 123.5
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 125,
+      "best": 143.0,
+      "best_with_move": 143.0,
+      "immediate": {
+        "hand": 24,
+        "raw": 24,
+        "scaled": 24
+      },
+      "chosen": {
+        "hand": 119.0,
+        "raw": 115.0,
+        "scaled": 115.0
+      },
+      "empties": {
+        "hand": 11,
+        "raw": 11,
+        "scaled": 11
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 150,
+      "best": 217.75,
+      "best_with_move": 219.0,
+      "immediate": {
+        "hand": 32,
+        "raw": 32,
+        "scaled": 32
+      },
+      "chosen": {
+        "hand": 187.0,
+        "raw": 164.5,
+        "scaled": 164.5
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 175,
+      "best": 206.25,
+      "best_with_move": 206.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 192.25,
+        "raw": 199.5,
+        "scaled": 199.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 200,
+      "best": 131.5,
+      "best_with_move": 135.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 124.75,
+        "raw": 102.5,
+        "scaled": 102.5
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 225,
+      "best": 239.0,
+      "best_with_move": 239.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 161.5,
+        "raw": 239.0,
+        "scaled": 239.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 250,
+      "best": 324.25,
+      "best_with_move": 328.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 221.75,
+        "raw": 324.25,
+        "scaled": 324.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 275,
+      "best": 388.75,
+      "best_with_move": 392.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 184.75,
+        "raw": 127.0,
+        "scaled": 127.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 300,
+      "best": 807.5,
+      "best_with_move": 811.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 634.75,
+        "raw": 677.75,
+        "scaled": 677.75
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 325,
+      "best": 199.75,
+      "best_with_move": 199.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 187.75,
+        "raw": 199.75,
+        "scaled": 173.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 350,
+      "best": 344.0,
+      "best_with_move": 344.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 198.0,
+        "raw": 279.75,
+        "scaled": 279.75
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 375,
+      "best": 290.5,
+      "best_with_move": 290.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 287.0,
+        "raw": 287.0,
+        "scaled": 287.0
+      },
+      "empties": {
+        "hand": 2,
+        "raw": 2,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 400,
+      "best": 252.25,
+      "best_with_move": 252.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 194.5,
+        "raw": 186.5,
+        "scaled": 186.5
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 425,
+      "best": 185.0,
+      "best_with_move": 185.0,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 166.0,
+        "raw": 158.25,
+        "scaled": 158.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 450,
+      "best": 176.25,
+      "best_with_move": 176.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 150.5,
+        "raw": 149.25,
+        "scaled": 149.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 500,
+      "best": 572.25,
+      "best_with_move": 572.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 505.25,
+        "raw": 153.5,
+        "scaled": 153.5
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 525,
+      "best": 794.5,
+      "best_with_move": 798.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 794.5,
+        "raw": 424.75,
+        "scaled": 403.75
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 2,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 550,
+      "best": 609.75,
+      "best_with_move": 625.75,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 269.0,
+        "raw": 609.75,
+        "scaled": 609.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 303,
+      "turn": 575,
+      "best": 349.75,
+      "best_with_move": 349.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 157.0,
+        "raw": 349.75,
+        "scaled": 349.75
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 0,
+      "best": 92.75,
+      "best_with_move": 92.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 89.5,
+        "raw": 85.5,
+        "scaled": 85.5
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 25,
+      "best": 176.75,
+      "best_with_move": 176.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 176.75,
+        "raw": 175.25,
+        "scaled": 175.25
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 50,
+      "best": 146.0,
+      "best_with_move": 150.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 137.5,
+        "raw": 146.0,
+        "scaled": 146.0
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 75,
+      "best": 320.75,
+      "best_with_move": 324.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 319.75,
+        "raw": 306.75,
+        "scaled": 306.75
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 100,
+      "best": 210.5,
+      "best_with_move": 226.5,
+      "immediate": {
+        "hand": 16,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 206.25,
+        "raw": 206.75,
+        "scaled": 206.75
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 125,
+      "best": 468.25,
+      "best_with_move": 472.25,
+      "immediate": {
+        "hand": 36,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 152.5,
+        "raw": 468.25,
+        "scaled": 468.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 150,
+      "best": 343.0,
+      "best_with_move": 351.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 136.5,
+        "raw": 343.0,
+        "scaled": 343.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 175,
+      "best": 218.0,
+      "best_with_move": 218.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 195.25,
+        "raw": 218.0,
+        "scaled": 218.0
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 200,
+      "best": 214.75,
+      "best_with_move": 214.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 183.25,
+        "raw": 214.75,
+        "scaled": 214.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 225,
+      "best": 354.25,
+      "best_with_move": 358.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 354.25,
+        "raw": 306.25,
+        "scaled": 306.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 250,
+      "best": 131.5,
+      "best_with_move": 135.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 131.5,
+        "raw": 117.75,
+        "scaled": 117.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 275,
+      "best": 391.75,
+      "best_with_move": 399.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 302.75,
+        "raw": 391.75,
+        "scaled": 391.75
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 300,
+      "best": 763.25,
+      "best_with_move": 771.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 226.25,
+        "raw": 763.25,
+        "scaled": 763.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 325,
+      "best": 943.0,
+      "best_with_move": 943.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 386.75,
+        "raw": 943.0,
+        "scaled": 943.0
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 350,
+      "best": 969.0,
+      "best_with_move": 969.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 848.5,
+        "raw": 969.0,
+        "scaled": 969.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 375,
+      "best": 182.25,
+      "best_with_move": 182.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 169.75,
+        "raw": 182.25,
+        "scaled": 182.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 400,
+      "best": 216.5,
+      "best_with_move": 221.5,
+      "immediate": {
+        "hand": 20,
+        "raw": 20,
+        "scaled": 20
+      },
+      "chosen": {
+        "hand": 156.75,
+        "raw": 201.5,
+        "scaled": 201.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 425,
+      "best": 606.0,
+      "best_with_move": 606.0,
+      "immediate": {
+        "hand": 24,
+        "raw": 24,
+        "scaled": 24
+      },
+      "chosen": {
+        "hand": 259.25,
+        "raw": 446.0,
+        "scaled": 446.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 450,
+      "best": 354.0,
+      "best_with_move": 366.0,
+      "immediate": {
+        "hand": 12,
+        "raw": 12,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 316.5,
+        "raw": 316.5,
+        "scaled": 316.5
+      },
+      "empties": {
+        "hand": 2,
+        "raw": 2,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 475,
+      "best": 158.25,
+      "best_with_move": 166.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 69.25,
+        "raw": 158.25,
+        "scaled": 158.25
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 500,
+      "best": 1230.0,
+      "best_with_move": 1238.0,
+      "immediate": {
+        "hand": 1032,
+        "raw": 1032,
+        "scaled": 1032
+      },
+      "chosen": {
+        "hand": 206.0,
+        "raw": 179.25,
+        "scaled": 179.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 525,
+      "best": 259.0,
+      "best_with_move": 267.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 259.0,
+        "raw": 170.75,
+        "scaled": 170.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 550,
+      "best": 366.0,
+      "best_with_move": 375.75,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 359.75,
+        "raw": 313.5,
+        "scaled": 313.5
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 575,
+      "best": 167.75,
+      "best_with_move": 167.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 167.75,
+        "raw": 143.75,
+        "scaled": 143.75
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 600,
+      "best": 255.0,
+      "best_with_move": 271.0,
+      "immediate": {
+        "hand": 16,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 199.25,
+        "raw": 161.0,
+        "scaled": 161.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 625,
+      "best": 319.25,
+      "best_with_move": 319.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 190.0,
+        "raw": 319.25,
+        "scaled": 319.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 650,
+      "best": 346.25,
+      "best_with_move": 346.25,
+      "immediate": {
+        "hand": 32,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 212.75,
+        "raw": 346.25,
+        "scaled": 346.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 675,
+      "best": 146.75,
+      "best_with_move": 146.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 132.25,
+        "raw": 135.25,
+        "scaled": 135.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 700,
+      "best": 169.25,
+      "best_with_move": 173.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 129.75,
+        "raw": 141.75,
+        "scaled": 141.75
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 304,
+      "turn": 725,
+      "best": 638.25,
+      "best_with_move": 642.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 255.75,
+        "raw": 638.25,
+        "scaled": 638.25
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 0,
+      "best": 89.75,
+      "best_with_move": 89.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 77.5,
+        "raw": 84.5,
+        "scaled": 84.5
+      },
+      "empties": {
+        "hand": 15,
+        "raw": 15,
+        "scaled": 15
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 25,
+      "best": 198.5,
+      "best_with_move": 198.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 170.25,
+        "raw": 198.5,
+        "scaled": 198.5
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 50,
+      "best": 161.75,
+      "best_with_move": 164.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 153.25,
+        "raw": 160.25,
+        "scaled": 160.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 75,
+      "best": 329.5,
+      "best_with_move": 329.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 329.5,
+        "raw": 268.25,
+        "scaled": 268.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 100,
+      "best": 139.25,
+      "best_with_move": 147.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 139.25,
+        "raw": 128.25,
+        "scaled": 128.25
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 125,
+      "best": 625.75,
+      "best_with_move": 625.75,
+      "immediate": {
+        "hand": 16,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 600.5,
+        "raw": 429.25,
+        "scaled": 429.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 150,
+      "best": 212.75,
+      "best_with_move": 216.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 212.75,
+        "raw": 186.0,
+        "scaled": 186.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 175,
+      "best": 233.0,
+      "best_with_move": 237.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 233.0,
+        "raw": 230.5,
+        "scaled": 230.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 200,
+      "best": 203.5,
+      "best_with_move": 203.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 188.5,
+        "raw": 184.0,
+        "scaled": 184.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 225,
+      "best": 985.25,
+      "best_with_move": 989.25,
+      "immediate": {
+        "hand": 20,
+        "raw": 20,
+        "scaled": 20
+      },
+      "chosen": {
+        "hand": 529.25,
+        "raw": 493.25,
+        "scaled": 493.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 250,
+      "best": 164.5,
+      "best_with_move": 164.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 153.75,
+        "raw": 137.75,
+        "scaled": 137.75
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 10,
+        "scaled": 10
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 275,
+      "best": 263.25,
+      "best_with_move": 267.25,
+      "immediate": {
+        "hand": 20,
+        "raw": 20,
+        "scaled": 20
+      },
+      "chosen": {
+        "hand": 235.75,
+        "raw": 243.25,
+        "scaled": 243.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 300,
+      "best": 136.75,
+      "best_with_move": 136.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 128.0,
+        "raw": 126.25,
+        "scaled": 126.25
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 325,
+      "best": 189.25,
+      "best_with_move": 213.25,
+      "immediate": {
+        "hand": 24,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 187.5,
+        "raw": 185.5,
+        "scaled": 185.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 350,
+      "best": 294.75,
+      "best_with_move": 298.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 294.75,
+        "raw": 253.0,
+        "scaled": 253.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 375,
+      "best": 162.0,
+      "best_with_move": 170.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 104.75,
+        "raw": 162.0,
+        "scaled": 162.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 400,
+      "best": 337.75,
+      "best_with_move": 337.75,
+      "immediate": {
+        "hand": 68,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 164.0,
+        "raw": 337.75,
+        "scaled": 337.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 425,
+      "best": 477.0,
+      "best_with_move": 481.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 432.0,
+        "raw": 477.0,
+        "scaled": 477.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 450,
+      "best": 577.75,
+      "best_with_move": 592.5,
+      "immediate": {
+        "hand": 32,
+        "raw": 32,
+        "scaled": 32
+      },
+      "chosen": {
+        "hand": 560.5,
+        "raw": 543.0,
+        "scaled": 543.0
+      },
+      "empties": {
+        "hand": 2,
+        "raw": 2,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 475,
+      "best": 612.0,
+      "best_with_move": 620.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 248.25,
+        "raw": 612.0,
+        "scaled": 612.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 500,
+      "best": 331.75,
+      "best_with_move": 379.75,
+      "immediate": {
+        "hand": 48,
+        "raw": 48,
+        "scaled": 48
+      },
+      "chosen": {
+        "hand": 227.5,
+        "raw": 331.75,
+        "scaled": 331.75
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 525,
+      "best": 384.25,
+      "best_with_move": 384.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 384.25,
+        "raw": 1.0,
+        "scaled": 1.0
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 550,
+      "best": 660.25,
+      "best_with_move": 660.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 148.75,
+        "raw": 1.5,
+        "scaled": 1.5
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 575,
+      "best": 515.75,
+      "best_with_move": 519.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 515.75,
+        "raw": 484.0,
+        "scaled": 484.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 600,
+      "best": 499.5,
+      "best_with_move": 535.5,
+      "immediate": {
+        "hand": 36,
+        "raw": 36,
+        "scaled": 36
+      },
+      "chosen": {
+        "hand": 196.75,
+        "raw": 499.5,
+        "scaled": 499.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 625,
+      "best": 245.25,
+      "best_with_move": 245.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 203.25,
+        "raw": 245.25,
+        "scaled": 245.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 650,
+      "best": 216.0,
+      "best_with_move": 220.0,
+      "immediate": {
+        "hand": 36,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 135.75,
+        "raw": 216.0,
+        "scaled": 216.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 675,
+      "best": 196.25,
+      "best_with_move": 200.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 195.0,
+        "raw": 178.75,
+        "scaled": 178.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 700,
+      "best": 964.0,
+      "best_with_move": 964.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 412.5,
+        "raw": 964.0,
+        "scaled": 964.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 725,
+      "best": 427.25,
+      "best_with_move": 427.25,
+      "immediate": {
+        "hand": 68,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 120.25,
+        "raw": 427.25,
+        "scaled": 427.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 750,
+      "best": 596.25,
+      "best_with_move": 604.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 596.25,
+        "raw": 376.75,
+        "scaled": 376.75
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 775,
+      "best": 190.5,
+      "best_with_move": 197.25,
+      "immediate": {
+        "hand": 24,
+        "raw": 24,
+        "scaled": 24
+      },
+      "chosen": {
+        "hand": 152.5,
+        "raw": 173.25,
+        "scaled": 173.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 800,
+      "best": 766.25,
+      "best_with_move": 766.25,
+      "immediate": {
+        "hand": 16,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 537.75,
+        "raw": 219.75,
+        "scaled": 219.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 825,
+      "best": 131.25,
+      "best_with_move": 132.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 127.0,
+        "raw": 131.25,
+        "scaled": 131.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 850,
+      "best": 183.0,
+      "best_with_move": 191.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 160.25,
+        "raw": 154.25,
+        "scaled": 154.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 305,
+      "turn": 875,
+      "best": 132.5,
+      "best_with_move": 144.5,
+      "immediate": {
+        "hand": 12,
+        "raw": 8,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 100.5,
+        "raw": 112.75,
+        "scaled": 132.5
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 3,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 0,
+      "best": 84.0,
+      "best_with_move": 84.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 77.5,
+        "raw": 79.5,
+        "scaled": 79.5
+      },
+      "empties": {
+        "hand": 15,
+        "raw": 15,
+        "scaled": 15
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 25,
+      "best": 178.75,
+      "best_with_move": 178.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 178.75,
+        "raw": 167.5,
+        "scaled": 167.5
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 10,
+        "scaled": 10
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 50,
+      "best": 163.0,
+      "best_with_move": 163.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 149.25,
+        "raw": 131.5,
+        "scaled": 131.5
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 75,
+      "best": 127.75,
+      "best_with_move": 135.75,
+      "immediate": {
+        "hand": 12,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 123.75,
+        "raw": 120.75,
+        "scaled": 120.75
+      },
+      "empties": {
+        "hand": 11,
+        "raw": 10,
+        "scaled": 10
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 100,
+      "best": 171.75,
+      "best_with_move": 200.5,
+      "immediate": {
+        "hand": 36,
+        "raw": 36,
+        "scaled": 36
+      },
+      "chosen": {
+        "hand": 164.5,
+        "raw": 127.5,
+        "scaled": 127.5
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 125,
+      "best": 270.25,
+      "best_with_move": 270.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 198.75,
+        "raw": 270.25,
+        "scaled": 270.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 150,
+      "best": 154.75,
+      "best_with_move": 162.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 133.5,
+        "raw": 142.0,
+        "scaled": 142.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 175,
+      "best": 169.5,
+      "best_with_move": 169.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 169.5,
+        "raw": 149.25,
+        "scaled": 149.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 200,
+      "best": 226.5,
+      "best_with_move": 226.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 173.25,
+        "raw": 226.5,
+        "scaled": 226.5
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 225,
+      "best": 398.0,
+      "best_with_move": 406.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 342.5,
+        "raw": 398.0,
+        "scaled": 398.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 250,
+      "best": 434.5,
+      "best_with_move": 438.5,
+      "immediate": {
+        "hand": 32,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 184.75,
+        "raw": 434.5,
+        "scaled": 434.5
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 275,
+      "best": 468.0,
+      "best_with_move": 500.0,
+      "immediate": {
+        "hand": 32,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 468.0,
+        "raw": 414.25,
+        "scaled": 414.25
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 300,
+      "best": 300.0,
+      "best_with_move": 300.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 300.0,
+        "raw": 259.25,
+        "scaled": 259.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 325,
+      "best": 207.75,
+      "best_with_move": 207.75,
+      "immediate": {
+        "hand": 12,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 183.5,
+        "raw": 207.75,
+        "scaled": 207.75
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 350,
+      "best": 214.0,
+      "best_with_move": 214.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 203.75,
+        "raw": 181.0,
+        "scaled": 181.0
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 375,
+      "best": 239.75,
+      "best_with_move": 255.75,
+      "immediate": {
+        "hand": 24,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 212.75,
+        "raw": 239.75,
+        "scaled": 239.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 400,
+      "best": 124.75,
+      "best_with_move": 124.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 116.5,
+        "raw": 124.75,
+        "scaled": 116.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 425,
+      "best": 236.5,
+      "best_with_move": 244.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 236.5,
+        "raw": 174.5,
+        "scaled": 174.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 450,
+      "best": 154.5,
+      "best_with_move": 154.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 125.75,
+        "raw": 154.5,
+        "scaled": 154.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 475,
+      "best": 204.0,
+      "best_with_move": 208.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 183.0,
+        "raw": 204.0,
+        "scaled": 204.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 500,
+      "best": 1786.75,
+      "best_with_move": 1786.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 1724.5,
+        "raw": 1404.5,
+        "scaled": 1404.5
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 525,
+      "best": 159.5,
+      "best_with_move": 163.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 110.5,
+        "raw": 114.5,
+        "scaled": 114.5
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 550,
+      "best": 282.5,
+      "best_with_move": 282.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 221.75,
+        "raw": 221.75,
+        "scaled": 254.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 575,
+      "best": 120.25,
+      "best_with_move": 136.25,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 106.5,
+        "raw": 120.25,
+        "scaled": 120.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 600,
+      "best": 331.5,
+      "best_with_move": 331.5,
+      "immediate": {
+        "hand": 32,
+        "raw": 0,
+        "scaled": 32
+      },
+      "chosen": {
+        "hand": 217.75,
+        "raw": 331.5,
+        "scaled": 217.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 625,
+      "best": 446.5,
+      "best_with_move": 458.5,
+      "immediate": {
+        "hand": 12,
+        "raw": 12,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 285.75,
+        "raw": 446.5,
+        "scaled": 446.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 650,
+      "best": 486.75,
+      "best_with_move": 486.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 426.25,
+        "raw": 486.75,
+        "scaled": 486.75
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 306,
+      "turn": 675,
+      "best": 204.25,
+      "best_with_move": 208.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 135.5,
+        "raw": 160.75,
+        "scaled": 135.5
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 2,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 0,
+      "best": 88.25,
+      "best_with_move": 88.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 88.25,
+        "raw": 83.25,
+        "scaled": 83.25
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 25,
+      "best": 181.5,
+      "best_with_move": 181.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 181.5,
+        "raw": 171.25,
+        "scaled": 171.25
+      },
+      "empties": {
+        "hand": 11,
+        "raw": 11,
+        "scaled": 11
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 50,
+      "best": 223.5,
+      "best_with_move": 223.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 191.25,
+        "raw": 157.25,
+        "scaled": 157.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 75,
+      "best": 137.75,
+      "best_with_move": 141.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 137.25,
+        "raw": 133.5,
+        "scaled": 133.5
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 100,
+      "best": 227.5,
+      "best_with_move": 227.5,
+      "immediate": {
+        "hand": 20,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 135.25,
+        "raw": 227.5,
+        "scaled": 227.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 125,
+      "best": 139.5,
+      "best_with_move": 143.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 139.5,
+        "raw": 108.5,
+        "scaled": 108.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 150,
+      "best": 642.75,
+      "best_with_move": 670.5,
+      "immediate": {
+        "hand": 32,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 630.0,
+        "raw": 642.75,
+        "scaled": 642.75
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 175,
+      "best": 266.0,
+      "best_with_move": 269.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 251.0,
+        "raw": 265.25,
+        "scaled": 265.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 200,
+      "best": 290.75,
+      "best_with_move": 294.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 190.5,
+        "raw": 290.75,
+        "scaled": 290.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 225,
+      "best": 256.5,
+      "best_with_move": 256.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 203.25,
+        "raw": 256.5,
+        "scaled": 256.5
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 250,
+      "best": 796.25,
+      "best_with_move": 796.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 290.75,
+        "raw": 796.25,
+        "scaled": 796.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 275,
+      "best": 227.5,
+      "best_with_move": 244.0,
+      "immediate": {
+        "hand": 48,
+        "raw": 16,
+        "scaled": 48
+      },
+      "chosen": {
+        "hand": 195.0,
+        "raw": 219.75,
+        "scaled": 195.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 300,
+      "best": 228.25,
+      "best_with_move": 228.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 207.0,
+        "raw": 186.0,
+        "scaled": 186.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 325,
+      "best": 218.5,
+      "best_with_move": 222.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 192.25,
+        "raw": 187.75,
+        "scaled": 187.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 350,
+      "best": 206.0,
+      "best_with_move": 210.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 206.0,
+        "raw": 206.0,
+        "scaled": 206.0
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 375,
+      "best": 296.0,
+      "best_with_move": 304.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 296.0,
+        "raw": 296.0,
+        "scaled": 6.5
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 400,
+      "best": 172.0,
+      "best_with_move": 204.0,
+      "immediate": {
+        "hand": 32,
+        "raw": 0,
+        "scaled": 32
+      },
+      "chosen": {
+        "hand": 144.5,
+        "raw": 167.5,
+        "scaled": 172.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 425,
+      "best": 149.75,
+      "best_with_move": 153.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 149.75,
+        "raw": 147.5,
+        "scaled": 147.5
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 450,
+      "best": 259.25,
+      "best_with_move": 267.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 259.25,
+        "raw": 220.25,
+        "scaled": 220.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 475,
+      "best": 499.75,
+      "best_with_move": 499.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 324.0,
+        "raw": 499.75,
+        "scaled": 499.75
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 500,
+      "best": 1124.75,
+      "best_with_move": 1124.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 120.5,
+        "raw": 1124.75,
+        "scaled": 1124.75
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 525,
+      "best": 1055.0,
+      "best_with_move": 1075.0,
+      "immediate": {
+        "hand": 20,
+        "raw": 4,
+        "scaled": 20
+      },
+      "chosen": {
+        "hand": 782.75,
+        "raw": 230.5,
+        "scaled": 1055.0
+      },
+      "empties": {
+        "hand": 2,
+        "raw": 1,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 550,
+      "best": 1192.25,
+      "best_with_move": 1196.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 327.75,
+        "raw": 1192.25,
+        "scaled": 1192.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 575,
+      "best": 144.0,
+      "best_with_move": 144.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 130.75,
+        "raw": 144.0,
+        "scaled": 144.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 600,
+      "best": 413.75,
+      "best_with_move": 421.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 365.25,
+        "raw": 413.75,
+        "scaled": 413.75
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 625,
+      "best": 456.0,
+      "best_with_move": 456.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 421.5,
+        "raw": 275.75,
+        "scaled": 275.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 650,
+      "best": 304.0,
+      "best_with_move": 308.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 246.25,
+        "raw": 286.75,
+        "scaled": 286.75
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 675,
+      "best": 149.75,
+      "best_with_move": 161.75,
+      "immediate": {
+        "hand": 12,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 144.75,
+        "raw": 142.75,
+        "scaled": 142.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 700,
+      "best": 202.5,
+      "best_with_move": 210.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 135.75,
+        "raw": 202.5,
+        "scaled": 202.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 725,
+      "best": 687.75,
+      "best_with_move": 719.75,
+      "immediate": {
+        "hand": 32,
+        "raw": 32,
+        "scaled": 32
+      },
+      "chosen": {
+        "hand": 271.75,
+        "raw": 687.75,
+        "scaled": 687.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 750,
+      "best": 317.75,
+      "best_with_move": 317.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 160.5,
+        "raw": 297.25,
+        "scaled": 297.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 775,
+      "best": 295.75,
+      "best_with_move": 307.75,
+      "immediate": {
+        "hand": 12,
+        "raw": 0,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 295.75,
+        "raw": 288.25,
+        "scaled": 276.5
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 1,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 307,
+      "turn": 800,
+      "best": 51.75,
+      "best_with_move": 55.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 51.75,
+        "raw": 0.5,
+        "scaled": 0.5
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 0,
+      "best": 88.5,
+      "best_with_move": 88.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 82.5,
+        "raw": 83.75,
+        "scaled": 83.75
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 25,
+      "best": 199.5,
+      "best_with_move": 199.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 191.0,
+        "raw": 179.5,
+        "scaled": 179.5
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 50,
+      "best": 194.75,
+      "best_with_move": 194.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 160.25,
+        "raw": 170.5,
+        "scaled": 170.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 75,
+      "best": 124.25,
+      "best_with_move": 124.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 102.5,
+        "raw": 117.5,
+        "scaled": 117.5
+      },
+      "empties": {
+        "hand": 11,
+        "raw": 11,
+        "scaled": 11
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 100,
+      "best": 141.25,
+      "best_with_move": 141.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 141.25,
+        "raw": 131.25,
+        "scaled": 131.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 125,
+      "best": 331.25,
+      "best_with_move": 335.25,
+      "immediate": {
+        "hand": 32,
+        "raw": 32,
+        "scaled": 32
+      },
+      "chosen": {
+        "hand": 289.25,
+        "raw": 272.25,
+        "scaled": 272.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 150,
+      "best": 198.75,
+      "best_with_move": 206.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 198.75,
+        "raw": 176.25,
+        "scaled": 176.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 175,
+      "best": 287.0,
+      "best_with_move": 287.0,
+      "immediate": {
+        "hand": 12,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 171.25,
+        "raw": 287.0,
+        "scaled": 287.0
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 200,
+      "best": 353.75,
+      "best_with_move": 355.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 347.25,
+        "raw": 276.0,
+        "scaled": 276.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 225,
+      "best": 186.5,
+      "best_with_move": 190.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 157.75,
+        "raw": 186.5,
+        "scaled": 186.5
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 250,
+      "best": 138.5,
+      "best_with_move": 142.5,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 122.25,
+        "raw": 105.5,
+        "scaled": 105.5
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 275,
+      "best": 596.0,
+      "best_with_move": 600.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 562.25,
+        "raw": 320.5,
+        "scaled": 320.5
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 300,
+      "best": 141.5,
+      "best_with_move": 141.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 128.75,
+        "raw": 127.75,
+        "scaled": 127.75
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 325,
+      "best": 141.25,
+      "best_with_move": 145.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 129.25,
+        "raw": 141.25,
+        "scaled": 141.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 350,
+      "best": 413.5,
+      "best_with_move": 413.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 413.5,
+        "raw": 367.75,
+        "scaled": 367.75
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 375,
+      "best": 348.5,
+      "best_with_move": 348.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 239.25,
+        "raw": 348.5,
+        "scaled": 348.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 400,
+      "best": 600.5,
+      "best_with_move": 600.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 455.75,
+        "raw": 492.25,
+        "scaled": 492.25
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 425,
+      "best": 145.5,
+      "best_with_move": 145.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 132.5,
+        "raw": 143.25,
+        "scaled": 143.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 450,
+      "best": 158.75,
+      "best_with_move": 158.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 140.25,
+        "raw": 134.75,
+        "scaled": 134.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 475,
+      "best": 181.5,
+      "best_with_move": 197.5,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 181.5,
+        "raw": 154.0,
+        "scaled": 154.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 500,
+      "best": 554.0,
+      "best_with_move": 554.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 382.5,
+        "raw": 541.0,
+        "scaled": 541.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 525,
+      "best": 442.0,
+      "best_with_move": 442.0,
+      "immediate": {
+        "hand": 36,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 108.25,
+        "raw": 442.0,
+        "scaled": 442.0
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 550,
+      "best": 314.25,
+      "best_with_move": 314.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 224.5,
+        "raw": 314.25,
+        "scaled": 314.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 575,
+      "best": 224.5,
+      "best_with_move": 229.75,
+      "immediate": {
+        "hand": 16,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 210.0,
+        "raw": 224.5,
+        "scaled": 224.5
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 600,
+      "best": 404.25,
+      "best_with_move": 412.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 222.0,
+        "raw": 404.25,
+        "scaled": 404.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 625,
+      "best": 412.25,
+      "best_with_move": 412.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 174.75,
+        "raw": 412.25,
+        "scaled": 412.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 650,
+      "best": 157.5,
+      "best_with_move": 161.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 157.5,
+        "raw": 141.25,
+        "scaled": 141.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 675,
+      "best": 560.75,
+      "best_with_move": 564.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 386.5,
+        "raw": 560.75,
+        "scaled": 560.75
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 700,
+      "best": 167.75,
+      "best_with_move": 171.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 114.75,
+        "raw": 94.5,
+        "scaled": 94.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 725,
+      "best": 444.0,
+      "best_with_move": 448.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 241.5,
+        "raw": 444.0,
+        "scaled": 444.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 308,
+      "turn": 750,
+      "best": 530.75,
+      "best_with_move": 538.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 278.25,
+        "raw": 530.75,
+        "scaled": 530.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 0,
+      "best": 85.0,
+      "best_with_move": 85.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 71.25,
+        "raw": 85.0,
+        "scaled": 85.0
+      },
+      "empties": {
+        "hand": 15,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 25,
+      "best": 144.5,
+      "best_with_move": 144.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 125.25,
+        "raw": 144.5,
+        "scaled": 144.5
+      },
+      "empties": {
+        "hand": 11,
+        "raw": 11,
+        "scaled": 11
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 50,
+      "best": 203.5,
+      "best_with_move": 207.25,
+      "immediate": {
+        "hand": 64,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 138.75,
+        "raw": 203.5,
+        "scaled": 203.5
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 75,
+      "best": 245.25,
+      "best_with_move": 245.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 245.25,
+        "raw": 225.0,
+        "scaled": 225.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 100,
+      "best": 127.0,
+      "best_with_move": 127.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 123.25,
+        "raw": 122.5,
+        "scaled": 122.5
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 125,
+      "best": 221.25,
+      "best_with_move": 221.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 188.75,
+        "raw": 204.25,
+        "scaled": 204.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 150,
+      "best": 371.25,
+      "best_with_move": 371.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 167.25,
+        "raw": 371.25,
+        "scaled": 371.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 175,
+      "best": 656.25,
+      "best_with_move": 656.25,
+      "immediate": {
+        "hand": 64,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 587.5,
+        "raw": 656.25,
+        "scaled": 656.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 200,
+      "best": 252.75,
+      "best_with_move": 252.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 189.75,
+        "raw": 252.75,
+        "scaled": 252.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 225,
+      "best": 175.75,
+      "best_with_move": 175.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 162.25,
+        "raw": 150.25,
+        "scaled": 150.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 250,
+      "best": 375.0,
+      "best_with_move": 387.0,
+      "immediate": {
+        "hand": 12,
+        "raw": 0,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 358.75,
+        "raw": 253.25,
+        "scaled": 375.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 2,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 275,
+      "best": 132.0,
+      "best_with_move": 132.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 123.25,
+        "raw": 116.75,
+        "scaled": 116.75
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 300,
+      "best": 144.25,
+      "best_with_move": 144.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 127.75,
+        "raw": 144.25,
+        "scaled": 144.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 325,
+      "best": 191.75,
+      "best_with_move": 199.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 174.5,
+        "raw": 186.25,
+        "scaled": 186.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 350,
+      "best": 119.0,
+      "best_with_move": 125.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 116.75,
+        "raw": 113.75,
+        "scaled": 113.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 375,
+      "best": 474.0,
+      "best_with_move": 557.75,
+      "immediate": {
+        "hand": 128,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 429.75,
+        "raw": 474.0,
+        "scaled": 474.0
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 2,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 400,
+      "best": 243.0,
+      "best_with_move": 266.0,
+      "immediate": {
+        "hand": 60,
+        "raw": 0,
+        "scaled": 60
+      },
+      "chosen": {
+        "hand": 190.5,
+        "raw": 243.0,
+        "scaled": 190.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 2,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 425,
+      "best": 371.5,
+      "best_with_move": 371.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 369.25,
+        "raw": 369.25,
+        "scaled": 369.25
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 450,
+      "best": 223.5,
+      "best_with_move": 223.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 212.75,
+        "raw": 212.0,
+        "scaled": 212.0
+      },
+      "empties": {
+        "hand": 2,
+        "raw": 2,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 309,
+      "turn": 475,
+      "best": 147.5,
+      "best_with_move": 147.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 46.5,
+        "raw": 147.5,
+        "scaled": 95.25
+      },
+      "empties": {
+        "hand": 2,
+        "raw": 1,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 0,
+      "best": 96.75,
+      "best_with_move": 96.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 96.75,
+        "raw": 92.5,
+        "scaled": 92.5
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 25,
+      "best": 161.5,
+      "best_with_move": 169.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 161.5,
+        "raw": 139.0,
+        "scaled": 139.0
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 10,
+        "scaled": 10
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 50,
+      "best": 169.25,
+      "best_with_move": 169.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 162.25,
+        "raw": 135.25,
+        "scaled": 135.25
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 75,
+      "best": 307.25,
+      "best_with_move": 311.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 281.0,
+        "raw": 268.25,
+        "scaled": 268.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 100,
+      "best": 128.0,
+      "best_with_move": 130.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 122.0,
+        "raw": 99.25,
+        "scaled": 99.25
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 10,
+        "scaled": 10
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 125,
+      "best": 391.25,
+      "best_with_move": 391.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 309.0,
+        "raw": 269.25,
+        "scaled": 269.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 150,
+      "best": 174.5,
+      "best_with_move": 174.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 124.0,
+        "raw": 174.5,
+        "scaled": 174.5
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 175,
+      "best": 176.25,
+      "best_with_move": 176.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 176.25,
+        "raw": 174.25,
+        "scaled": 174.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 200,
+      "best": 173.0,
+      "best_with_move": 173.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 152.5,
+        "raw": 173.0,
+        "scaled": 173.0
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 225,
+      "best": 314.25,
+      "best_with_move": 318.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 314.25,
+        "raw": 258.5,
+        "scaled": 258.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 250,
+      "best": 180.75,
+      "best_with_move": 184.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 135.0,
+        "raw": 180.75,
+        "scaled": 180.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 275,
+      "best": 812.75,
+      "best_with_move": 812.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 672.5,
+        "raw": 812.75,
+        "scaled": 812.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 300,
+      "best": 341.5,
+      "best_with_move": 341.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 341.5,
+        "raw": 237.5,
+        "scaled": 237.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 325,
+      "best": 195.5,
+      "best_with_move": 211.5,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 195.5,
+        "raw": 131.25,
+        "scaled": 131.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 350,
+      "best": 366.0,
+      "best_with_move": 386.0,
+      "immediate": {
+        "hand": 20,
+        "raw": 20,
+        "scaled": 20
+      },
+      "chosen": {
+        "hand": 180.5,
+        "raw": 366.0,
+        "scaled": 366.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 375,
+      "best": 189.0,
+      "best_with_move": 197.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 156.5,
+        "raw": 189.0,
+        "scaled": 189.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 400,
+      "best": 162.0,
+      "best_with_move": 162.0,
+      "immediate": {
+        "hand": 32,
+        "raw": 32,
+        "scaled": 32
+      },
+      "chosen": {
+        "hand": 119.75,
+        "raw": 126.5,
+        "scaled": 126.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 425,
+      "best": 242.75,
+      "best_with_move": 242.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 223.5,
+        "raw": 242.75,
+        "scaled": 242.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 450,
+      "best": 244.5,
+      "best_with_move": 249.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 200.0,
+        "raw": 241.75,
+        "scaled": 241.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 310,
+      "turn": 475,
+      "best": 70.75,
+      "best_with_move": 70.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 70.75,
+        "raw": 70.75,
+        "scaled": 2.75
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 0,
+      "best": 96.5,
+      "best_with_move": 97.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 93.75,
+        "raw": 92.5,
+        "scaled": 92.5
+      },
+      "empties": {
+        "hand": 15,
+        "raw": 15,
+        "scaled": 15
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 25,
+      "best": 199.0,
+      "best_with_move": 199.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 170.5,
+        "raw": 174.75,
+        "scaled": 174.75
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 50,
+      "best": 175.75,
+      "best_with_move": 179.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 175.75,
+        "raw": 137.5,
+        "scaled": 137.5
+      },
+      "empties": {
+        "hand": 11,
+        "raw": 10,
+        "scaled": 10
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 75,
+      "best": 347.25,
+      "best_with_move": 351.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 339.0,
+        "raw": 334.75,
+        "scaled": 334.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 100,
+      "best": 193.5,
+      "best_with_move": 199.25,
+      "immediate": {
+        "hand": 64,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 135.25,
+        "raw": 165.0,
+        "scaled": 165.0
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 125,
+      "best": 178.75,
+      "best_with_move": 182.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 146.75,
+        "raw": 178.75,
+        "scaled": 178.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 150,
+      "best": 190.25,
+      "best_with_move": 194.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 189.25,
+        "raw": 143.5,
+        "scaled": 143.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 175,
+      "best": 209.5,
+      "best_with_move": 225.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 206.0,
+        "raw": 171.5,
+        "scaled": 171.5
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 200,
+      "best": 208.0,
+      "best_with_move": 212.0,
+      "immediate": {
+        "hand": 32,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 177.5,
+        "raw": 186.5,
+        "scaled": 186.5
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 225,
+      "best": 184.75,
+      "best_with_move": 192.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 168.0,
+        "raw": 167.25,
+        "scaled": 167.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 250,
+      "best": 158.5,
+      "best_with_move": 166.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 129.75,
+        "raw": 158.5,
+        "scaled": 158.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 275,
+      "best": 479.25,
+      "best_with_move": 499.25,
+      "immediate": {
+        "hand": 20,
+        "raw": 20,
+        "scaled": 20
+      },
+      "chosen": {
+        "hand": 184.25,
+        "raw": 479.25,
+        "scaled": 479.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 300,
+      "best": 770.25,
+      "best_with_move": 770.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 691.5,
+        "raw": 719.0,
+        "scaled": 719.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 325,
+      "best": 199.5,
+      "best_with_move": 203.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 183.75,
+        "raw": 199.5,
+        "scaled": 199.5
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 350,
+      "best": 538.75,
+      "best_with_move": 538.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 512.25,
+        "raw": 538.75,
+        "scaled": 538.75
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 2,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 375,
+      "best": 128.0,
+      "best_with_move": 136.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 102.5,
+        "raw": 128.0,
+        "scaled": 128.0
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 400,
+      "best": 205.75,
+      "best_with_move": 213.75,
+      "immediate": {
+        "hand": 24,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 174.75,
+        "raw": 192.25,
+        "scaled": 192.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 425,
+      "best": 187.75,
+      "best_with_move": 187.75,
+      "immediate": {
+        "hand": 16,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 143.5,
+        "raw": 187.75,
+        "scaled": 187.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 450,
+      "best": 425.75,
+      "best_with_move": 425.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 316.5,
+        "raw": 248.75,
+        "scaled": 248.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 475,
+      "best": 335.5,
+      "best_with_move": 343.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 335.5,
+        "raw": 178.25,
+        "scaled": 178.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 500,
+      "best": 1008.5,
+      "best_with_move": 1020.5,
+      "immediate": {
+        "hand": 12,
+        "raw": 0,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 351.25,
+        "raw": 767.75,
+        "scaled": 1008.5
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 2,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 525,
+      "best": 1213.5,
+      "best_with_move": 1213.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 304.0,
+        "raw": 1213.5,
+        "scaled": 1213.5
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 550,
+      "best": 284.5,
+      "best_with_move": 292.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 205.5,
+        "raw": 284.5,
+        "scaled": 284.5
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 575,
+      "best": 368.75,
+      "best_with_move": 372.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 127.5,
+        "raw": 254.0,
+        "scaled": 254.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 311,
+      "turn": 600,
+      "best": 572.0,
+      "best_with_move": 580.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 572.0,
+        "raw": 476.0,
+        "scaled": 476.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 0,
+      "best": 91.25,
+      "best_with_move": 91.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 87.25,
+        "raw": 85.0,
+        "scaled": 85.0
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 25,
+      "best": 203.5,
+      "best_with_move": 203.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 196.0,
+        "raw": 203.5,
+        "scaled": 203.5
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 50,
+      "best": 152.5,
+      "best_with_move": 160.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 149.5,
+        "raw": 146.75,
+        "scaled": 146.75
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 75,
+      "best": 334.25,
+      "best_with_move": 338.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 330.25,
+        "raw": 334.25,
+        "scaled": 334.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 100,
+      "best": 185.75,
+      "best_with_move": 189.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 132.5,
+        "raw": 127.75,
+        "scaled": 127.75
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 125,
+      "best": 201.25,
+      "best_with_move": 201.25,
+      "immediate": {
+        "hand": 24,
+        "raw": 24,
+        "scaled": 24
+      },
+      "chosen": {
+        "hand": 164.25,
+        "raw": 140.75,
+        "scaled": 140.75
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 150,
+      "best": 396.75,
+      "best_with_move": 408.75,
+      "immediate": {
+        "hand": 12,
+        "raw": 12,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 396.75,
+        "raw": 353.75,
+        "scaled": 353.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 175,
+      "best": 177.25,
+      "best_with_move": 177.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 177.25,
+        "raw": 164.0,
+        "scaled": 164.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 200,
+      "best": 260.0,
+      "best_with_move": 260.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 140.75,
+        "raw": 260.0,
+        "scaled": 260.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 225,
+      "best": 436.0,
+      "best_with_move": 436.0,
+      "immediate": {
+        "hand": 48,
+        "raw": 0,
+        "scaled": 48
+      },
+      "chosen": {
+        "hand": 322.25,
+        "raw": 436.0,
+        "scaled": 322.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 3,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 250,
+      "best": 314.25,
+      "best_with_move": 341.5,
+      "immediate": {
+        "hand": 144,
+        "raw": 144,
+        "scaled": 144
+      },
+      "chosen": {
+        "hand": 165.25,
+        "raw": 197.5,
+        "scaled": 197.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 275,
+      "best": 135.25,
+      "best_with_move": 139.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 128.0,
+        "raw": 118.75,
+        "scaled": 118.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 300,
+      "best": 1036.75,
+      "best_with_move": 1040.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 129.5,
+        "raw": 1036.75,
+        "scaled": 1036.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 325,
+      "best": 1117.75,
+      "best_with_move": 1125.75,
+      "immediate": {
+        "hand": 128,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 536.75,
+        "raw": 737.0,
+        "scaled": 737.0
+      },
+      "empties": {
+        "hand": 2,
+        "raw": 2,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 350,
+      "best": 599.0,
+      "best_with_move": 599.0,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 537.5,
+        "raw": 440.5,
+        "scaled": 440.5
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 375,
+      "best": 164.75,
+      "best_with_move": 172.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 154.25,
+        "raw": 147.25,
+        "scaled": 147.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 400,
+      "best": 179.5,
+      "best_with_move": 182.25,
+      "immediate": {
+        "hand": 16,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 166.25,
+        "raw": 162.75,
+        "scaled": 162.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 425,
+      "best": 244.75,
+      "best_with_move": 244.75,
+      "immediate": {
+        "hand": 16,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 171.25,
+        "raw": 244.75,
+        "scaled": 244.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 312,
+      "turn": 450,
+      "best": 192.5,
+      "best_with_move": 192.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 191.25,
+        "raw": 127.75,
+        "scaled": 127.75
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 0,
+      "best": 92.75,
+      "best_with_move": 92.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 86.75,
+        "raw": 90.25,
+        "scaled": 90.25
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 25,
+      "best": 185.25,
+      "best_with_move": 189.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 185.25,
+        "raw": 172.0,
+        "scaled": 172.0
+      },
+      "empties": {
+        "hand": 11,
+        "raw": 10,
+        "scaled": 10
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 50,
+      "best": 150.0,
+      "best_with_move": 150.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 128.25,
+        "raw": 150.0,
+        "scaled": 150.0
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 75,
+      "best": 327.25,
+      "best_with_move": 331.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 327.25,
+        "raw": 317.5,
+        "scaled": 317.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 100,
+      "best": 204.0,
+      "best_with_move": 208.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 197.5,
+        "raw": 188.5,
+        "scaled": 188.5
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 125,
+      "best": 348.5,
+      "best_with_move": 364.0,
+      "immediate": {
+        "hand": 16,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 331.75,
+        "raw": 219.25,
+        "scaled": 219.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 150,
+      "best": 186.75,
+      "best_with_move": 190.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 186.75,
+        "raw": 179.5,
+        "scaled": 179.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 175,
+      "best": 179.5,
+      "best_with_move": 179.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 179.5,
+        "raw": 169.5,
+        "scaled": 169.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 200,
+      "best": 356.75,
+      "best_with_move": 358.75,
+      "immediate": {
+        "hand": 12,
+        "raw": 0,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 346.75,
+        "raw": 347.75,
+        "scaled": 330.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 4,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 225,
+      "best": 148.0,
+      "best_with_move": 152.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 148.0,
+        "raw": 126.25,
+        "scaled": 126.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 250,
+      "best": 531.5,
+      "best_with_move": 567.5,
+      "immediate": {
+        "hand": 32,
+        "raw": 32,
+        "scaled": 36
+      },
+      "chosen": {
+        "hand": 312.25,
+        "raw": 312.25,
+        "scaled": 531.5
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 275,
+      "best": 219.25,
+      "best_with_move": 223.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 177.25,
+        "raw": 216.0,
+        "scaled": 216.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 300,
+      "best": 454.0,
+      "best_with_move": 454.0,
+      "immediate": {
+        "hand": 12,
+        "raw": 12,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 252.75,
+        "raw": 180.5,
+        "scaled": 180.5
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 325,
+      "best": 150.75,
+      "best_with_move": 166.75,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 150.75,
+        "raw": 120.25,
+        "scaled": 120.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 350,
+      "best": 142.25,
+      "best_with_move": 158.25,
+      "immediate": {
+        "hand": 16,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 142.25,
+        "raw": 117.25,
+        "scaled": 117.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 375,
+      "best": 178.75,
+      "best_with_move": 182.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 166.75,
+        "raw": 147.25,
+        "scaled": 147.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 313,
+      "turn": 400,
+      "best": 395.25,
+      "best_with_move": 395.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 172.0,
+        "raw": 395.25,
+        "scaled": 395.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 0,
+      "best": 86.25,
+      "best_with_move": 86.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 75.0,
+        "raw": 86.25,
+        "scaled": 86.25
+      },
+      "empties": {
+        "hand": 15,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 25,
+      "best": 168.75,
+      "best_with_move": 176.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 156.25,
+        "raw": 168.75,
+        "scaled": 168.75
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 10,
+        "scaled": 10
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 50,
+      "best": 265.0,
+      "best_with_move": 273.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 265.0,
+        "raw": 259.0,
+        "scaled": 259.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 75,
+      "best": 135.0,
+      "best_with_move": 141.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 133.75,
+        "raw": 124.5,
+        "scaled": 124.5
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 10,
+        "scaled": 10
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 100,
+      "best": 174.25,
+      "best_with_move": 178.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 163.25,
+        "raw": 135.0,
+        "scaled": 135.0
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 125,
+      "best": 175.0,
+      "best_with_move": 186.25,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 134.25,
+        "raw": 170.25,
+        "scaled": 170.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 150,
+      "best": 558.25,
+      "best_with_move": 558.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 558.25,
+        "raw": 484.25,
+        "scaled": 484.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 175,
+      "best": 165.0,
+      "best_with_move": 181.0,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 141.0,
+        "raw": 165.0,
+        "scaled": 165.0
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 200,
+      "best": 361.75,
+      "best_with_move": 375.25,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 344.25,
+        "raw": 359.25,
+        "scaled": 359.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 225,
+      "best": 253.0,
+      "best_with_move": 257.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 253.0,
+        "raw": 190.25,
+        "scaled": 190.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 250,
+      "best": 131.5,
+      "best_with_move": 131.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 119.5,
+        "raw": 123.25,
+        "scaled": 123.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 275,
+      "best": 893.75,
+      "best_with_move": 897.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 890.25,
+        "raw": 453.0,
+        "scaled": 453.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 300,
+      "best": 211.0,
+      "best_with_move": 214.75,
+      "immediate": {
+        "hand": 24,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 188.0,
+        "raw": 211.0,
+        "scaled": 211.0
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 325,
+      "best": 342.5,
+      "best_with_move": 342.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 342.5,
+        "raw": 258.25,
+        "scaled": 258.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 350,
+      "best": 251.0,
+      "best_with_move": 255.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 198.0,
+        "raw": 251.0,
+        "scaled": 251.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 375,
+      "best": 366.25,
+      "best_with_move": 403.0,
+      "immediate": {
+        "hand": 256,
+        "raw": 256,
+        "scaled": 256
+      },
+      "chosen": {
+        "hand": 147.0,
+        "raw": 141.0,
+        "scaled": 141.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 400,
+      "best": 145.0,
+      "best_with_move": 149.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 133.0,
+        "raw": 143.75,
+        "scaled": 143.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 425,
+      "best": 265.5,
+      "best_with_move": 270.75,
+      "immediate": {
+        "hand": 132,
+        "raw": 132,
+        "scaled": 132
+      },
+      "chosen": {
+        "hand": 122.0,
+        "raw": 138.75,
+        "scaled": 138.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 450,
+      "best": 131.75,
+      "best_with_move": 131.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 131.0,
+        "raw": 121.75,
+        "scaled": 121.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 475,
+      "best": 333.5,
+      "best_with_move": 333.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 252.5,
+        "raw": 209.5,
+        "scaled": 209.5
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 314,
+      "turn": 500,
+      "best": 303.5,
+      "best_with_move": 315.5,
+      "immediate": {
+        "hand": 12,
+        "raw": 12,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 303.5,
+        "raw": 303.5,
+        "scaled": 303.5
+      },
+      "empties": {
+        "hand": 2,
+        "raw": 2,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 315,
+      "turn": 0,
+      "best": 83.25,
+      "best_with_move": 83.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 80.75,
+        "raw": 83.0,
+        "scaled": 83.0
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 315,
+      "turn": 25,
+      "best": 154.0,
+      "best_with_move": 162.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 143.5,
+        "raw": 154.0,
+        "scaled": 154.0
+      },
+      "empties": {
+        "hand": 12,
+        "raw": 12,
+        "scaled": 12
+      }
+    },
+    {
+      "seed": 315,
+      "turn": 50,
+      "best": 175.75,
+      "best_with_move": 179.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 162.25,
+        "raw": 132.0,
+        "scaled": 132.0
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 315,
+      "turn": 75,
+      "best": 129.75,
+      "best_with_move": 149.25,
+      "immediate": {
+        "hand": 20,
+        "raw": 20,
+        "scaled": 20
+      },
+      "chosen": {
+        "hand": 129.25,
+        "raw": 127.75,
+        "scaled": 127.75
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 10,
+        "scaled": 10
+      }
+    },
+    {
+      "seed": 315,
+      "turn": 100,
+      "best": 233.25,
+      "best_with_move": 237.25,
+      "immediate": {
+        "hand": 12,
+        "raw": 12,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 220.5,
+        "raw": 215.0,
+        "scaled": 215.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 315,
+      "turn": 125,
+      "best": 419.25,
+      "best_with_move": 419.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 207.5,
+        "raw": 258.5,
+        "scaled": 258.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 315,
+      "turn": 150,
+      "best": 156.75,
+      "best_with_move": 156.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 152.75,
+        "raw": 156.75,
+        "scaled": 156.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 315,
+      "turn": 175,
+      "best": 201.25,
+      "best_with_move": 207.0,
+      "immediate": {
+        "hand": 68,
+        "raw": 68,
+        "scaled": 68
+      },
+      "chosen": {
+        "hand": 133.0,
+        "raw": 139.0,
+        "scaled": 139.0
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 315,
+      "turn": 200,
+      "best": 363.5,
+      "best_with_move": 363.5,
+      "immediate": {
+        "hand": 20,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 297.75,
+        "raw": 363.5,
+        "scaled": 363.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 315,
+      "turn": 225,
+      "best": 245.5,
+      "best_with_move": 253.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 245.5,
+        "raw": 226.5,
+        "scaled": 226.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 315,
+      "turn": 250,
+      "best": 382.25,
+      "best_with_move": 398.25,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 249.5,
+        "raw": 382.25,
+        "scaled": 382.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 315,
+      "turn": 275,
+      "best": 600.0,
+      "best_with_move": 600.0,
+      "immediate": {
+        "hand": 32,
+        "raw": 32,
+        "scaled": 32
+      },
+      "chosen": {
+        "hand": 238.75,
+        "raw": 283.0,
+        "scaled": 283.0
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 315,
+      "turn": 300,
+      "best": 1026.5,
+      "best_with_move": 1026.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 233.75,
+        "raw": 855.25,
+        "scaled": 855.25
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 0,
+      "best": 95.0,
+      "best_with_move": 95.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 95.0,
+        "raw": 87.0,
+        "scaled": 87.0
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 25,
+      "best": 211.25,
+      "best_with_move": 211.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 205.25,
+        "raw": 186.75,
+        "scaled": 186.75
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 50,
+      "best": 196.5,
+      "best_with_move": 212.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 160.75,
+        "raw": 140.5,
+        "scaled": 140.5
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 75,
+      "best": 148.75,
+      "best_with_move": 156.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 148.25,
+        "raw": 147.0,
+        "scaled": 147.0
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 100,
+      "best": 200.75,
+      "best_with_move": 204.75,
+      "immediate": {
+        "hand": 36,
+        "raw": 36,
+        "scaled": 36
+      },
+      "chosen": {
+        "hand": 163.0,
+        "raw": 142.25,
+        "scaled": 142.25
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 125,
+      "best": 318.75,
+      "best_with_move": 322.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 318.75,
+        "raw": 247.5,
+        "scaled": 247.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 150,
+      "best": 472.25,
+      "best_with_move": 532.0,
+      "immediate": {
+        "hand": 136,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 391.0,
+        "raw": 472.25,
+        "scaled": 472.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 175,
+      "best": 166.75,
+      "best_with_move": 166.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 156.25,
+        "raw": 166.75,
+        "scaled": 166.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 200,
+      "best": 333.75,
+      "best_with_move": 338.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 333.75,
+        "raw": 302.75,
+        "scaled": 302.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 225,
+      "best": 162.5,
+      "best_with_move": 162.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 139.75,
+        "raw": 162.5,
+        "scaled": 162.5
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 250,
+      "best": 249.75,
+      "best_with_move": 249.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 249.75,
+        "raw": 200.75,
+        "scaled": 200.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 275,
+      "best": 130.75,
+      "best_with_move": 130.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 129.5,
+        "raw": 130.75,
+        "scaled": 130.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 300,
+      "best": 256.25,
+      "best_with_move": 268.25,
+      "immediate": {
+        "hand": 12,
+        "raw": 12,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 256.25,
+        "raw": 250.5,
+        "scaled": 250.5
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 325,
+      "best": 254.25,
+      "best_with_move": 296.25,
+      "immediate": {
+        "hand": 64,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 228.75,
+        "raw": 254.25,
+        "scaled": 254.25
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 350,
+      "best": 223.5,
+      "best_with_move": 239.5,
+      "immediate": {
+        "hand": 20,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 174.0,
+        "raw": 223.5,
+        "scaled": 223.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 316,
+      "turn": 375,
+      "best": 438.5,
+      "best_with_move": 446.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 312.25,
+        "raw": 3.25,
+        "scaled": 3.25
+      },
+      "empties": {
+        "hand": 2,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 0,
+      "best": 81.5,
+      "best_with_move": 81.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 78.75,
+        "raw": 81.5,
+        "scaled": 81.5
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 25,
+      "best": 185.25,
+      "best_with_move": 185.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 160.75,
+        "raw": 175.0,
+        "scaled": 175.0
+      },
+      "empties": {
+        "hand": 12,
+        "raw": 12,
+        "scaled": 12
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 50,
+      "best": 157.5,
+      "best_with_move": 157.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 144.75,
+        "raw": 143.75,
+        "scaled": 143.75
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 75,
+      "best": 343.75,
+      "best_with_move": 343.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 343.75,
+        "raw": 313.0,
+        "scaled": 313.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 100,
+      "best": 133.5,
+      "best_with_move": 133.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 128.0,
+        "raw": 109.5,
+        "scaled": 109.5
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 125,
+      "best": 288.25,
+      "best_with_move": 292.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 207.0,
+        "raw": 288.25,
+        "scaled": 288.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 150,
+      "best": 261.0,
+      "best_with_move": 269.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 141.0,
+        "raw": 261.0,
+        "scaled": 261.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 175,
+      "best": 170.75,
+      "best_with_move": 170.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 131.75,
+        "raw": 170.75,
+        "scaled": 170.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 200,
+      "best": 264.75,
+      "best_with_move": 267.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 264.75,
+        "raw": 230.0,
+        "scaled": 230.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 225,
+      "best": 122.5,
+      "best_with_move": 134.5,
+      "immediate": {
+        "hand": 12,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 122.5,
+        "raw": 101.5,
+        "scaled": 101.5
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 250,
+      "best": 130.5,
+      "best_with_move": 130.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 130.5,
+        "raw": 122.75,
+        "scaled": 122.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 275,
+      "best": 409.5,
+      "best_with_move": 413.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 114.75,
+        "raw": 409.5,
+        "scaled": 409.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 300,
+      "best": 856.0,
+      "best_with_move": 989.25,
+      "immediate": {
+        "hand": 256,
+        "raw": 256,
+        "scaled": 256
+      },
+      "chosen": {
+        "hand": 733.25,
+        "raw": 676.0,
+        "scaled": 676.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 325,
+      "best": 346.5,
+      "best_with_move": 358.5,
+      "immediate": {
+        "hand": 36,
+        "raw": 36,
+        "scaled": 36
+      },
+      "chosen": {
+        "hand": 316.0,
+        "raw": 322.5,
+        "scaled": 322.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 350,
+      "best": 210.75,
+      "best_with_move": 218.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 210.75,
+        "raw": 201.75,
+        "scaled": 201.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 375,
+      "best": 264.0,
+      "best_with_move": 268.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 241.5,
+        "raw": 264.0,
+        "scaled": 264.0
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 400,
+      "best": 579.0,
+      "best_with_move": 583.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 511.5,
+        "raw": 104.0,
+        "scaled": 104.0
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 425,
+      "best": 326.75,
+      "best_with_move": 334.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 312.0,
+        "raw": 315.25,
+        "scaled": 315.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 450,
+      "best": 208.75,
+      "best_with_move": 216.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 178.5,
+        "raw": 187.0,
+        "scaled": 187.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 475,
+      "best": 239.75,
+      "best_with_move": 239.75,
+      "immediate": {
+        "hand": 16,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 157.5,
+        "raw": 239.75,
+        "scaled": 239.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 317,
+      "turn": 500,
+      "best": 702.5,
+      "best_with_move": 710.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 287.75,
+        "raw": 702.5,
+        "scaled": 702.5
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 0,
+      "best": 81.25,
+      "best_with_move": 81.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 81.25,
+        "raw": 81.25,
+        "scaled": 81.25
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 25,
+      "best": 224.75,
+      "best_with_move": 236.75,
+      "immediate": {
+        "hand": 12,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 211.0,
+        "raw": 191.25,
+        "scaled": 191.25
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 50,
+      "best": 129.75,
+      "best_with_move": 143.5,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 127.5,
+        "raw": 109.0,
+        "scaled": 109.0
+      },
+      "empties": {
+        "hand": 11,
+        "raw": 11,
+        "scaled": 11
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 75,
+      "best": 104.5,
+      "best_with_move": 108.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 102.75,
+        "raw": 95.25,
+        "scaled": 95.25
+      },
+      "empties": {
+        "hand": 11,
+        "raw": 10,
+        "scaled": 10
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 100,
+      "best": 173.5,
+      "best_with_move": 189.5,
+      "immediate": {
+        "hand": 16,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 173.5,
+        "raw": 162.75,
+        "scaled": 162.75
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 125,
+      "best": 384.5,
+      "best_with_move": 388.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 237.0,
+        "raw": 384.5,
+        "scaled": 384.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 150,
+      "best": 493.75,
+      "best_with_move": 505.0,
+      "immediate": {
+        "hand": 140,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 357.25,
+        "raw": 356.0,
+        "scaled": 356.0
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 175,
+      "best": 253.75,
+      "best_with_move": 261.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 207.0,
+        "raw": 253.75,
+        "scaled": 253.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 200,
+      "best": 155.5,
+      "best_with_move": 155.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 151.5,
+        "raw": 136.75,
+        "scaled": 136.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 225,
+      "best": 151.5,
+      "best_with_move": 171.5,
+      "immediate": {
+        "hand": 20,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 125.25,
+        "raw": 131.75,
+        "scaled": 131.75
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 250,
+      "best": 541.0,
+      "best_with_move": 553.0,
+      "immediate": {
+        "hand": 12,
+        "raw": 12,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 203.75,
+        "raw": 541.0,
+        "scaled": 541.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 275,
+      "best": 520.5,
+      "best_with_move": 524.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 409.75,
+        "raw": 468.0,
+        "scaled": 468.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 300,
+      "best": 264.25,
+      "best_with_move": 280.25,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 229.25,
+        "raw": 264.25,
+        "scaled": 264.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 325,
+      "best": 203.75,
+      "best_with_move": 213.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 203.75,
+        "raw": 184.25,
+        "scaled": 184.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 350,
+      "best": 321.5,
+      "best_with_move": 325.5,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 321.5,
+        "raw": 228.75,
+        "scaled": 228.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 375,
+      "best": 126.0,
+      "best_with_move": 126.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 119.75,
+        "raw": 119.75,
+        "scaled": 119.75
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 400,
+      "best": 241.25,
+      "best_with_move": 241.25,
+      "immediate": {
+        "hand": 40,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 195.75,
+        "raw": 186.75,
+        "scaled": 186.75
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 425,
+      "best": 139.75,
+      "best_with_move": 143.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 135.0,
+        "raw": 127.25,
+        "scaled": 127.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 450,
+      "best": 130.75,
+      "best_with_move": 130.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 130.75,
+        "raw": 117.75,
+        "scaled": 117.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 475,
+      "best": 304.25,
+      "best_with_move": 304.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 206.25,
+        "raw": 304.25,
+        "scaled": 304.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 500,
+      "best": 599.5,
+      "best_with_move": 599.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 168.5,
+        "raw": 599.5,
+        "scaled": 599.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 525,
+      "best": 1011.75,
+      "best_with_move": 1027.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 259.5,
+        "raw": 1011.75,
+        "scaled": 1011.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 550,
+      "best": 1122.75,
+      "best_with_move": 1130.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 273.25,
+        "raw": 1122.75,
+        "scaled": 1122.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 575,
+      "best": 1187.25,
+      "best_with_move": 1203.25,
+      "immediate": {
+        "hand": 16,
+        "raw": 0,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 1187.25,
+        "raw": 657.75,
+        "scaled": 224.25
+      },
+      "empties": {
+        "hand": 3,
+        "raw": 2,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 600,
+      "best": 932.25,
+      "best_with_move": 944.25,
+      "immediate": {
+        "hand": 12,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 608.0,
+        "raw": 101.25,
+        "scaled": 101.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 2,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 625,
+      "best": 1254.5,
+      "best_with_move": 1286.5,
+      "immediate": {
+        "hand": 32,
+        "raw": 32,
+        "scaled": 32
+      },
+      "chosen": {
+        "hand": 1254.5,
+        "raw": 13.25,
+        "scaled": 13.25
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 650,
+      "best": 213.75,
+      "best_with_move": 213.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 213.75,
+        "raw": 213.75,
+        "scaled": 213.75
+      },
+      "empties": {
+        "hand": 2,
+        "raw": 2,
+        "scaled": 2
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 675,
+      "best": 154.5,
+      "best_with_move": 164.25,
+      "immediate": {
+        "hand": 24,
+        "raw": 24,
+        "scaled": 24
+      },
+      "chosen": {
+        "hand": 119.25,
+        "raw": 140.25,
+        "scaled": 140.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 318,
+      "turn": 700,
+      "best": 156.5,
+      "best_with_move": 164.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 156.5,
+        "raw": 99.25,
+        "scaled": 99.25
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 0,
+      "best": 93.5,
+      "best_with_move": 93.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 85.25,
+        "raw": 91.5,
+        "scaled": 91.5
+      },
+      "empties": {
+        "hand": 14,
+        "raw": 14,
+        "scaled": 14
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 25,
+      "best": 182.0,
+      "best_with_move": 186.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 174.25,
+        "raw": 161.5,
+        "scaled": 161.5
+      },
+      "empties": {
+        "hand": 10,
+        "raw": 10,
+        "scaled": 10
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 50,
+      "best": 153.0,
+      "best_with_move": 153.0,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 152.5,
+        "raw": 127.25,
+        "scaled": 127.25
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 75,
+      "best": 346.25,
+      "best_with_move": 346.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 312.5,
+        "raw": 209.25,
+        "scaled": 209.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 100,
+      "best": 144.0,
+      "best_with_move": 144.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 121.5,
+        "raw": 120.75,
+        "scaled": 120.75
+      },
+      "empties": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 125,
+      "best": 335.5,
+      "best_with_move": 335.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 167.75,
+        "raw": 335.5,
+        "scaled": 335.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 150,
+      "best": 567.75,
+      "best_with_move": 567.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 530.5,
+        "raw": 457.5,
+        "scaled": 457.5
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 175,
+      "best": 281.25,
+      "best_with_move": 281.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 234.25,
+        "raw": 223.25,
+        "scaled": 223.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 200,
+      "best": 197.25,
+      "best_with_move": 197.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 173.25,
+        "raw": 164.0,
+        "scaled": 164.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 225,
+      "best": 156.25,
+      "best_with_move": 156.25,
+      "immediate": {
+        "hand": 32,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 105.75,
+        "raw": 156.25,
+        "scaled": 156.25
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 250,
+      "best": 429.75,
+      "best_with_move": 433.75,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 217.5,
+        "raw": 429.75,
+        "scaled": 429.75
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 275,
+      "best": 448.75,
+      "best_with_move": 460.75,
+      "immediate": {
+        "hand": 12,
+        "raw": 12,
+        "scaled": 12
+      },
+      "chosen": {
+        "hand": 440.75,
+        "raw": 448.75,
+        "scaled": 448.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 300,
+      "best": 199.25,
+      "best_with_move": 199.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 150.25,
+        "raw": 199.25,
+        "scaled": 199.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 5,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 325,
+      "best": 714.25,
+      "best_with_move": 718.25,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 656.5,
+        "raw": 585.75,
+        "scaled": 585.75
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 350,
+      "best": 238.25,
+      "best_with_move": 238.25,
+      "immediate": {
+        "hand": 24,
+        "raw": 24,
+        "scaled": 24
+      },
+      "chosen": {
+        "hand": 206.5,
+        "raw": 212.75,
+        "scaled": 212.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 375,
+      "best": 182.25,
+      "best_with_move": 190.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 150.5,
+        "raw": 151.25,
+        "scaled": 151.25
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 400,
+      "best": 498.0,
+      "best_with_move": 506.0,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 498.0,
+        "raw": 373.25,
+        "scaled": 373.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 3,
+        "scaled": 3
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 425,
+      "best": 132.75,
+      "best_with_move": 144.0,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 125.75,
+        "raw": 128.0,
+        "scaled": 128.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 450,
+      "best": 195.25,
+      "best_with_move": 200.75,
+      "immediate": {
+        "hand": 64,
+        "raw": 64,
+        "scaled": 64
+      },
+      "chosen": {
+        "hand": 136.75,
+        "raw": 126.0,
+        "scaled": 126.0
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 475,
+      "best": 1127.75,
+      "best_with_move": 1127.75,
+      "immediate": {
+        "hand": 20,
+        "raw": 0,
+        "scaled": 20
+      },
+      "chosen": {
+        "hand": 283.75,
+        "raw": 1127.75,
+        "scaled": 781.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 2,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 500,
+      "best": 123.5,
+      "best_with_move": 123.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 123.5,
+        "raw": 121.0,
+        "scaled": 121.0
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 525,
+      "best": 247.5,
+      "best_with_move": 247.5,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 213.75,
+        "raw": 247.5,
+        "scaled": 247.5
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 550,
+      "best": 136.75,
+      "best_with_move": 136.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 136.75,
+        "raw": 99.75,
+        "scaled": 99.75
+      },
+      "empties": {
+        "hand": 9,
+        "raw": 9,
+        "scaled": 9
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 575,
+      "best": 187.75,
+      "best_with_move": 195.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 187.75,
+        "raw": 152.0,
+        "scaled": 152.0
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 7,
+        "scaled": 7
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 600,
+      "best": 340.5,
+      "best_with_move": 340.5,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 303.0,
+        "raw": 340.5,
+        "scaled": 340.5
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 625,
+      "best": 332.25,
+      "best_with_move": 340.25,
+      "immediate": {
+        "hand": 8,
+        "raw": 8,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 266.5,
+        "raw": 332.25,
+        "scaled": 332.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 650,
+      "best": 140.5,
+      "best_with_move": 143.0,
+      "immediate": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      },
+      "chosen": {
+        "hand": 139.0,
+        "raw": 132.5,
+        "scaled": 132.5
+      },
+      "empties": {
+        "hand": 6,
+        "raw": 6,
+        "scaled": 6
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 675,
+      "best": 171.75,
+      "best_with_move": 202.25,
+      "immediate": {
+        "hand": 76,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 126.25,
+        "raw": 171.75,
+        "scaled": 171.75
+      },
+      "empties": {
+        "hand": 7,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 700,
+      "best": 141.75,
+      "best_with_move": 142.75,
+      "immediate": {
+        "hand": 8,
+        "raw": 0,
+        "scaled": 8
+      },
+      "chosen": {
+        "hand": 130.25,
+        "raw": 140.5,
+        "scaled": 134.75
+      },
+      "empties": {
+        "hand": 5,
+        "raw": 4,
+        "scaled": 5
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 725,
+      "best": 281.25,
+      "best_with_move": 281.25,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 167.5,
+        "raw": 281.25,
+        "scaled": 281.25
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 750,
+      "best": 855.5,
+      "best_with_move": 871.5,
+      "immediate": {
+        "hand": 16,
+        "raw": 16,
+        "scaled": 16
+      },
+      "chosen": {
+        "hand": 855.5,
+        "raw": 655.25,
+        "scaled": 655.25
+      },
+      "empties": {
+        "hand": 1,
+        "raw": 1,
+        "scaled": 1
+      }
+    },
+    {
+      "seed": 319,
+      "turn": 775,
+      "best": 157.75,
+      "best_with_move": 157.75,
+      "immediate": {
+        "hand": 0,
+        "raw": 0,
+        "scaled": 0
+      },
+      "chosen": {
+        "hand": 122.25,
+        "raw": 157.75,
+        "scaled": 157.75
+      },
+      "empties": {
+        "hand": 4,
+        "raw": 4,
+        "scaled": 4
+      }
+    }
+  ]
+}

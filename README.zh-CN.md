@@ -2,23 +2,13 @@
 
 [English](README.md) | **中文**
 
-我上过或自学的 ML / ML 系统课程里整理出来的技术项目/报告。
-每门课一个文件夹；里面每个项目都可以单独看（报告、代码、测量数据）。
+这里收录我在人工智能、机器学习和机器学习系统课程及自学中完成的项目。每个项目都有中英文报告、代码、实验数据和复现脚本。
 
-## 课程
-
-| 文件夹 | 课程 | 项目/报告 |
+| 项目 | 课程 | 研究问题 |
 | --- | --- | --- |
-| [hpml](hpml) | 高性能机器学习（COMS 6998），哥大，2026 秋 | [ml-perf-engineering](hpml/ml-perf-engineering)：一张 GPU 上 Transformer 的时间花在哪（算子 → 训练 → LLM 推理） |
+| [hpml--ml-perf-engineering](hpml--ml-perf-engineering/README.zh-CN.md) | 高性能机器学习 · COMS 6998 | 从单个算子到训练和推理，Transformer 在一张 GPU 上的时间花在哪里？ |
+| [ai--intelligent-agents](ai--intelligent-agents/README.zh-CN.md) | 人工智能 · COMS W4701 | 搜索、学到的表示和环境反馈如何影响智能体的决策？ |
 
-之后会陆续加入更多课程：机器学习、深度学习、量子优化与机器学习、强化学习、Stanford CS336......
+这两门课都开设于哥伦比亚大学 2026 年秋季学期。点击项目名可查看实验结果和复现步骤。
 
-## 目录结构
-
-```text
-MLsys-notebook/
-├── <课程>/
-│   ├── README.md        # 课程信息 + 项目列表
-│   └── <项目>/          # 每个项目一个文件夹
-└── ...
-```
+后续计划加入机器学习、深度学习、量子优化与机器学习、强化学习和 Stanford CS336 的项目。

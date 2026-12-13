@@ -1,0 +1,1102 @@
+{
+  "hand_greedy": [
+    {
+      "seed": 200,
+      "score": 8232,
+      "tile": 512,
+      "turns": 581,
+      "deep": 0,
+      "leaves": 2057,
+      "capped": false
+    },
+    {
+      "seed": 201,
+      "score": 7936,
+      "tile": 512,
+      "turns": 555,
+      "deep": 0,
+      "leaves": 1968,
+      "capped": false
+    },
+    {
+      "seed": 202,
+      "score": 7784,
+      "tile": 512,
+      "turns": 538,
+      "deep": 0,
+      "leaves": 1904,
+      "capped": false
+    },
+    {
+      "seed": 203,
+      "score": 11472,
+      "tile": 512,
+      "turns": 750,
+      "deep": 0,
+      "leaves": 2668,
+      "capped": false
+    },
+    {
+      "seed": 204,
+      "score": 14464,
+      "tile": 1024,
+      "turns": 848,
+      "deep": 0,
+      "leaves": 2983,
+      "capped": false
+    },
+    {
+      "seed": 205,
+      "score": 10908,
+      "tile": 1024,
+      "turns": 637,
+      "deep": 0,
+      "leaves": 2303,
+      "capped": false
+    },
+    {
+      "seed": 206,
+      "score": 12056,
+      "tile": 1024,
+      "turns": 711,
+      "deep": 0,
+      "leaves": 2566,
+      "capped": false
+    },
+    {
+      "seed": 207,
+      "score": 8020,
+      "tile": 512,
+      "turns": 563,
+      "deep": 0,
+      "leaves": 1995,
+      "capped": false
+    },
+    {
+      "seed": 208,
+      "score": 14216,
+      "tile": 1024,
+      "turns": 826,
+      "deep": 0,
+      "leaves": 2951,
+      "capped": false
+    },
+    {
+      "seed": 209,
+      "score": 8712,
+      "tile": 512,
+      "turns": 583,
+      "deep": 0,
+      "leaves": 2100,
+      "capped": false
+    },
+    {
+      "seed": 210,
+      "score": 15984,
+      "tile": 1024,
+      "turns": 932,
+      "deep": 0,
+      "leaves": 3283,
+      "capped": false
+    },
+    {
+      "seed": 211,
+      "score": 14392,
+      "tile": 1024,
+      "turns": 834,
+      "deep": 0,
+      "leaves": 2968,
+      "capped": false
+    },
+    {
+      "seed": 212,
+      "score": 15800,
+      "tile": 1024,
+      "turns": 938,
+      "deep": 0,
+      "leaves": 3304,
+      "capped": false
+    },
+    {
+      "seed": 213,
+      "score": 5556,
+      "tile": 512,
+      "turns": 395,
+      "deep": 0,
+      "leaves": 1407,
+      "capped": false
+    },
+    {
+      "seed": 214,
+      "score": 5428,
+      "tile": 512,
+      "turns": 377,
+      "deep": 0,
+      "leaves": 1336,
+      "capped": false
+    },
+    {
+      "seed": 215,
+      "score": 6492,
+      "tile": 512,
+      "turns": 446,
+      "deep": 0,
+      "leaves": 1588,
+      "capped": false
+    },
+    {
+      "seed": 216,
+      "score": 3360,
+      "tile": 256,
+      "turns": 275,
+      "deep": 0,
+      "leaves": 982,
+      "capped": false
+    },
+    {
+      "seed": 217,
+      "score": 3944,
+      "tile": 256,
+      "turns": 312,
+      "deep": 0,
+      "leaves": 1113,
+      "capped": false
+    },
+    {
+      "seed": 218,
+      "score": 7884,
+      "tile": 512,
+      "turns": 547,
+      "deep": 0,
+      "leaves": 1946,
+      "capped": false
+    },
+    {
+      "seed": 219,
+      "score": 3760,
+      "tile": 256,
+      "turns": 301,
+      "deep": 0,
+      "leaves": 1074,
+      "capped": false
+    }
+  ],
+  "hand_mean": [
+    {
+      "seed": 200,
+      "score": 16252,
+      "tile": 1024,
+      "turns": 965,
+      "deep": 965,
+      "leaves": 139864,
+      "capped": false
+    },
+    {
+      "seed": 201,
+      "score": 32500,
+      "tile": 2048,
+      "turns": 1672,
+      "deep": 1672,
+      "leaves": 253682,
+      "capped": false
+    },
+    {
+      "seed": 202,
+      "score": 14664,
+      "tile": 1024,
+      "turns": 861,
+      "deep": 861,
+      "leaves": 147203,
+      "capped": false
+    },
+    {
+      "seed": 203,
+      "score": 25920,
+      "tile": 2048,
+      "turns": 1333,
+      "deep": 1333,
+      "leaves": 190025,
+      "capped": false
+    },
+    {
+      "seed": 204,
+      "score": 23892,
+      "tile": 2048,
+      "turns": 1244,
+      "deep": 1244,
+      "leaves": 188817,
+      "capped": false
+    },
+    {
+      "seed": 205,
+      "score": 36148,
+      "tile": 2048,
+      "turns": 1864,
+      "deep": 1864,
+      "leaves": 237135,
+      "capped": false
+    },
+    {
+      "seed": 206,
+      "score": 24148,
+      "tile": 2048,
+      "turns": 1257,
+      "deep": 1257,
+      "leaves": 188320,
+      "capped": false
+    },
+    {
+      "seed": 207,
+      "score": 34184,
+      "tile": 2048,
+      "turns": 1741,
+      "deep": 1741,
+      "leaves": 255631,
+      "capped": false
+    },
+    {
+      "seed": 208,
+      "score": 27084,
+      "tile": 2048,
+      "turns": 1427,
+      "deep": 1427,
+      "leaves": 201112,
+      "capped": false
+    },
+    {
+      "seed": 209,
+      "score": 16136,
+      "tile": 1024,
+      "turns": 952,
+      "deep": 952,
+      "leaves": 157090,
+      "capped": false
+    },
+    {
+      "seed": 210,
+      "score": 16296,
+      "tile": 1024,
+      "turns": 964,
+      "deep": 964,
+      "leaves": 144833,
+      "capped": false
+    },
+    {
+      "seed": 211,
+      "score": 16312,
+      "tile": 1024,
+      "turns": 969,
+      "deep": 969,
+      "leaves": 152453,
+      "capped": false
+    },
+    {
+      "seed": 212,
+      "score": 23380,
+      "tile": 2048,
+      "turns": 1212,
+      "deep": 1212,
+      "leaves": 181058,
+      "capped": false
+    },
+    {
+      "seed": 213,
+      "score": 34640,
+      "tile": 2048,
+      "turns": 1791,
+      "deep": 1791,
+      "leaves": 257095,
+      "capped": false
+    },
+    {
+      "seed": 214,
+      "score": 16452,
+      "tile": 1024,
+      "turns": 976,
+      "deep": 976,
+      "leaves": 150376,
+      "capped": false
+    },
+    {
+      "seed": 215,
+      "score": 12172,
+      "tile": 1024,
+      "turns": 730,
+      "deep": 730,
+      "leaves": 119361,
+      "capped": false
+    },
+    {
+      "seed": 216,
+      "score": 8732,
+      "tile": 512,
+      "turns": 582,
+      "deep": 582,
+      "leaves": 93997,
+      "capped": false
+    },
+    {
+      "seed": 217,
+      "score": 16096,
+      "tile": 1024,
+      "turns": 943,
+      "deep": 943,
+      "leaves": 146357,
+      "capped": false
+    },
+    {
+      "seed": 218,
+      "score": 13984,
+      "tile": 1024,
+      "turns": 848,
+      "deep": 848,
+      "leaves": 139747,
+      "capped": false
+    },
+    {
+      "seed": 219,
+      "score": 26032,
+      "tile": 2048,
+      "turns": 1360,
+      "deep": 1360,
+      "leaves": 203785,
+      "capped": false
+    }
+  ],
+  "raw_greedy": [
+    {
+      "seed": 200,
+      "score": 5628,
+      "tile": 512,
+      "turns": 402,
+      "deep": 0,
+      "leaves": 1406,
+      "capped": false
+    },
+    {
+      "seed": 201,
+      "score": 2244,
+      "tile": 256,
+      "turns": 187,
+      "deep": 0,
+      "leaves": 663,
+      "capped": false
+    },
+    {
+      "seed": 202,
+      "score": 2972,
+      "tile": 256,
+      "turns": 238,
+      "deep": 0,
+      "leaves": 792,
+      "capped": false
+    },
+    {
+      "seed": 203,
+      "score": 1568,
+      "tile": 128,
+      "turns": 154,
+      "deep": 0,
+      "leaves": 555,
+      "capped": false
+    },
+    {
+      "seed": 204,
+      "score": 1640,
+      "tile": 128,
+      "turns": 163,
+      "deep": 0,
+      "leaves": 567,
+      "capped": false
+    },
+    {
+      "seed": 205,
+      "score": 956,
+      "tile": 64,
+      "turns": 116,
+      "deep": 0,
+      "leaves": 412,
+      "capped": false
+    },
+    {
+      "seed": 206,
+      "score": 1072,
+      "tile": 128,
+      "turns": 117,
+      "deep": 0,
+      "leaves": 403,
+      "capped": false
+    },
+    {
+      "seed": 207,
+      "score": 2764,
+      "tile": 256,
+      "turns": 226,
+      "deep": 0,
+      "leaves": 784,
+      "capped": false
+    },
+    {
+      "seed": 208,
+      "score": 2900,
+      "tile": 256,
+      "turns": 232,
+      "deep": 0,
+      "leaves": 825,
+      "capped": false
+    },
+    {
+      "seed": 209,
+      "score": 732,
+      "tile": 64,
+      "turns": 100,
+      "deep": 0,
+      "leaves": 357,
+      "capped": false
+    },
+    {
+      "seed": 210,
+      "score": 2140,
+      "tile": 256,
+      "turns": 180,
+      "deep": 0,
+      "leaves": 621,
+      "capped": false
+    },
+    {
+      "seed": 211,
+      "score": 1464,
+      "tile": 128,
+      "turns": 152,
+      "deep": 0,
+      "leaves": 541,
+      "capped": false
+    },
+    {
+      "seed": 212,
+      "score": 2320,
+      "tile": 256,
+      "turns": 195,
+      "deep": 0,
+      "leaves": 665,
+      "capped": false
+    },
+    {
+      "seed": 213,
+      "score": 556,
+      "tile": 64,
+      "turns": 81,
+      "deep": 0,
+      "leaves": 294,
+      "capped": false
+    },
+    {
+      "seed": 214,
+      "score": 1344,
+      "tile": 128,
+      "turns": 138,
+      "deep": 0,
+      "leaves": 483,
+      "capped": false
+    },
+    {
+      "seed": 215,
+      "score": 1616,
+      "tile": 128,
+      "turns": 166,
+      "deep": 0,
+      "leaves": 564,
+      "capped": false
+    },
+    {
+      "seed": 216,
+      "score": 1668,
+      "tile": 128,
+      "turns": 163,
+      "deep": 0,
+      "leaves": 565,
+      "capped": false
+    },
+    {
+      "seed": 217,
+      "score": 1608,
+      "tile": 128,
+      "turns": 160,
+      "deep": 0,
+      "leaves": 563,
+      "capped": false
+    },
+    {
+      "seed": 218,
+      "score": 1152,
+      "tile": 128,
+      "turns": 116,
+      "deep": 0,
+      "leaves": 426,
+      "capped": false
+    },
+    {
+      "seed": 219,
+      "score": 2416,
+      "tile": 256,
+      "turns": 205,
+      "deep": 0,
+      "leaves": 715,
+      "capped": false
+    }
+  ],
+  "raw_mean": [
+    {
+      "seed": 200,
+      "score": 2900,
+      "tile": 256,
+      "turns": 242,
+      "deep": 242,
+      "leaves": 16641,
+      "capped": false
+    },
+    {
+      "seed": 201,
+      "score": 1408,
+      "tile": 128,
+      "turns": 148,
+      "deep": 148,
+      "leaves": 13674,
+      "capped": false
+    },
+    {
+      "seed": 202,
+      "score": 1712,
+      "tile": 128,
+      "turns": 173,
+      "deep": 173,
+      "leaves": 14513,
+      "capped": false
+    },
+    {
+      "seed": 203,
+      "score": 4148,
+      "tile": 256,
+      "turns": 334,
+      "deep": 334,
+      "leaves": 18979,
+      "capped": false
+    },
+    {
+      "seed": 204,
+      "score": 1292,
+      "tile": 128,
+      "turns": 129,
+      "deep": 129,
+      "leaves": 14576,
+      "capped": false
+    },
+    {
+      "seed": 205,
+      "score": 2052,
+      "tile": 128,
+      "turns": 190,
+      "deep": 190,
+      "leaves": 14316,
+      "capped": false
+    },
+    {
+      "seed": 206,
+      "score": 1420,
+      "tile": 128,
+      "turns": 150,
+      "deep": 150,
+      "leaves": 12098,
+      "capped": false
+    },
+    {
+      "seed": 207,
+      "score": 840,
+      "tile": 64,
+      "turns": 110,
+      "deep": 110,
+      "leaves": 11220,
+      "capped": false
+    },
+    {
+      "seed": 208,
+      "score": 604,
+      "tile": 64,
+      "turns": 82,
+      "deep": 82,
+      "leaves": 9704,
+      "capped": false
+    },
+    {
+      "seed": 209,
+      "score": 3060,
+      "tile": 256,
+      "turns": 252,
+      "deep": 252,
+      "leaves": 18177,
+      "capped": false
+    },
+    {
+      "seed": 210,
+      "score": 6372,
+      "tile": 512,
+      "turns": 449,
+      "deep": 449,
+      "leaves": 21893,
+      "capped": false
+    },
+    {
+      "seed": 211,
+      "score": 3136,
+      "tile": 256,
+      "turns": 263,
+      "deep": 263,
+      "leaves": 18676,
+      "capped": false
+    },
+    {
+      "seed": 212,
+      "score": 884,
+      "tile": 64,
+      "turns": 107,
+      "deep": 107,
+      "leaves": 10879,
+      "capped": false
+    },
+    {
+      "seed": 213,
+      "score": 784,
+      "tile": 64,
+      "turns": 105,
+      "deep": 105,
+      "leaves": 11554,
+      "capped": false
+    },
+    {
+      "seed": 214,
+      "score": 1300,
+      "tile": 128,
+      "turns": 132,
+      "deep": 132,
+      "leaves": 13316,
+      "capped": false
+    },
+    {
+      "seed": 215,
+      "score": 2472,
+      "tile": 256,
+      "turns": 215,
+      "deep": 215,
+      "leaves": 15606,
+      "capped": false
+    },
+    {
+      "seed": 216,
+      "score": 2460,
+      "tile": 256,
+      "turns": 208,
+      "deep": 208,
+      "leaves": 15661,
+      "capped": false
+    },
+    {
+      "seed": 217,
+      "score": 936,
+      "tile": 64,
+      "turns": 114,
+      "deep": 114,
+      "leaves": 11031,
+      "capped": false
+    },
+    {
+      "seed": 218,
+      "score": 3240,
+      "tile": 256,
+      "turns": 263,
+      "deep": 263,
+      "leaves": 15870,
+      "capped": false
+    },
+    {
+      "seed": 219,
+      "score": 4776,
+      "tile": 512,
+      "turns": 331,
+      "deep": 331,
+      "leaves": 21371,
+      "capped": false
+    }
+  ],
+  "scaled_greedy": [
+    {
+      "seed": 200,
+      "score": 7012,
+      "tile": 512,
+      "turns": 504,
+      "deep": 0,
+      "leaves": 1764,
+      "capped": false
+    },
+    {
+      "seed": 201,
+      "score": 3236,
+      "tile": 256,
+      "turns": 269,
+      "deep": 0,
+      "leaves": 934,
+      "capped": false
+    },
+    {
+      "seed": 202,
+      "score": 12908,
+      "tile": 1024,
+      "turns": 779,
+      "deep": 0,
+      "leaves": 2712,
+      "capped": false
+    },
+    {
+      "seed": 203,
+      "score": 7572,
+      "tile": 512,
+      "turns": 528,
+      "deep": 0,
+      "leaves": 1889,
+      "capped": false
+    },
+    {
+      "seed": 204,
+      "score": 14540,
+      "tile": 1024,
+      "turns": 858,
+      "deep": 0,
+      "leaves": 3098,
+      "capped": false
+    },
+    {
+      "seed": 205,
+      "score": 2908,
+      "tile": 256,
+      "turns": 248,
+      "deep": 0,
+      "leaves": 857,
+      "capped": false
+    },
+    {
+      "seed": 206,
+      "score": 4064,
+      "tile": 256,
+      "turns": 338,
+      "deep": 0,
+      "leaves": 1214,
+      "capped": false
+    },
+    {
+      "seed": 207,
+      "score": 7488,
+      "tile": 512,
+      "turns": 523,
+      "deep": 0,
+      "leaves": 1847,
+      "capped": false
+    },
+    {
+      "seed": 208,
+      "score": 16236,
+      "tile": 1024,
+      "turns": 965,
+      "deep": 0,
+      "leaves": 3434,
+      "capped": false
+    },
+    {
+      "seed": 209,
+      "score": 12232,
+      "tile": 1024,
+      "turns": 734,
+      "deep": 0,
+      "leaves": 2537,
+      "capped": false
+    },
+    {
+      "seed": 210,
+      "score": 16996,
+      "tile": 1024,
+      "turns": 1014,
+      "deep": 0,
+      "leaves": 3606,
+      "capped": false
+    },
+    {
+      "seed": 211,
+      "score": 7896,
+      "tile": 512,
+      "turns": 545,
+      "deep": 0,
+      "leaves": 1888,
+      "capped": false
+    },
+    {
+      "seed": 212,
+      "score": 16356,
+      "tile": 1024,
+      "turns": 980,
+      "deep": 0,
+      "leaves": 3440,
+      "capped": false
+    },
+    {
+      "seed": 213,
+      "score": 4256,
+      "tile": 256,
+      "turns": 355,
+      "deep": 0,
+      "leaves": 1254,
+      "capped": false
+    },
+    {
+      "seed": 214,
+      "score": 16276,
+      "tile": 1024,
+      "turns": 957,
+      "deep": 0,
+      "leaves": 3463,
+      "capped": false
+    },
+    {
+      "seed": 215,
+      "score": 16768,
+      "tile": 1024,
+      "turns": 1000,
+      "deep": 0,
+      "leaves": 3508,
+      "capped": false
+    },
+    {
+      "seed": 216,
+      "score": 15956,
+      "tile": 1024,
+      "turns": 922,
+      "deep": 0,
+      "leaves": 3297,
+      "capped": false
+    },
+    {
+      "seed": 217,
+      "score": 12752,
+      "tile": 1024,
+      "turns": 757,
+      "deep": 0,
+      "leaves": 2696,
+      "capped": false
+    },
+    {
+      "seed": 218,
+      "score": 7804,
+      "tile": 512,
+      "turns": 553,
+      "deep": 0,
+      "leaves": 1958,
+      "capped": false
+    },
+    {
+      "seed": 219,
+      "score": 4896,
+      "tile": 256,
+      "turns": 398,
+      "deep": 0,
+      "leaves": 1381,
+      "capped": false
+    }
+  ],
+  "scaled_mean": [
+    {
+      "seed": 200,
+      "score": 21148,
+      "tile": 1024,
+      "turns": 1268,
+      "deep": 1268,
+      "leaves": 179934,
+      "capped": false
+    },
+    {
+      "seed": 201,
+      "score": 25656,
+      "tile": 2048,
+      "turns": 1323,
+      "deep": 1323,
+      "leaves": 192033,
+      "capped": false
+    },
+    {
+      "seed": 202,
+      "score": 26704,
+      "tile": 2048,
+      "turns": 1381,
+      "deep": 1381,
+      "leaves": 199536,
+      "capped": false
+    },
+    {
+      "seed": 203,
+      "score": 20892,
+      "tile": 1024,
+      "turns": 1237,
+      "deep": 1237,
+      "leaves": 173426,
+      "capped": false
+    },
+    {
+      "seed": 204,
+      "score": 25492,
+      "tile": 2048,
+      "turns": 1313,
+      "deep": 1313,
+      "leaves": 215752,
+      "capped": false
+    },
+    {
+      "seed": 205,
+      "score": 27416,
+      "tile": 2048,
+      "turns": 1425,
+      "deep": 1425,
+      "leaves": 183282,
+      "capped": false
+    },
+    {
+      "seed": 206,
+      "score": 23660,
+      "tile": 2048,
+      "turns": 1232,
+      "deep": 1232,
+      "leaves": 181024,
+      "capped": false
+    },
+    {
+      "seed": 207,
+      "score": 26992,
+      "tile": 2048,
+      "turns": 1400,
+      "deep": 1400,
+      "leaves": 229087,
+      "capped": false
+    },
+    {
+      "seed": 208,
+      "score": 12084,
+      "tile": 512,
+      "turns": 796,
+      "deep": 796,
+      "leaves": 119962,
+      "capped": false
+    },
+    {
+      "seed": 209,
+      "score": 7588,
+      "tile": 512,
+      "turns": 532,
+      "deep": 532,
+      "leaves": 90651,
+      "capped": false
+    },
+    {
+      "seed": 210,
+      "score": 9268,
+      "tile": 512,
+      "turns": 632,
+      "deep": 632,
+      "leaves": 98923,
+      "capped": false
+    },
+    {
+      "seed": 211,
+      "score": 12376,
+      "tile": 1024,
+      "turns": 738,
+      "deep": 738,
+      "leaves": 116664,
+      "capped": false
+    },
+    {
+      "seed": 212,
+      "score": 13116,
+      "tile": 1024,
+      "turns": 780,
+      "deep": 780,
+      "leaves": 133522,
+      "capped": false
+    },
+    {
+      "seed": 213,
+      "score": 7304,
+      "tile": 512,
+      "turns": 509,
+      "deep": 509,
+      "leaves": 87602,
+      "capped": false
+    },
+    {
+      "seed": 214,
+      "score": 30504,
+      "tile": 2048,
+      "turns": 1532,
+      "deep": 1532,
+      "leaves": 224856,
+      "capped": false
+    },
+    {
+      "seed": 215,
+      "score": 11624,
+      "tile": 512,
+      "turns": 772,
+      "deep": 772,
+      "leaves": 116159,
+      "capped": false
+    },
+    {
+      "seed": 216,
+      "score": 19096,
+      "tile": 1024,
+      "turns": 1136,
+      "deep": 1136,
+      "leaves": 161185,
+      "capped": false
+    },
+    {
+      "seed": 217,
+      "score": 18040,
+      "tile": 1024,
+      "turns": 1079,
+      "deep": 1079,
+      "leaves": 156581,
+      "capped": false
+    },
+    {
+      "seed": 218,
+      "score": 18560,
+      "tile": 1024,
+      "turns": 1119,
+      "deep": 1119,
+      "leaves": 163637,
+      "capped": false
+    },
+    {
+      "seed": 219,
+      "score": 16440,
+      "tile": 1024,
+      "turns": 984,
+      "deep": 984,
+      "leaves": 151312,
+      "capped": false
+    }
+  ],
+  "scaled_minus_hand": {
+    "mean": -3053.2,
+    "wins": 7,
+    "paired_bootstrap95": [
+      -7349.22,
+      1095.729999999998
+    ]
+  }
+}

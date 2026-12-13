@@ -1,0 +1,194 @@
+{
+  "greedy": {
+    "passed": 38,
+    "attempts": 105,
+    "all_three": 12,
+    "task_bootstrap95": [
+      0.19999999999999998,
+      0.5238095238095238
+    ],
+    "calls": 41,
+    "multi_call_runs": 0,
+    "multi_passes_with_multiple_calls": 0,
+    "usd_per_run": 0.0027541809523809516,
+    "usd_per_success": 0.007610236842105261,
+    "no_recovery_prediction": 0.8828571428571428,
+    "by_kind": {
+      "ask": [
+        18,
+        36
+      ],
+      "complete": [
+        17,
+        30
+      ],
+      "multi": [
+        3,
+        39
+      ]
+    },
+    "fault_exposure": {
+      "timeout": [
+        0,
+        0
+      ],
+      "stale": [
+        0,
+        0
+      ],
+      "empty": [
+        0,
+        0
+      ]
+    }
+  },
+  "tuned": {
+    "passed": 47,
+    "attempts": 105,
+    "all_three": 15,
+    "task_bootstrap95": [
+      0.2857142857142857,
+      0.6095238095238095
+    ],
+    "calls": 48,
+    "multi_call_runs": 0,
+    "multi_passes_with_multiple_calls": 0,
+    "usd_per_run": 0.00302381904761905,
+    "usd_per_success": 0.00675534042553192,
+    "no_recovery_prediction": 0.8628571428571429,
+    "by_kind": {
+      "ask": [
+        18,
+        36
+      ],
+      "complete": [
+        26,
+        30
+      ],
+      "multi": [
+        3,
+        39
+      ]
+    },
+    "fault_exposure": {
+      "timeout": [
+        0,
+        0
+      ],
+      "stale": [
+        0,
+        0
+      ],
+      "empty": [
+        0,
+        0
+      ]
+    }
+  },
+  "react": {
+    "passed": 100,
+    "attempts": 105,
+    "all_three": 31,
+    "task_bootstrap95": [
+      0.9047619047619048,
+      0.9904761904761905
+    ],
+    "calls": 271,
+    "multi_call_runs": 81,
+    "multi_passes_with_multiple_calls": 34,
+    "usd_per_run": 0.011642895238095237,
+    "usd_per_success": 0.012225039999999998,
+    "no_recovery_prediction": 0.43789252399999995,
+    "by_kind": {
+      "ask": [
+        36,
+        36
+      ],
+      "complete": [
+        30,
+        30
+      ],
+      "multi": [
+        34,
+        39
+      ]
+    },
+    "fault_exposure": {
+      "timeout": [
+        0,
+        0
+      ],
+      "stale": [
+        0,
+        0
+      ],
+      "empty": [
+        0,
+        0
+      ]
+    }
+  },
+  "faulty": {
+    "passed": 87,
+    "attempts": 105,
+    "all_three": 22,
+    "task_bootstrap95": [
+      0.7428571428571429,
+      0.9047619047619048
+    ],
+    "calls": 264,
+    "multi_call_runs": 77,
+    "multi_passes_with_multiple_calls": 26,
+    "usd_per_run": 0.012371628571428572,
+    "usd_per_success": 0.014931275862068966,
+    "no_recovery_prediction": 0.44951925339999993,
+    "by_kind": {
+      "ask": [
+        32,
+        36
+      ],
+      "complete": [
+        29,
+        30
+      ],
+      "multi": [
+        26,
+        39
+      ]
+    },
+    "fault_exposure": {
+      "timeout": [
+        20,
+        25
+      ],
+      "stale": [
+        21,
+        35
+      ],
+      "empty": [
+        33,
+        41
+      ]
+    }
+  },
+  "paired": {
+    "react_vs_greedy": {
+      "wins": 23,
+      "losses": 0,
+      "ties": 12,
+      "two_sided_p": 2.384185791015625e-07
+    },
+    "tuned_vs_greedy": {
+      "wins": 4,
+      "losses": 0,
+      "ties": 31,
+      "two_sided_p": 0.125
+    },
+    "react_vs_faulty": {
+      "wins": 11,
+      "losses": 3,
+      "ties": 21,
+      "two_sided_p": 0.057373046875
+    }
+  }
+}

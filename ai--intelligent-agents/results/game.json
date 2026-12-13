@@ -1,0 +1,2037 @@
+{
+  "fit_rows": 37878,
+  "coefficients": [
+    -22.575392458883787,
+    -30.8898650948845,
+    18.68250064985548,
+    727.6356048382742
+  ],
+  "scaled": [
+    -0.40244490370960767,
+    0.3673440734578738,
+    0.07963837099078319,
+    3.57056019194242
+  ],
+  "policies": {
+    "hand": [
+      {
+        "seed": 100,
+        "score": 7872,
+        "tile": 512,
+        "turns": 545,
+        "deep": 0,
+        "leaves": 1900,
+        "capped": false,
+        "cpu_seconds": 0.01145700000000005
+      },
+      {
+        "seed": 101,
+        "score": 7460,
+        "tile": 512,
+        "turns": 516,
+        "deep": 0,
+        "leaves": 1830,
+        "capped": false,
+        "cpu_seconds": 0.010579000000000005
+      },
+      {
+        "seed": 102,
+        "score": 12320,
+        "tile": 1024,
+        "turns": 724,
+        "deep": 0,
+        "leaves": 2505,
+        "capped": false,
+        "cpu_seconds": 0.01449199999999995
+      },
+      {
+        "seed": 103,
+        "score": 8220,
+        "tile": 512,
+        "turns": 582,
+        "deep": 0,
+        "leaves": 2094,
+        "capped": false,
+        "cpu_seconds": 0.012548000000000004
+      },
+      {
+        "seed": 104,
+        "score": 7492,
+        "tile": 512,
+        "turns": 528,
+        "deep": 0,
+        "leaves": 1849,
+        "capped": false,
+        "cpu_seconds": 0.010487999999999942
+      },
+      {
+        "seed": 105,
+        "score": 7088,
+        "tile": 512,
+        "turns": 485,
+        "deep": 0,
+        "leaves": 1722,
+        "capped": false,
+        "cpu_seconds": 0.009205000000000019
+      },
+      {
+        "seed": 106,
+        "score": 7348,
+        "tile": 512,
+        "turns": 505,
+        "deep": 0,
+        "leaves": 1805,
+        "capped": false,
+        "cpu_seconds": 0.009592999999999963
+      },
+      {
+        "seed": 107,
+        "score": 23328,
+        "tile": 2048,
+        "turns": 1198,
+        "deep": 0,
+        "leaves": 4221,
+        "capped": false,
+        "cpu_seconds": 0.023333999999999966
+      },
+      {
+        "seed": 108,
+        "score": 8076,
+        "tile": 512,
+        "turns": 540,
+        "deep": 0,
+        "leaves": 1941,
+        "capped": false,
+        "cpu_seconds": 0.011241000000000057
+      },
+      {
+        "seed": 109,
+        "score": 13052,
+        "tile": 1024,
+        "turns": 784,
+        "deep": 0,
+        "leaves": 2798,
+        "capped": false,
+        "cpu_seconds": 0.015346000000000082
+      },
+      {
+        "seed": 110,
+        "score": 14056,
+        "tile": 1024,
+        "turns": 806,
+        "deep": 0,
+        "leaves": 2852,
+        "capped": false,
+        "cpu_seconds": 0.015614000000000017
+      },
+      {
+        "seed": 111,
+        "score": 5680,
+        "tile": 512,
+        "turns": 397,
+        "deep": 0,
+        "leaves": 1448,
+        "capped": false,
+        "cpu_seconds": 0.007592999999999961
+      },
+      {
+        "seed": 112,
+        "score": 16348,
+        "tile": 1024,
+        "turns": 970,
+        "deep": 0,
+        "leaves": 3406,
+        "capped": false,
+        "cpu_seconds": 0.018484000000000167
+      },
+      {
+        "seed": 113,
+        "score": 12644,
+        "tile": 1024,
+        "turns": 772,
+        "deep": 0,
+        "leaves": 2715,
+        "capped": false,
+        "cpu_seconds": 0.014975000000000183
+      },
+      {
+        "seed": 114,
+        "score": 12796,
+        "tile": 1024,
+        "turns": 763,
+        "deep": 0,
+        "leaves": 2701,
+        "capped": false,
+        "cpu_seconds": 0.015576999999999952
+      },
+      {
+        "seed": 115,
+        "score": 5756,
+        "tile": 512,
+        "turns": 407,
+        "deep": 0,
+        "leaves": 1502,
+        "capped": false,
+        "cpu_seconds": 0.008637000000000006
+      },
+      {
+        "seed": 116,
+        "score": 7236,
+        "tile": 512,
+        "turns": 506,
+        "deep": 0,
+        "leaves": 1787,
+        "capped": false,
+        "cpu_seconds": 0.010317999999999827
+      },
+      {
+        "seed": 117,
+        "score": 7000,
+        "tile": 512,
+        "turns": 471,
+        "deep": 0,
+        "leaves": 1666,
+        "capped": false,
+        "cpu_seconds": 0.009152000000000049
+      },
+      {
+        "seed": 118,
+        "score": 6756,
+        "tile": 512,
+        "turns": 455,
+        "deep": 0,
+        "leaves": 1627,
+        "capped": false,
+        "cpu_seconds": 0.009106999999999976
+      },
+      {
+        "seed": 119,
+        "score": 8112,
+        "tile": 512,
+        "turns": 567,
+        "deep": 0,
+        "leaves": 2035,
+        "capped": false,
+        "cpu_seconds": 0.011133999999999977
+      }
+    ],
+    "no_snake": [
+      {
+        "seed": 100,
+        "score": 15120,
+        "tile": 1024,
+        "turns": 896,
+        "deep": 0,
+        "leaves": 3130,
+        "capped": false,
+        "cpu_seconds": 0.018417999999999823
+      },
+      {
+        "seed": 101,
+        "score": 7088,
+        "tile": 512,
+        "turns": 478,
+        "deep": 0,
+        "leaves": 1671,
+        "capped": false,
+        "cpu_seconds": 0.009661999999999837
+      },
+      {
+        "seed": 102,
+        "score": 5484,
+        "tile": 512,
+        "turns": 376,
+        "deep": 0,
+        "leaves": 1325,
+        "capped": false,
+        "cpu_seconds": 0.007677000000000156
+      },
+      {
+        "seed": 103,
+        "score": 4600,
+        "tile": 512,
+        "turns": 316,
+        "deep": 0,
+        "leaves": 1112,
+        "capped": false,
+        "cpu_seconds": 0.006461999999999968
+      },
+      {
+        "seed": 104,
+        "score": 7092,
+        "tile": 512,
+        "turns": 490,
+        "deep": 0,
+        "leaves": 1714,
+        "capped": false,
+        "cpu_seconds": 0.009816000000000047
+      },
+      {
+        "seed": 105,
+        "score": 11684,
+        "tile": 1024,
+        "turns": 679,
+        "deep": 0,
+        "leaves": 2427,
+        "capped": false,
+        "cpu_seconds": 0.013867999999999991
+      },
+      {
+        "seed": 106,
+        "score": 15420,
+        "tile": 1024,
+        "turns": 892,
+        "deep": 0,
+        "leaves": 3028,
+        "capped": false,
+        "cpu_seconds": 0.018235
+      },
+      {
+        "seed": 107,
+        "score": 3208,
+        "tile": 256,
+        "turns": 267,
+        "deep": 0,
+        "leaves": 936,
+        "capped": false,
+        "cpu_seconds": 0.005629000000000106
+      },
+      {
+        "seed": 108,
+        "score": 1436,
+        "tile": 128,
+        "turns": 148,
+        "deep": 0,
+        "leaves": 518,
+        "capped": false,
+        "cpu_seconds": 0.002807000000000004
+      },
+      {
+        "seed": 109,
+        "score": 3364,
+        "tile": 256,
+        "turns": 274,
+        "deep": 0,
+        "leaves": 960,
+        "capped": false,
+        "cpu_seconds": 0.005206999999999962
+      },
+      {
+        "seed": 110,
+        "score": 12088,
+        "tile": 1024,
+        "turns": 714,
+        "deep": 0,
+        "leaves": 2485,
+        "capped": false,
+        "cpu_seconds": 0.014245999999999981
+      },
+      {
+        "seed": 111,
+        "score": 12076,
+        "tile": 1024,
+        "turns": 711,
+        "deep": 0,
+        "leaves": 2472,
+        "capped": false,
+        "cpu_seconds": 0.014326999999999979
+      },
+      {
+        "seed": 112,
+        "score": 2864,
+        "tile": 256,
+        "turns": 233,
+        "deep": 0,
+        "leaves": 837,
+        "capped": false,
+        "cpu_seconds": 0.00448599999999999
+      },
+      {
+        "seed": 113,
+        "score": 4044,
+        "tile": 256,
+        "turns": 330,
+        "deep": 0,
+        "leaves": 1141,
+        "capped": false,
+        "cpu_seconds": 0.006880999999999915
+      },
+      {
+        "seed": 114,
+        "score": 1488,
+        "tile": 128,
+        "turns": 146,
+        "deep": 0,
+        "leaves": 511,
+        "capped": false,
+        "cpu_seconds": 0.0031889999999998864
+      },
+      {
+        "seed": 115,
+        "score": 7096,
+        "tile": 512,
+        "turns": 485,
+        "deep": 0,
+        "leaves": 1694,
+        "capped": false,
+        "cpu_seconds": 0.010247000000000117
+      },
+      {
+        "seed": 116,
+        "score": 7180,
+        "tile": 512,
+        "turns": 499,
+        "deep": 0,
+        "leaves": 1741,
+        "capped": false,
+        "cpu_seconds": 0.010205999999999937
+      },
+      {
+        "seed": 117,
+        "score": 7412,
+        "tile": 512,
+        "turns": 509,
+        "deep": 0,
+        "leaves": 1772,
+        "capped": false,
+        "cpu_seconds": 0.010348000000000024
+      },
+      {
+        "seed": 118,
+        "score": 7720,
+        "tile": 512,
+        "turns": 529,
+        "deep": 0,
+        "leaves": 1843,
+        "capped": false,
+        "cpu_seconds": 0.011631999999999865
+      },
+      {
+        "seed": 119,
+        "score": 7028,
+        "tile": 512,
+        "turns": 478,
+        "deep": 0,
+        "leaves": 1686,
+        "capped": false,
+        "cpu_seconds": 0.009983999999999993
+      }
+    ],
+    "no_empty": [
+      {
+        "seed": 100,
+        "score": 4800,
+        "tile": 256,
+        "turns": 365,
+        "deep": 0,
+        "leaves": 1300,
+        "capped": false,
+        "cpu_seconds": 0.007700999999999958
+      },
+      {
+        "seed": 101,
+        "score": 1644,
+        "tile": 128,
+        "turns": 164,
+        "deep": 0,
+        "leaves": 585,
+        "capped": false,
+        "cpu_seconds": 0.003322999999999965
+      },
+      {
+        "seed": 102,
+        "score": 7152,
+        "tile": 512,
+        "turns": 487,
+        "deep": 0,
+        "leaves": 1719,
+        "capped": false,
+        "cpu_seconds": 0.009776999999999925
+      },
+      {
+        "seed": 103,
+        "score": 12012,
+        "tile": 1024,
+        "turns": 715,
+        "deep": 0,
+        "leaves": 2554,
+        "capped": false,
+        "cpu_seconds": 0.015040000000000164
+      },
+      {
+        "seed": 104,
+        "score": 2908,
+        "tile": 256,
+        "turns": 243,
+        "deep": 0,
+        "leaves": 891,
+        "capped": false,
+        "cpu_seconds": 0.0050760000000000804
+      },
+      {
+        "seed": 105,
+        "score": 4512,
+        "tile": 256,
+        "turns": 341,
+        "deep": 0,
+        "leaves": 1238,
+        "capped": false,
+        "cpu_seconds": 0.006979999999999986
+      },
+      {
+        "seed": 106,
+        "score": 4020,
+        "tile": 256,
+        "turns": 303,
+        "deep": 0,
+        "leaves": 1086,
+        "capped": false,
+        "cpu_seconds": 0.00599700000000003
+      },
+      {
+        "seed": 107,
+        "score": 6100,
+        "tile": 512,
+        "turns": 407,
+        "deep": 0,
+        "leaves": 1462,
+        "capped": false,
+        "cpu_seconds": 0.00840200000000002
+      },
+      {
+        "seed": 108,
+        "score": 3752,
+        "tile": 256,
+        "turns": 298,
+        "deep": 0,
+        "leaves": 1075,
+        "capped": false,
+        "cpu_seconds": 0.006253999999999982
+      },
+      {
+        "seed": 109,
+        "score": 7144,
+        "tile": 512,
+        "turns": 486,
+        "deep": 0,
+        "leaves": 1703,
+        "capped": false,
+        "cpu_seconds": 0.010128000000000137
+      },
+      {
+        "seed": 110,
+        "score": 2428,
+        "tile": 256,
+        "turns": 203,
+        "deep": 0,
+        "leaves": 734,
+        "capped": false,
+        "cpu_seconds": 0.003956999999999988
+      },
+      {
+        "seed": 111,
+        "score": 2332,
+        "tile": 128,
+        "turns": 216,
+        "deep": 0,
+        "leaves": 774,
+        "capped": false,
+        "cpu_seconds": 0.0042320000000000135
+      },
+      {
+        "seed": 112,
+        "score": 14348,
+        "tile": 1024,
+        "turns": 833,
+        "deep": 0,
+        "leaves": 2943,
+        "capped": false,
+        "cpu_seconds": 0.016787000000000107
+      },
+      {
+        "seed": 113,
+        "score": 5336,
+        "tile": 512,
+        "turns": 370,
+        "deep": 0,
+        "leaves": 1325,
+        "capped": false,
+        "cpu_seconds": 0.0072270000000000945
+      },
+      {
+        "seed": 114,
+        "score": 3344,
+        "tile": 256,
+        "turns": 270,
+        "deep": 0,
+        "leaves": 968,
+        "capped": false,
+        "cpu_seconds": 0.005605000000000082
+      },
+      {
+        "seed": 115,
+        "score": 6604,
+        "tile": 512,
+        "turns": 452,
+        "deep": 0,
+        "leaves": 1623,
+        "capped": false,
+        "cpu_seconds": 0.00918999999999981
+      },
+      {
+        "seed": 116,
+        "score": 5960,
+        "tile": 512,
+        "turns": 425,
+        "deep": 0,
+        "leaves": 1517,
+        "capped": false,
+        "cpu_seconds": 0.008939999999999948
+      },
+      {
+        "seed": 117,
+        "score": 7184,
+        "tile": 512,
+        "turns": 492,
+        "deep": 0,
+        "leaves": 1747,
+        "capped": false,
+        "cpu_seconds": 0.009830000000000005
+      },
+      {
+        "seed": 118,
+        "score": 1540,
+        "tile": 128,
+        "turns": 158,
+        "deep": 0,
+        "leaves": 577,
+        "capped": false,
+        "cpu_seconds": 0.003106000000000053
+      },
+      {
+        "seed": 119,
+        "score": 5572,
+        "tile": 512,
+        "turns": 387,
+        "deep": 0,
+        "leaves": 1412,
+        "capped": false,
+        "cpu_seconds": 0.007700999999999958
+      }
+    ],
+    "no_pairs": [
+      {
+        "seed": 100,
+        "score": 564,
+        "tile": 64,
+        "turns": 79,
+        "deep": 0,
+        "leaves": 283,
+        "capped": false,
+        "cpu_seconds": 0.00143099999999996
+      },
+      {
+        "seed": 101,
+        "score": 3384,
+        "tile": 256,
+        "turns": 276,
+        "deep": 0,
+        "leaves": 965,
+        "capped": false,
+        "cpu_seconds": 0.005808000000000035
+      },
+      {
+        "seed": 102,
+        "score": 1140,
+        "tile": 64,
+        "turns": 133,
+        "deep": 0,
+        "leaves": 462,
+        "capped": false,
+        "cpu_seconds": 0.0023729999999999585
+      },
+      {
+        "seed": 103,
+        "score": 1588,
+        "tile": 128,
+        "turns": 163,
+        "deep": 0,
+        "leaves": 586,
+        "capped": false,
+        "cpu_seconds": 0.003121999999999847
+      },
+      {
+        "seed": 104,
+        "score": 3092,
+        "tile": 256,
+        "turns": 261,
+        "deep": 0,
+        "leaves": 898,
+        "capped": false,
+        "cpu_seconds": 0.005133000000000054
+      },
+      {
+        "seed": 105,
+        "score": 1860,
+        "tile": 128,
+        "turns": 175,
+        "deep": 0,
+        "leaves": 601,
+        "capped": false,
+        "cpu_seconds": 0.0033080000000000886
+      },
+      {
+        "seed": 106,
+        "score": 3244,
+        "tile": 256,
+        "turns": 265,
+        "deep": 0,
+        "leaves": 939,
+        "capped": false,
+        "cpu_seconds": 0.005507999999999846
+      },
+      {
+        "seed": 107,
+        "score": 2928,
+        "tile": 256,
+        "turns": 249,
+        "deep": 0,
+        "leaves": 876,
+        "capped": false,
+        "cpu_seconds": 0.0048399999999999554
+      },
+      {
+        "seed": 108,
+        "score": 2744,
+        "tile": 256,
+        "turns": 231,
+        "deep": 0,
+        "leaves": 816,
+        "capped": false,
+        "cpu_seconds": 0.0047119999999998274
+      },
+      {
+        "seed": 109,
+        "score": 3808,
+        "tile": 256,
+        "turns": 318,
+        "deep": 0,
+        "leaves": 1097,
+        "capped": false,
+        "cpu_seconds": 0.006268999999999858
+      },
+      {
+        "seed": 110,
+        "score": 1392,
+        "tile": 128,
+        "turns": 141,
+        "deep": 0,
+        "leaves": 506,
+        "capped": false,
+        "cpu_seconds": 0.0029520000000000657
+      },
+      {
+        "seed": 111,
+        "score": 1832,
+        "tile": 128,
+        "turns": 186,
+        "deep": 0,
+        "leaves": 650,
+        "capped": false,
+        "cpu_seconds": 0.003730999999999929
+      },
+      {
+        "seed": 112,
+        "score": 1172,
+        "tile": 128,
+        "turns": 126,
+        "deep": 0,
+        "leaves": 455,
+        "capped": false,
+        "cpu_seconds": 0.0023919999999999497
+      },
+      {
+        "seed": 113,
+        "score": 1232,
+        "tile": 128,
+        "turns": 130,
+        "deep": 0,
+        "leaves": 466,
+        "capped": false,
+        "cpu_seconds": 0.002429999999999932
+      },
+      {
+        "seed": 114,
+        "score": 2512,
+        "tile": 256,
+        "turns": 210,
+        "deep": 0,
+        "leaves": 738,
+        "capped": false,
+        "cpu_seconds": 0.003966000000000136
+      },
+      {
+        "seed": 115,
+        "score": 2636,
+        "tile": 128,
+        "turns": 228,
+        "deep": 0,
+        "leaves": 817,
+        "capped": false,
+        "cpu_seconds": 0.004395000000000149
+      },
+      {
+        "seed": 116,
+        "score": 2012,
+        "tile": 128,
+        "turns": 209,
+        "deep": 0,
+        "leaves": 706,
+        "capped": false,
+        "cpu_seconds": 0.004105999999999943
+      },
+      {
+        "seed": 117,
+        "score": 3648,
+        "tile": 256,
+        "turns": 292,
+        "deep": 0,
+        "leaves": 1008,
+        "capped": false,
+        "cpu_seconds": 0.005568000000000017
+      },
+      {
+        "seed": 118,
+        "score": 2132,
+        "tile": 256,
+        "turns": 182,
+        "deep": 0,
+        "leaves": 628,
+        "capped": false,
+        "cpu_seconds": 0.0034520000000000106
+      },
+      {
+        "seed": 119,
+        "score": 2988,
+        "tile": 256,
+        "turns": 259,
+        "deep": 0,
+        "leaves": 922,
+        "capped": false,
+        "cpu_seconds": 0.0048840000000001105
+      }
+    ],
+    "learned": [
+      {
+        "seed": 100,
+        "score": 1372,
+        "tile": 128,
+        "turns": 137,
+        "deep": 0,
+        "leaves": 482,
+        "capped": false,
+        "cpu_seconds": 0.003069999999999906
+      },
+      {
+        "seed": 101,
+        "score": 2412,
+        "tile": 256,
+        "turns": 201,
+        "deep": 0,
+        "leaves": 701,
+        "capped": false,
+        "cpu_seconds": 0.0038639999999998675
+      },
+      {
+        "seed": 102,
+        "score": 2116,
+        "tile": 128,
+        "turns": 197,
+        "deep": 0,
+        "leaves": 680,
+        "capped": false,
+        "cpu_seconds": 0.003967000000000054
+      },
+      {
+        "seed": 103,
+        "score": 2300,
+        "tile": 256,
+        "turns": 196,
+        "deep": 0,
+        "leaves": 682,
+        "capped": false,
+        "cpu_seconds": 0.0041080000000000005
+      },
+      {
+        "seed": 104,
+        "score": 780,
+        "tile": 64,
+        "turns": 98,
+        "deep": 0,
+        "leaves": 334,
+        "capped": false,
+        "cpu_seconds": 0.0020640000000000658
+      },
+      {
+        "seed": 105,
+        "score": 356,
+        "tile": 32,
+        "turns": 60,
+        "deep": 0,
+        "leaves": 215,
+        "capped": false,
+        "cpu_seconds": 0.0012979999999997993
+      },
+      {
+        "seed": 106,
+        "score": 2084,
+        "tile": 256,
+        "turns": 173,
+        "deep": 0,
+        "leaves": 582,
+        "capped": false,
+        "cpu_seconds": 0.0034760000000000346
+      },
+      {
+        "seed": 107,
+        "score": 1284,
+        "tile": 128,
+        "turns": 131,
+        "deep": 0,
+        "leaves": 455,
+        "capped": false,
+        "cpu_seconds": 0.002513999999999905
+      },
+      {
+        "seed": 108,
+        "score": 1436,
+        "tile": 128,
+        "turns": 148,
+        "deep": 0,
+        "leaves": 513,
+        "capped": false,
+        "cpu_seconds": 0.003045999999999882
+      },
+      {
+        "seed": 109,
+        "score": 2368,
+        "tile": 256,
+        "turns": 195,
+        "deep": 0,
+        "leaves": 669,
+        "capped": false,
+        "cpu_seconds": 0.004151000000000016
+      },
+      {
+        "seed": 110,
+        "score": 2180,
+        "tile": 256,
+        "turns": 176,
+        "deep": 0,
+        "leaves": 618,
+        "capped": false,
+        "cpu_seconds": 0.003506999999999927
+      },
+      {
+        "seed": 111,
+        "score": 1640,
+        "tile": 128,
+        "turns": 166,
+        "deep": 0,
+        "leaves": 574,
+        "capped": false,
+        "cpu_seconds": 0.0031970000000001164
+      },
+      {
+        "seed": 112,
+        "score": 2388,
+        "tile": 256,
+        "turns": 198,
+        "deep": 0,
+        "leaves": 687,
+        "capped": false,
+        "cpu_seconds": 0.0037969999999998283
+      },
+      {
+        "seed": 113,
+        "score": 3140,
+        "tile": 256,
+        "turns": 258,
+        "deep": 0,
+        "leaves": 873,
+        "capped": false,
+        "cpu_seconds": 0.004853999999999914
+      },
+      {
+        "seed": 114,
+        "score": 3468,
+        "tile": 256,
+        "turns": 284,
+        "deep": 0,
+        "leaves": 989,
+        "capped": false,
+        "cpu_seconds": 0.005705999999999989
+      },
+      {
+        "seed": 115,
+        "score": 2296,
+        "tile": 256,
+        "turns": 188,
+        "deep": 0,
+        "leaves": 655,
+        "capped": false,
+        "cpu_seconds": 0.0036290000000001044
+      },
+      {
+        "seed": 116,
+        "score": 1500,
+        "tile": 128,
+        "turns": 161,
+        "deep": 0,
+        "leaves": 583,
+        "capped": false,
+        "cpu_seconds": 0.003130999999999995
+      },
+      {
+        "seed": 117,
+        "score": 680,
+        "tile": 64,
+        "turns": 89,
+        "deep": 0,
+        "leaves": 325,
+        "capped": false,
+        "cpu_seconds": 0.0017359999999999598
+      },
+      {
+        "seed": 118,
+        "score": 3092,
+        "tile": 256,
+        "turns": 254,
+        "deep": 0,
+        "leaves": 856,
+        "capped": false,
+        "cpu_seconds": 0.0047880000000000145
+      },
+      {
+        "seed": 119,
+        "score": 1796,
+        "tile": 128,
+        "turns": 185,
+        "deep": 0,
+        "leaves": 619,
+        "capped": false,
+        "cpu_seconds": 0.0039009999999999323
+      }
+    ],
+    "expectimax": [
+      {
+        "seed": 100,
+        "score": 21644,
+        "tile": 1024,
+        "turns": 1209,
+        "deep": 1209,
+        "leaves": 183751,
+        "capped": false,
+        "cpu_seconds": 0.8165340000000001
+      },
+      {
+        "seed": 101,
+        "score": 30032,
+        "tile": 2048,
+        "turns": 1504,
+        "deep": 1504,
+        "leaves": 236041,
+        "capped": false,
+        "cpu_seconds": 1.1482649999999999
+      },
+      {
+        "seed": 102,
+        "score": 16168,
+        "tile": 1024,
+        "turns": 948,
+        "deep": 948,
+        "leaves": 137117,
+        "capped": false,
+        "cpu_seconds": 0.650229
+      },
+      {
+        "seed": 103,
+        "score": 17816,
+        "tile": 1024,
+        "turns": 1062,
+        "deep": 1062,
+        "leaves": 173719,
+        "capped": false,
+        "cpu_seconds": 0.8449460000000002
+      },
+      {
+        "seed": 104,
+        "score": 7532,
+        "tile": 512,
+        "turns": 533,
+        "deep": 533,
+        "leaves": 96182,
+        "capped": false,
+        "cpu_seconds": 0.4950669999999997
+      },
+      {
+        "seed": 105,
+        "score": 16140,
+        "tile": 1024,
+        "turns": 948,
+        "deep": 948,
+        "leaves": 138485,
+        "capped": false,
+        "cpu_seconds": 0.6524469999999996
+      },
+      {
+        "seed": 106,
+        "score": 12144,
+        "tile": 1024,
+        "turns": 716,
+        "deep": 716,
+        "leaves": 112740,
+        "capped": false,
+        "cpu_seconds": 0.5732159999999995
+      },
+      {
+        "seed": 107,
+        "score": 16368,
+        "tile": 1024,
+        "turns": 967,
+        "deep": 967,
+        "leaves": 144518,
+        "capped": false,
+        "cpu_seconds": 0.718559
+      },
+      {
+        "seed": 108,
+        "score": 26480,
+        "tile": 2048,
+        "turns": 1356,
+        "deep": 1356,
+        "leaves": 192933,
+        "capped": false,
+        "cpu_seconds": 1.0641679999999996
+      },
+      {
+        "seed": 109,
+        "score": 32476,
+        "tile": 2048,
+        "turns": 1667,
+        "deep": 1667,
+        "leaves": 236773,
+        "capped": false,
+        "cpu_seconds": 1.174073
+      },
+      {
+        "seed": 110,
+        "score": 12572,
+        "tile": 1024,
+        "turns": 759,
+        "deep": 759,
+        "leaves": 130937,
+        "capped": false,
+        "cpu_seconds": 0.6191859999999991
+      },
+      {
+        "seed": 111,
+        "score": 36104,
+        "tile": 2048,
+        "turns": 1855,
+        "deep": 1855,
+        "leaves": 281425,
+        "capped": false,
+        "cpu_seconds": 1.4419529999999998
+      },
+      {
+        "seed": 112,
+        "score": 27288,
+        "tile": 2048,
+        "turns": 1426,
+        "deep": 1426,
+        "leaves": 205204,
+        "capped": false,
+        "cpu_seconds": 1.123049
+      },
+      {
+        "seed": 113,
+        "score": 15204,
+        "tile": 1024,
+        "turns": 903,
+        "deep": 903,
+        "leaves": 130901,
+        "capped": false,
+        "cpu_seconds": 0.6593910000000012
+      },
+      {
+        "seed": 114,
+        "score": 12672,
+        "tile": 1024,
+        "turns": 763,
+        "deep": 763,
+        "leaves": 125305,
+        "capped": false,
+        "cpu_seconds": 0.6904440000000012
+      },
+      {
+        "seed": 115,
+        "score": 27104,
+        "tile": 2048,
+        "turns": 1395,
+        "deep": 1395,
+        "leaves": 205216,
+        "capped": false,
+        "cpu_seconds": 1.0085259999999998
+      },
+      {
+        "seed": 116,
+        "score": 12336,
+        "tile": 1024,
+        "turns": 739,
+        "deep": 739,
+        "leaves": 125332,
+        "capped": false,
+        "cpu_seconds": 0.6628569999999989
+      },
+      {
+        "seed": 117,
+        "score": 16396,
+        "tile": 1024,
+        "turns": 974,
+        "deep": 974,
+        "leaves": 156501,
+        "capped": false,
+        "cpu_seconds": 0.808797000000002
+      },
+      {
+        "seed": 118,
+        "score": 16344,
+        "tile": 1024,
+        "turns": 965,
+        "deep": 965,
+        "leaves": 158548,
+        "capped": false,
+        "cpu_seconds": 0.814387
+      },
+      {
+        "seed": 119,
+        "score": 26360,
+        "tile": 1024,
+        "turns": 1514,
+        "deep": 1514,
+        "leaves": 216434,
+        "capped": false,
+        "cpu_seconds": 1.0838050000000017
+      }
+    ],
+    "conservative": [
+      {
+        "seed": 100,
+        "score": 9144,
+        "tile": 512,
+        "turns": 632,
+        "deep": 632,
+        "leaves": 98603,
+        "capped": false,
+        "cpu_seconds": 0.5753920000000008
+      },
+      {
+        "seed": 101,
+        "score": 6484,
+        "tile": 512,
+        "turns": 460,
+        "deep": 460,
+        "leaves": 78705,
+        "capped": false,
+        "cpu_seconds": 0.4253610000000023
+      },
+      {
+        "seed": 102,
+        "score": 14416,
+        "tile": 1024,
+        "turns": 831,
+        "deep": 831,
+        "leaves": 123658,
+        "capped": false,
+        "cpu_seconds": 0.6196959999999976
+      },
+      {
+        "seed": 103,
+        "score": 17032,
+        "tile": 1024,
+        "turns": 1022,
+        "deep": 1022,
+        "leaves": 155923,
+        "capped": false,
+        "cpu_seconds": 0.782586000000002
+      },
+      {
+        "seed": 104,
+        "score": 12872,
+        "tile": 1024,
+        "turns": 782,
+        "deep": 782,
+        "leaves": 129609,
+        "capped": false,
+        "cpu_seconds": 0.7055359999999986
+      },
+      {
+        "seed": 105,
+        "score": 34808,
+        "tile": 2048,
+        "turns": 1789,
+        "deep": 1789,
+        "leaves": 223322,
+        "capped": false,
+        "cpu_seconds": 1.1237969999999997
+      },
+      {
+        "seed": 106,
+        "score": 32172,
+        "tile": 2048,
+        "turns": 1638,
+        "deep": 1638,
+        "leaves": 230440,
+        "capped": false,
+        "cpu_seconds": 1.2790740000000014
+      },
+      {
+        "seed": 107,
+        "score": 16052,
+        "tile": 1024,
+        "turns": 938,
+        "deep": 938,
+        "leaves": 128084,
+        "capped": false,
+        "cpu_seconds": 0.6576340000000016
+      },
+      {
+        "seed": 108,
+        "score": 16232,
+        "tile": 1024,
+        "turns": 950,
+        "deep": 950,
+        "leaves": 157662,
+        "capped": false,
+        "cpu_seconds": 0.8645010000000006
+      },
+      {
+        "seed": 109,
+        "score": 16440,
+        "tile": 1024,
+        "turns": 974,
+        "deep": 974,
+        "leaves": 148513,
+        "capped": false,
+        "cpu_seconds": 0.7693249999999985
+      },
+      {
+        "seed": 110,
+        "score": 12244,
+        "tile": 1024,
+        "turns": 732,
+        "deep": 732,
+        "leaves": 118033,
+        "capped": false,
+        "cpu_seconds": 0.6502330000000001
+      },
+      {
+        "seed": 111,
+        "score": 27532,
+        "tile": 2048,
+        "turns": 1444,
+        "deep": 1444,
+        "leaves": 211151,
+        "capped": false,
+        "cpu_seconds": 1.116646000000003
+      },
+      {
+        "seed": 112,
+        "score": 7264,
+        "tile": 512,
+        "turns": 503,
+        "deep": 503,
+        "leaves": 78526,
+        "capped": false,
+        "cpu_seconds": 0.39167699999999783
+      },
+      {
+        "seed": 113,
+        "score": 28012,
+        "tile": 2048,
+        "turns": 1478,
+        "deep": 1478,
+        "leaves": 212447,
+        "capped": false,
+        "cpu_seconds": 1.0967199999999977
+      },
+      {
+        "seed": 114,
+        "score": 15744,
+        "tile": 1024,
+        "turns": 922,
+        "deep": 922,
+        "leaves": 132030,
+        "capped": false,
+        "cpu_seconds": 0.721703999999999
+      },
+      {
+        "seed": 115,
+        "score": 15628,
+        "tile": 1024,
+        "turns": 909,
+        "deep": 909,
+        "leaves": 130249,
+        "capped": false,
+        "cpu_seconds": 0.7118359999999981
+      },
+      {
+        "seed": 116,
+        "score": 15068,
+        "tile": 1024,
+        "turns": 884,
+        "deep": 884,
+        "leaves": 145229,
+        "capped": false,
+        "cpu_seconds": 0.7937200000000004
+      },
+      {
+        "seed": 117,
+        "score": 12428,
+        "tile": 1024,
+        "turns": 746,
+        "deep": 746,
+        "leaves": 112983,
+        "capped": false,
+        "cpu_seconds": 0.5908420000000021
+      },
+      {
+        "seed": 118,
+        "score": 27132,
+        "tile": 2048,
+        "turns": 1406,
+        "deep": 1406,
+        "leaves": 187330,
+        "capped": false,
+        "cpu_seconds": 0.9388149999999982
+      },
+      {
+        "seed": 119,
+        "score": 26544,
+        "tile": 2048,
+        "turns": 1367,
+        "deep": 1367,
+        "leaves": 192832,
+        "capped": false,
+        "cpu_seconds": 1.1235140000000001
+      }
+    ],
+    "learned_search": [
+      {
+        "seed": 100,
+        "score": 772,
+        "tile": 64,
+        "turns": 101,
+        "deep": 101,
+        "leaves": 11070,
+        "capped": false,
+        "cpu_seconds": 0.051626999999996315
+      },
+      {
+        "seed": 101,
+        "score": 1888,
+        "tile": 128,
+        "turns": 184,
+        "deep": 184,
+        "leaves": 15383,
+        "capped": false,
+        "cpu_seconds": 0.07411599999999652
+      },
+      {
+        "seed": 102,
+        "score": 552,
+        "tile": 32,
+        "turns": 83,
+        "deep": 83,
+        "leaves": 10557,
+        "capped": false,
+        "cpu_seconds": 0.044058999999997184
+      },
+      {
+        "seed": 103,
+        "score": 2656,
+        "tile": 256,
+        "turns": 229,
+        "deep": 229,
+        "leaves": 17157,
+        "capped": false,
+        "cpu_seconds": 0.14140599999999637
+      },
+      {
+        "seed": 104,
+        "score": 3512,
+        "tile": 256,
+        "turns": 297,
+        "deep": 297,
+        "leaves": 17341,
+        "capped": false,
+        "cpu_seconds": 0.10464300000000293
+      },
+      {
+        "seed": 105,
+        "score": 192,
+        "tile": 16,
+        "turns": 44,
+        "deep": 44,
+        "leaves": 7080,
+        "capped": false,
+        "cpu_seconds": 0.02727000000000146
+      },
+      {
+        "seed": 106,
+        "score": 6792,
+        "tile": 512,
+        "turns": 469,
+        "deep": 469,
+        "leaves": 23468,
+        "capped": false,
+        "cpu_seconds": 0.12892300000000034
+      },
+      {
+        "seed": 107,
+        "score": 1492,
+        "tile": 128,
+        "turns": 154,
+        "deep": 154,
+        "leaves": 14025,
+        "capped": false,
+        "cpu_seconds": 0.06341000000000463
+      },
+      {
+        "seed": 108,
+        "score": 1320,
+        "tile": 128,
+        "turns": 135,
+        "deep": 135,
+        "leaves": 12919,
+        "capped": false,
+        "cpu_seconds": 0.09034400000000176
+      },
+      {
+        "seed": 109,
+        "score": 992,
+        "tile": 64,
+        "turns": 117,
+        "deep": 117,
+        "leaves": 10412,
+        "capped": false,
+        "cpu_seconds": 0.04649700000000223
+      },
+      {
+        "seed": 110,
+        "score": 1580,
+        "tile": 128,
+        "turns": 156,
+        "deep": 156,
+        "leaves": 12171,
+        "capped": false,
+        "cpu_seconds": 0.06702700000000306
+      },
+      {
+        "seed": 111,
+        "score": 4968,
+        "tile": 512,
+        "turns": 346,
+        "deep": 346,
+        "leaves": 19204,
+        "capped": false,
+        "cpu_seconds": 0.09109800000000234
+      },
+      {
+        "seed": 112,
+        "score": 3392,
+        "tile": 256,
+        "turns": 280,
+        "deep": 280,
+        "leaves": 18345,
+        "capped": false,
+        "cpu_seconds": 0.11997499999999661
+      },
+      {
+        "seed": 113,
+        "score": 1404,
+        "tile": 128,
+        "turns": 147,
+        "deep": 147,
+        "leaves": 14020,
+        "capped": false,
+        "cpu_seconds": 0.06117100000000164
+      },
+      {
+        "seed": 114,
+        "score": 2856,
+        "tile": 256,
+        "turns": 231,
+        "deep": 231,
+        "leaves": 15498,
+        "capped": false,
+        "cpu_seconds": 0.07183600000000467
+      },
+      {
+        "seed": 115,
+        "score": 2600,
+        "tile": 256,
+        "turns": 216,
+        "deep": 216,
+        "leaves": 19063,
+        "capped": false,
+        "cpu_seconds": 0.08310300000000126
+      },
+      {
+        "seed": 116,
+        "score": 984,
+        "tile": 64,
+        "turns": 124,
+        "deep": 124,
+        "leaves": 12106,
+        "capped": false,
+        "cpu_seconds": 0.12298299999999784
+      },
+      {
+        "seed": 117,
+        "score": 2416,
+        "tile": 256,
+        "turns": 202,
+        "deep": 202,
+        "leaves": 14581,
+        "capped": false,
+        "cpu_seconds": 0.07496600000000342
+      },
+      {
+        "seed": 118,
+        "score": 4572,
+        "tile": 256,
+        "turns": 345,
+        "deep": 345,
+        "leaves": 20824,
+        "capped": false,
+        "cpu_seconds": 0.09802700000000186
+      },
+      {
+        "seed": 119,
+        "score": 3188,
+        "tile": 256,
+        "turns": 269,
+        "deep": 269,
+        "leaves": 19607,
+        "capped": false,
+        "cpu_seconds": 0.14338599999999957
+      }
+    ],
+    "scaled": [
+      {
+        "seed": 100,
+        "score": 6424,
+        "tile": 512,
+        "turns": 461,
+        "deep": 0,
+        "leaves": 1626,
+        "capped": false,
+        "cpu_seconds": 0.010104000000005442
+      },
+      {
+        "seed": 101,
+        "score": 7488,
+        "tile": 512,
+        "turns": 519,
+        "deep": 0,
+        "leaves": 1852,
+        "capped": false,
+        "cpu_seconds": 0.01120199999999727
+      },
+      {
+        "seed": 102,
+        "score": 7868,
+        "tile": 512,
+        "turns": 552,
+        "deep": 0,
+        "leaves": 1943,
+        "capped": false,
+        "cpu_seconds": 0.01262299999999783
+      },
+      {
+        "seed": 103,
+        "score": 5044,
+        "tile": 512,
+        "turns": 360,
+        "deep": 0,
+        "leaves": 1261,
+        "capped": false,
+        "cpu_seconds": 0.00802099999999939
+      },
+      {
+        "seed": 104,
+        "score": 3264,
+        "tile": 256,
+        "turns": 273,
+        "deep": 0,
+        "leaves": 979,
+        "capped": false,
+        "cpu_seconds": 0.005733999999996797
+      },
+      {
+        "seed": 105,
+        "score": 12100,
+        "tile": 1024,
+        "turns": 718,
+        "deep": 0,
+        "leaves": 2527,
+        "capped": false,
+        "cpu_seconds": 0.01670000000000016
+      },
+      {
+        "seed": 106,
+        "score": 12804,
+        "tile": 1024,
+        "turns": 764,
+        "deep": 0,
+        "leaves": 2739,
+        "capped": false,
+        "cpu_seconds": 0.01724500000000262
+      },
+      {
+        "seed": 107,
+        "score": 7476,
+        "tile": 512,
+        "turns": 520,
+        "deep": 0,
+        "leaves": 1858,
+        "capped": false,
+        "cpu_seconds": 0.011258999999995467
+      },
+      {
+        "seed": 108,
+        "score": 7876,
+        "tile": 512,
+        "turns": 544,
+        "deep": 0,
+        "leaves": 1926,
+        "capped": false,
+        "cpu_seconds": 0.012574999999998226
+      },
+      {
+        "seed": 109,
+        "score": 5872,
+        "tile": 512,
+        "turns": 418,
+        "deep": 0,
+        "leaves": 1478,
+        "capped": false,
+        "cpu_seconds": 0.009430999999999301
+      },
+      {
+        "seed": 110,
+        "score": 3504,
+        "tile": 256,
+        "turns": 291,
+        "deep": 0,
+        "leaves": 1028,
+        "capped": false,
+        "cpu_seconds": 0.006097000000004016
+      },
+      {
+        "seed": 111,
+        "score": 7932,
+        "tile": 512,
+        "turns": 550,
+        "deep": 0,
+        "leaves": 1983,
+        "capped": false,
+        "cpu_seconds": 0.012447999999999126
+      },
+      {
+        "seed": 112,
+        "score": 18496,
+        "tile": 1024,
+        "turns": 1108,
+        "deep": 0,
+        "leaves": 3874,
+        "capped": false,
+        "cpu_seconds": 0.023642000000002383
+      },
+      {
+        "seed": 113,
+        "score": 2412,
+        "tile": 128,
+        "turns": 227,
+        "deep": 0,
+        "leaves": 788,
+        "capped": false,
+        "cpu_seconds": 0.004980000000003315
+      },
+      {
+        "seed": 114,
+        "score": 17392,
+        "tile": 1024,
+        "turns": 1026,
+        "deep": 0,
+        "leaves": 3601,
+        "capped": false,
+        "cpu_seconds": 0.02274799999999999
+      },
+      {
+        "seed": 115,
+        "score": 7260,
+        "tile": 512,
+        "turns": 499,
+        "deep": 0,
+        "leaves": 1746,
+        "capped": false,
+        "cpu_seconds": 0.010534999999997297
+      },
+      {
+        "seed": 116,
+        "score": 12248,
+        "tile": 1024,
+        "turns": 727,
+        "deep": 0,
+        "leaves": 2571,
+        "capped": false,
+        "cpu_seconds": 0.015667999999998017
+      },
+      {
+        "seed": 117,
+        "score": 17236,
+        "tile": 1024,
+        "turns": 1013,
+        "deep": 0,
+        "leaves": 3604,
+        "capped": false,
+        "cpu_seconds": 0.022153000000002976
+      },
+      {
+        "seed": 118,
+        "score": 14344,
+        "tile": 1024,
+        "turns": 827,
+        "deep": 0,
+        "leaves": 2963,
+        "capped": false,
+        "cpu_seconds": 0.017067999999994754
+      },
+      {
+        "seed": 119,
+        "score": 4200,
+        "tile": 256,
+        "turns": 345,
+        "deep": 0,
+        "leaves": 1214,
+        "capped": false,
+        "cpu_seconds": 0.006830999999998255
+      }
+    ],
+    "scaled_search": [
+      {
+        "seed": 100,
+        "score": 14596,
+        "tile": 1024,
+        "turns": 860,
+        "deep": 860,
+        "leaves": 120290,
+        "capped": false,
+        "cpu_seconds": 0.673248000000001
+      },
+      {
+        "seed": 101,
+        "score": 12444,
+        "tile": 1024,
+        "turns": 745,
+        "deep": 745,
+        "leaves": 110381,
+        "capped": false,
+        "cpu_seconds": 0.6344719999999953
+      },
+      {
+        "seed": 102,
+        "score": 14184,
+        "tile": 1024,
+        "turns": 853,
+        "deep": 853,
+        "leaves": 123895,
+        "capped": false,
+        "cpu_seconds": 0.6665080000000003
+      },
+      {
+        "seed": 103,
+        "score": 25100,
+        "tile": 2048,
+        "turns": 1321,
+        "deep": 1321,
+        "leaves": 188249,
+        "capped": false,
+        "cpu_seconds": 0.9774220000000042
+      },
+      {
+        "seed": 104,
+        "score": 36504,
+        "tile": 2048,
+        "turns": 1909,
+        "deep": 1909,
+        "leaves": 257657,
+        "capped": false,
+        "cpu_seconds": 1.4016909999999996
+      },
+      {
+        "seed": 105,
+        "score": 23536,
+        "tile": 2048,
+        "turns": 1213,
+        "deep": 1213,
+        "leaves": 187497,
+        "capped": false,
+        "cpu_seconds": 0.9353829999999945
+      },
+      {
+        "seed": 106,
+        "score": 8868,
+        "tile": 512,
+        "turns": 600,
+        "deep": 600,
+        "leaves": 108111,
+        "capped": false,
+        "cpu_seconds": 0.5986359999999991
+      },
+      {
+        "seed": 107,
+        "score": 17944,
+        "tile": 1024,
+        "turns": 1071,
+        "deep": 1071,
+        "leaves": 143766,
+        "capped": false,
+        "cpu_seconds": 0.7439329999999984
+      },
+      {
+        "seed": 108,
+        "score": 27568,
+        "tile": 2048,
+        "turns": 1446,
+        "deep": 1446,
+        "leaves": 204568,
+        "capped": false,
+        "cpu_seconds": 1.162938000000004
+      },
+      {
+        "seed": 109,
+        "score": 17756,
+        "tile": 1024,
+        "turns": 1053,
+        "deep": 1053,
+        "leaves": 146710,
+        "capped": false,
+        "cpu_seconds": 0.7354589999999988
+      },
+      {
+        "seed": 110,
+        "score": 22876,
+        "tile": 2048,
+        "turns": 1155,
+        "deep": 1155,
+        "leaves": 170569,
+        "capped": false,
+        "cpu_seconds": 0.9315169999999995
+      },
+      {
+        "seed": 111,
+        "score": 15528,
+        "tile": 1024,
+        "turns": 931,
+        "deep": 931,
+        "leaves": 141647,
+        "capped": false,
+        "cpu_seconds": 0.7941849999999988
+      },
+      {
+        "seed": 112,
+        "score": 31556,
+        "tile": 2048,
+        "turns": 1600,
+        "deep": 1600,
+        "leaves": 226160,
+        "capped": false,
+        "cpu_seconds": 1.1401089999999954
+      },
+      {
+        "seed": 113,
+        "score": 23308,
+        "tile": 2048,
+        "turns": 1197,
+        "deep": 1197,
+        "leaves": 177080,
+        "capped": false,
+        "cpu_seconds": 0.9420849999999987
+      },
+      {
+        "seed": 114,
+        "score": 6972,
+        "tile": 512,
+        "turns": 464,
+        "deep": 464,
+        "leaves": 79765,
+        "capped": false,
+        "cpu_seconds": 0.507638
+      },
+      {
+        "seed": 115,
+        "score": 14532,
+        "tile": 1024,
+        "turns": 843,
+        "deep": 843,
+        "leaves": 130651,
+        "capped": false,
+        "cpu_seconds": 0.6782809999999984
+      },
+      {
+        "seed": 116,
+        "score": 31676,
+        "tile": 2048,
+        "turns": 1614,
+        "deep": 1614,
+        "leaves": 242388,
+        "capped": false,
+        "cpu_seconds": 1.321472
+      },
+      {
+        "seed": 117,
+        "score": 16400,
+        "tile": 1024,
+        "turns": 975,
+        "deep": 975,
+        "leaves": 151403,
+        "capped": false,
+        "cpu_seconds": 0.7644580000000047
+      },
+      {
+        "seed": 118,
+        "score": 17904,
+        "tile": 1024,
+        "turns": 1063,
+        "deep": 1063,
+        "leaves": 163408,
+        "capped": false,
+        "cpu_seconds": 0.8929040000000015
+      },
+      {
+        "seed": 119,
+        "score": 13024,
+        "tile": 1024,
+        "turns": 787,
+        "deep": 787,
+        "leaves": 126765,
+        "capped": false,
+        "cpu_seconds": 0.6881440000000012
+      }
+    ]
+  }
+}

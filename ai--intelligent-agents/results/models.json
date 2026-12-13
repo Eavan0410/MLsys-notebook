@@ -1,0 +1,2626 @@
+{
+  "sklearn": "1.7.2",
+  "numpy": "2.3.5",
+  "train": 37878,
+  "test": 12034,
+  "runs": {
+    "tree_raw": {
+      "mae": 145.0141893873858,
+      "rmse": 244.19170052485674,
+      "1": [
+        {
+          "seed": 200,
+          "turns": 229,
+          "score": 2780,
+          "ties": 110,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 94,
+          "score": 704,
+          "ties": 51,
+          "tile": 64,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 138,
+          "score": 1332,
+          "ties": 82,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 187,
+          "score": 2260,
+          "ties": 85,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 132,
+          "score": 1316,
+          "ties": 64,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 137,
+          "score": 1336,
+          "ties": 72,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 154,
+          "score": 1480,
+          "ties": 93,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 165,
+          "score": 1604,
+          "ties": 71,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 146,
+          "score": 1412,
+          "ties": 77,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 126,
+          "score": 1124,
+          "ties": 71,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 168,
+          "score": 1788,
+          "ties": 94,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 143,
+          "score": 1368,
+          "ties": 72,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 177,
+          "score": 2080,
+          "ties": 76,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 134,
+          "score": 1292,
+          "ties": 67,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 289,
+          "score": 3476,
+          "ties": 144,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 103,
+          "score": 748,
+          "ties": 57,
+          "tile": 64,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 126,
+          "score": 1220,
+          "ties": 63,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 139,
+          "score": 1292,
+          "ties": 84,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 181,
+          "score": 1904,
+          "ties": 89,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 178,
+          "score": 1848,
+          "ties": 88,
+          "tile": 128,
+          "capped": false
+        }
+      ],
+      "2": [
+        {
+          "seed": 200,
+          "turns": 295,
+          "score": 3488,
+          "ties": 25,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 585,
+          "score": 8672,
+          "ties": 149,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 463,
+          "score": 6812,
+          "ties": 113,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 379,
+          "score": 5436,
+          "ties": 122,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 175,
+          "score": 1752,
+          "ties": 32,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 269,
+          "score": 3332,
+          "ties": 37,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 242,
+          "score": 2796,
+          "ties": 39,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 277,
+          "score": 3280,
+          "ties": 48,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 189,
+          "score": 2236,
+          "ties": 29,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 268,
+          "score": 3200,
+          "ties": 50,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 345,
+          "score": 5088,
+          "ties": 61,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 173,
+          "score": 1688,
+          "ties": 23,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 434,
+          "score": 6124,
+          "ties": 122,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 310,
+          "score": 3676,
+          "ties": 70,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 150,
+          "score": 1460,
+          "ties": 14,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 356,
+          "score": 4416,
+          "ties": 91,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 392,
+          "score": 5572,
+          "ties": 116,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 219,
+          "score": 2616,
+          "ties": 40,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 619,
+          "score": 9488,
+          "ties": 141,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 476,
+          "score": 6944,
+          "ties": 113,
+          "tile": 512,
+          "capped": false
+        }
+      ],
+      "hand_tie": [
+        {
+          "seed": 200,
+          "turns": 265,
+          "score": 3168,
+          "ties": 129,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 107,
+          "score": 1004,
+          "ties": 53,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 212,
+          "score": 2548,
+          "ties": 109,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 231,
+          "score": 2732,
+          "ties": 104,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 109,
+          "score": 940,
+          "ties": 52,
+          "tile": 64,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 194,
+          "score": 2084,
+          "ties": 93,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 131,
+          "score": 1280,
+          "ties": 61,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 238,
+          "score": 2880,
+          "ties": 117,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 81,
+          "score": 588,
+          "ties": 44,
+          "tile": 64,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 220,
+          "score": 2512,
+          "ties": 121,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 233,
+          "score": 2860,
+          "ties": 104,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 132,
+          "score": 1116,
+          "ties": 67,
+          "tile": 64,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 149,
+          "score": 1436,
+          "ties": 91,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 242,
+          "score": 2788,
+          "ties": 115,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 96,
+          "score": 728,
+          "ties": 57,
+          "tile": 64,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 163,
+          "score": 1516,
+          "ties": 92,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 119,
+          "score": 1004,
+          "ties": 63,
+          "tile": 64,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 114,
+          "score": 1060,
+          "ties": 69,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 137,
+          "score": 1328,
+          "ties": 78,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 107,
+          "score": 884,
+          "ties": 49,
+          "tile": 64,
+          "capped": false
+        }
+      ]
+    },
+    "forest_raw": {
+      "mae": 144.36170899876754,
+      "rmse": 242.41360931889918,
+      "1": [
+        {
+          "seed": 200,
+          "turns": 249,
+          "score": 3036,
+          "ties": 7,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 374,
+          "score": 5368,
+          "ties": 73,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 174,
+          "score": 1672,
+          "ties": 35,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 267,
+          "score": 3260,
+          "ties": 27,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 86,
+          "score": 644,
+          "ties": 21,
+          "tile": 64,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 140,
+          "score": 1296,
+          "ties": 15,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 253,
+          "score": 3076,
+          "ties": 59,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 227,
+          "score": 2648,
+          "ties": 38,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 254,
+          "score": 3108,
+          "ties": 63,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 197,
+          "score": 2328,
+          "ties": 13,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 236,
+          "score": 2876,
+          "ties": 24,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 105,
+          "score": 996,
+          "ties": 15,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 241,
+          "score": 2772,
+          "ties": 24,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 157,
+          "score": 1500,
+          "ties": 21,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 202,
+          "score": 2416,
+          "ties": 26,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 137,
+          "score": 1276,
+          "ties": 11,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 137,
+          "score": 1356,
+          "ties": 13,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 245,
+          "score": 3036,
+          "ties": 49,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 177,
+          "score": 1748,
+          "ties": 16,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 210,
+          "score": 2624,
+          "ties": 44,
+          "tile": 256,
+          "capped": false
+        }
+      ],
+      "2": [
+        {
+          "seed": 200,
+          "turns": 141,
+          "score": 1184,
+          "ties": 1,
+          "tile": 64,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 488,
+          "score": 7132,
+          "ties": 6,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 230,
+          "score": 2832,
+          "ties": 1,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 255,
+          "score": 3140,
+          "ties": 1,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 442,
+          "score": 6488,
+          "ties": 7,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 371,
+          "score": 5416,
+          "ties": 4,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 136,
+          "score": 1260,
+          "ties": 1,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 286,
+          "score": 3352,
+          "ties": 4,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 465,
+          "score": 6720,
+          "ties": 3,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 280,
+          "score": 3316,
+          "ties": 6,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 476,
+          "score": 6916,
+          "ties": 3,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 294,
+          "score": 3496,
+          "ties": 2,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 383,
+          "score": 5436,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 298,
+          "score": 3516,
+          "ties": 4,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 518,
+          "score": 7468,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 268,
+          "score": 3076,
+          "ties": 4,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 257,
+          "score": 3124,
+          "ties": 2,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 505,
+          "score": 7400,
+          "ties": 3,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 232,
+          "score": 2832,
+          "ties": 1,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 277,
+          "score": 3300,
+          "ties": 8,
+          "tile": 256,
+          "capped": false
+        }
+      ],
+      "hand_tie": [
+        {
+          "seed": 200,
+          "turns": 249,
+          "score": 3036,
+          "ties": 7,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 234,
+          "score": 2864,
+          "ties": 15,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 157,
+          "score": 1520,
+          "ties": 30,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 151,
+          "score": 1496,
+          "ties": 44,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 252,
+          "score": 3084,
+          "ties": 57,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 115,
+          "score": 1088,
+          "ties": 35,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 113,
+          "score": 1052,
+          "ties": 25,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 146,
+          "score": 1384,
+          "ties": 26,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 503,
+          "score": 7216,
+          "ties": 55,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 240,
+          "score": 2888,
+          "ties": 30,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 254,
+          "score": 3092,
+          "ties": 37,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 101,
+          "score": 768,
+          "ties": 11,
+          "tile": 64,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 134,
+          "score": 1296,
+          "ties": 16,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 133,
+          "score": 1204,
+          "ties": 21,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 140,
+          "score": 1384,
+          "ties": 14,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 228,
+          "score": 2652,
+          "ties": 25,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 129,
+          "score": 1248,
+          "ties": 13,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 95,
+          "score": 712,
+          "ties": 20,
+          "tile": 64,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 109,
+          "score": 1028,
+          "ties": 25,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 291,
+          "score": 3820,
+          "ties": 44,
+          "tile": 256,
+          "capped": false
+        }
+      ]
+    },
+    "mlp_raw": {
+      "mae": 144.4705386648629,
+      "rmse": 240.6742475880448,
+      "epochs": 122,
+      "1": [
+        {
+          "seed": 200,
+          "turns": 431,
+          "score": 6340,
+          "ties": 2,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 246,
+          "score": 3024,
+          "ties": 2,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 360,
+          "score": 5268,
+          "ties": 5,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 131,
+          "score": 1308,
+          "ties": 2,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 219,
+          "score": 2740,
+          "ties": 1,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 140,
+          "score": 1380,
+          "ties": 1,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 200,
+          "score": 2392,
+          "ties": 1,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 121,
+          "score": 1008,
+          "ties": 1,
+          "tile": 64,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 213,
+          "score": 2484,
+          "ties": 2,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 134,
+          "score": 1292,
+          "ties": 2,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 267,
+          "score": 3212,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 253,
+          "score": 3068,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 165,
+          "score": 1628,
+          "ties": 1,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 189,
+          "score": 2188,
+          "ties": 3,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 98,
+          "score": 800,
+          "ties": 0,
+          "tile": 64,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 441,
+          "score": 6284,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 358,
+          "score": 5280,
+          "ties": 2,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 174,
+          "score": 1764,
+          "ties": 1,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 302,
+          "score": 4032,
+          "ties": 1,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 207,
+          "score": 2188,
+          "ties": 2,
+          "tile": 128,
+          "capped": false
+        }
+      ],
+      "2": [
+        {
+          "seed": 200,
+          "turns": 502,
+          "score": 7272,
+          "ties": 1,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 447,
+          "score": 6500,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 701,
+          "score": 11528,
+          "ties": 1,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 263,
+          "score": 3256,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 235,
+          "score": 2764,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 309,
+          "score": 3880,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 478,
+          "score": 6844,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 377,
+          "score": 5392,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 156,
+          "score": 1488,
+          "ties": 0,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 396,
+          "score": 5572,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 526,
+          "score": 7608,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 408,
+          "score": 6124,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 222,
+          "score": 2312,
+          "ties": 0,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 396,
+          "score": 5552,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 302,
+          "score": 3668,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 402,
+          "score": 5672,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 160,
+          "score": 1640,
+          "ties": 0,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 296,
+          "score": 3572,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 357,
+          "score": 5184,
+          "ties": 1,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 265,
+          "score": 3232,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        }
+      ]
+    },
+    "tree_scaled": {
+      "mae": 249.6332176866202,
+      "rmse": 355.41387217850706,
+      "1": [
+        {
+          "seed": 200,
+          "turns": 265,
+          "score": 3168,
+          "ties": 197,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 198,
+          "score": 2356,
+          "ties": 153,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 460,
+          "score": 6676,
+          "ties": 349,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 229,
+          "score": 2720,
+          "ties": 180,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 139,
+          "score": 1368,
+          "ties": 102,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 457,
+          "score": 6896,
+          "ties": 356,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 526,
+          "score": 7476,
+          "ties": 404,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 258,
+          "score": 3092,
+          "ties": 192,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 254,
+          "score": 3092,
+          "ties": 201,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 466,
+          "score": 6868,
+          "ties": 348,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 360,
+          "score": 5288,
+          "ties": 272,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 232,
+          "score": 2812,
+          "ties": 185,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 297,
+          "score": 3512,
+          "ties": 221,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 338,
+          "score": 4804,
+          "ties": 253,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 333,
+          "score": 4108,
+          "ties": 260,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 251,
+          "score": 3044,
+          "ties": 171,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 362,
+          "score": 5300,
+          "ties": 273,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 365,
+          "score": 5360,
+          "ties": 268,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 369,
+          "score": 5372,
+          "ties": 281,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 403,
+          "score": 5680,
+          "ties": 304,
+          "tile": 512,
+          "capped": false
+        }
+      ],
+      "2": [
+        {
+          "seed": 200,
+          "turns": 498,
+          "score": 7192,
+          "ties": 52,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 505,
+          "score": 7272,
+          "ties": 58,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 493,
+          "score": 7156,
+          "ties": 54,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 844,
+          "score": 14480,
+          "ties": 131,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 876,
+          "score": 14864,
+          "ties": 115,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 573,
+          "score": 8656,
+          "ties": 78,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 388,
+          "score": 5488,
+          "ties": 37,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 523,
+          "score": 7488,
+          "ties": 61,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 403,
+          "score": 5676,
+          "ties": 42,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 835,
+          "score": 14368,
+          "ties": 114,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 601,
+          "score": 10372,
+          "ties": 75,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 954,
+          "score": 16156,
+          "ties": 123,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 760,
+          "score": 12532,
+          "ties": 88,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 560,
+          "score": 7948,
+          "ties": 69,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 717,
+          "score": 12120,
+          "ties": 88,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 682,
+          "score": 11528,
+          "ties": 76,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 464,
+          "score": 6972,
+          "ties": 56,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 525,
+          "score": 7748,
+          "ties": 66,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 510,
+          "score": 7308,
+          "ties": 77,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 919,
+          "score": 15596,
+          "ties": 97,
+          "tile": 1024,
+          "capped": false
+        }
+      ],
+      "hand_tie": [
+        {
+          "seed": 200,
+          "turns": 447,
+          "score": 6476,
+          "ties": 344,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 382,
+          "score": 5508,
+          "ties": 288,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 241,
+          "score": 2916,
+          "ties": 201,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 481,
+          "score": 7076,
+          "ties": 372,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 492,
+          "score": 7168,
+          "ties": 359,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 335,
+          "score": 5044,
+          "ties": 251,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 662,
+          "score": 11376,
+          "ties": 496,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 273,
+          "score": 3236,
+          "ties": 220,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 593,
+          "score": 9184,
+          "ties": 473,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 726,
+          "score": 12216,
+          "ties": 567,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 207,
+          "score": 2480,
+          "ties": 154,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 253,
+          "score": 3068,
+          "ties": 194,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 496,
+          "score": 7184,
+          "ties": 395,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 502,
+          "score": 7196,
+          "ties": 390,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 312,
+          "score": 3876,
+          "ties": 248,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 375,
+          "score": 5356,
+          "ties": 276,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 367,
+          "score": 4860,
+          "ties": 292,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 359,
+          "score": 5292,
+          "ties": 283,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 268,
+          "score": 3308,
+          "ties": 211,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 464,
+          "score": 6692,
+          "ties": 353,
+          "tile": 512,
+          "capped": false
+        }
+      ]
+    },
+    "forest_scaled": {
+      "mae": 250.33706601539666,
+      "rmse": 356.7573598057666,
+      "1": [
+        {
+          "seed": 200,
+          "turns": 394,
+          "score": 5516,
+          "ties": 94,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 221,
+          "score": 2744,
+          "ties": 77,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 285,
+          "score": 3440,
+          "ties": 42,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 462,
+          "score": 6900,
+          "ties": 107,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 210,
+          "score": 2496,
+          "ties": 66,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 250,
+          "score": 3080,
+          "ties": 79,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 281,
+          "score": 3408,
+          "ties": 63,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 490,
+          "score": 7144,
+          "ties": 137,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 156,
+          "score": 1488,
+          "ties": 47,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 254,
+          "score": 3048,
+          "ties": 74,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 217,
+          "score": 2352,
+          "ties": 85,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 464,
+          "score": 6892,
+          "ties": 87,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 381,
+          "score": 5400,
+          "ties": 126,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 495,
+          "score": 7128,
+          "ties": 152,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 505,
+          "score": 7336,
+          "ties": 137,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 248,
+          "score": 3028,
+          "ties": 76,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 440,
+          "score": 6684,
+          "ties": 94,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 135,
+          "score": 1320,
+          "ties": 44,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 384,
+          "score": 5476,
+          "ties": 105,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 326,
+          "score": 4724,
+          "ties": 99,
+          "tile": 512,
+          "capped": false
+        }
+      ],
+      "2": [
+        {
+          "seed": 200,
+          "turns": 1035,
+          "score": 17188,
+          "ties": 20,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 932,
+          "score": 15864,
+          "ties": 15,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 505,
+          "score": 7244,
+          "ties": 8,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 430,
+          "score": 6388,
+          "ties": 8,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 551,
+          "score": 8172,
+          "ties": 14,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 663,
+          "score": 11460,
+          "ties": 2,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 492,
+          "score": 7124,
+          "ties": 12,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 331,
+          "score": 4744,
+          "ties": 8,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 907,
+          "score": 15488,
+          "ties": 7,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 718,
+          "score": 12124,
+          "ties": 6,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 913,
+          "score": 15764,
+          "ties": 7,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 387,
+          "score": 5576,
+          "ties": 6,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 516,
+          "score": 7400,
+          "ties": 9,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 505,
+          "score": 7224,
+          "ties": 4,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 458,
+          "score": 6792,
+          "ties": 7,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 419,
+          "score": 5812,
+          "ties": 4,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 434,
+          "score": 6488,
+          "ties": 3,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 910,
+          "score": 15580,
+          "ties": 11,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 960,
+          "score": 16196,
+          "ties": 11,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 491,
+          "score": 7144,
+          "ties": 2,
+          "tile": 512,
+          "capped": false
+        }
+      ],
+      "hand_tie": [
+        {
+          "seed": 200,
+          "turns": 276,
+          "score": 3324,
+          "ties": 77,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 257,
+          "score": 3104,
+          "ties": 76,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 344,
+          "score": 4540,
+          "ties": 93,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 469,
+          "score": 6988,
+          "ties": 91,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 295,
+          "score": 3704,
+          "ties": 66,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 417,
+          "score": 6304,
+          "ties": 86,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 380,
+          "score": 5432,
+          "ties": 93,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 511,
+          "score": 7376,
+          "ties": 124,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 440,
+          "score": 6428,
+          "ties": 102,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 232,
+          "score": 2796,
+          "ties": 65,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 386,
+          "score": 5528,
+          "ties": 105,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 154,
+          "score": 1548,
+          "ties": 40,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 456,
+          "score": 6640,
+          "ties": 162,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 134,
+          "score": 1292,
+          "ties": 32,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 481,
+          "score": 7060,
+          "ties": 131,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 261,
+          "score": 3124,
+          "ties": 64,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 425,
+          "score": 6368,
+          "ties": 58,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 259,
+          "score": 3188,
+          "ties": 69,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 263,
+          "score": 3192,
+          "ties": 77,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 211,
+          "score": 2248,
+          "ties": 48,
+          "tile": 128,
+          "capped": false
+        }
+      ]
+    },
+    "mlp_scaled": {
+      "mae": 234.1346846465193,
+      "rmse": 344.913920844185,
+      "epochs": 84,
+      "1": [
+        {
+          "seed": 200,
+          "turns": 239,
+          "score": 2884,
+          "ties": 2,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 157,
+          "score": 1576,
+          "ties": 0,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 150,
+          "score": 1456,
+          "ties": 4,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 300,
+          "score": 4520,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 130,
+          "score": 1296,
+          "ties": 0,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 144,
+          "score": 1404,
+          "ties": 0,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 109,
+          "score": 1016,
+          "ties": 1,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 197,
+          "score": 2328,
+          "ties": 3,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 234,
+          "score": 2864,
+          "ties": 1,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 258,
+          "score": 3132,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 200,
+          "score": 2392,
+          "ties": 1,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 299,
+          "score": 3564,
+          "ties": 2,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 243,
+          "score": 2932,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 305,
+          "score": 4488,
+          "ties": 2,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 134,
+          "score": 1252,
+          "ties": 1,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 149,
+          "score": 1376,
+          "ties": 1,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 237,
+          "score": 2956,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 241,
+          "score": 3004,
+          "ties": 2,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 124,
+          "score": 1160,
+          "ties": 2,
+          "tile": 128,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 268,
+          "score": 3260,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        }
+      ],
+      "2": [
+        {
+          "seed": 200,
+          "turns": 515,
+          "score": 7512,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 201,
+          "turns": 398,
+          "score": 5656,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 202,
+          "turns": 621,
+          "score": 10504,
+          "ties": 0,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 203,
+          "turns": 359,
+          "score": 5244,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 204,
+          "turns": 468,
+          "score": 6772,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 205,
+          "turns": 282,
+          "score": 3632,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 206,
+          "turns": 482,
+          "score": 6988,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 207,
+          "turns": 275,
+          "score": 3272,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 208,
+          "turns": 268,
+          "score": 3240,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 209,
+          "turns": 714,
+          "score": 12092,
+          "ties": 1,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 210,
+          "turns": 490,
+          "score": 7164,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 211,
+          "turns": 718,
+          "score": 12152,
+          "ties": 0,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 212,
+          "turns": 442,
+          "score": 6452,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 213,
+          "turns": 518,
+          "score": 7372,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 214,
+          "turns": 669,
+          "score": 11536,
+          "ties": 0,
+          "tile": 1024,
+          "capped": false
+        },
+        {
+          "seed": 215,
+          "turns": 516,
+          "score": 7408,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 216,
+          "turns": 502,
+          "score": 7384,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 217,
+          "turns": 517,
+          "score": 7608,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        },
+        {
+          "seed": 218,
+          "turns": 290,
+          "score": 3524,
+          "ties": 0,
+          "tile": 256,
+          "capped": false
+        },
+        {
+          "seed": 219,
+          "turns": 536,
+          "score": 7704,
+          "ties": 0,
+          "tile": 512,
+          "capped": false
+        }
+      ]
+    }
+  }
+}

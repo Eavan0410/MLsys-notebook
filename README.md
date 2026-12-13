@@ -2,24 +2,13 @@
 
 **English** | [中文](README.zh-CN.md)
 
-Technical projects/repo from the ML or ML-systems courses I take or study on my own.
-Each course has its own folder, and every project/repo inside it is self-contained (report, code,
-measurements).
+I keep projects from my AI, machine learning and ML systems courses and independent study here. Each project includes a bilingual report, code, measurements and a script to reproduce the experiments.
 
-## Courses
-
-| Folder | Course | Project/Repo |
+| Project | Course | Question |
 | --- | --- | --- |
-| [hpml](hpml) | High Performance Machine Learning (COMS 6998), Columbia, Fall 2026 | [ml-perf-engineering](hpml/ml-perf-engineering): where the time goes for a transformer on one GPU (kernels → training → LLM inference) |
+| [hpml--ml-perf-engineering](hpml--ml-perf-engineering/) | High Performance Machine Learning · COMS 6998 | Where does a transformer spend time on one GPU, from individual kernels to training and inference? |
+| [ai--intelligent-agents](ai--intelligent-agents/) | Artificial Intelligence · COMS W4701 | How do search, learned representations and feedback affect an agent’s decisions? |
 
-More courses will be added in the future (Machine Learning, Deep Learning，Quantum Optimization and Machine Learning, Reinforcement Learning，Stanford CS336 ...).
+Both courses were taught at Columbia University in Fall 2026. Open a project for its results and run instructions.
 
-## Layout
-
-```text
-MLsys-notebook/
-├── <course>/
-│   ├── README.md        # course info + list of projects
-│   └── <project>/       # one folder per project
-└── ...
-```
+I plan to add projects from Machine Learning, Deep Learning, Quantum Optimization and Machine Learning, Reinforcement Learning, and Stanford CS336.

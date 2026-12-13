@@ -10,3 +10,8 @@ results/smoke.json
 data/hf/
 .pytest_cache/
 build/
+
+/ai--intelligent-agents/**/.venv/
+/ai--intelligent-agents/**/*.csv
+/ai--intelligent-agents/**/*.zip
+/ai--intelligent-agents/**/runs.json

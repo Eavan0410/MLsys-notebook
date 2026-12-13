@@ -1,0 +1,3026 @@
+[
+  {
+    "board": "140352678",
+    "depth": 4,
+    "method": "bfs",
+    "moves": 4,
+    "expanded": 17,
+    "peak_queue": 18,
+    "ms": 0.04720800006907666
+  },
+  {
+    "board": "140352678",
+    "depth": 4,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 61.51887499981967
+  },
+  {
+    "board": "140352678",
+    "depth": 4,
+    "method": "misplaced",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.02470800063747447
+  },
+  {
+    "board": "140352678",
+    "depth": 4,
+    "method": "manhattan",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.012958000297658145
+  },
+  {
+    "board": "312475068",
+    "depth": 4,
+    "method": "bfs",
+    "moves": 4,
+    "expanded": 25,
+    "peak_queue": 18,
+    "ms": 0.034083000173268374
+  },
+  {
+    "board": "312475068",
+    "depth": 4,
+    "method": "dfs",
+    "moves": 322,
+    "expanded": 328,
+    "peak_queue": 259,
+    "ms": 0.35562499942898285
+  },
+  {
+    "board": "312475068",
+    "depth": 4,
+    "method": "misplaced",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.015249999705702066
+  },
+  {
+    "board": "312475068",
+    "depth": 4,
+    "method": "manhattan",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.010792000466608442
+  },
+  {
+    "board": "312475680",
+    "depth": 4,
+    "method": "bfs",
+    "moves": 4,
+    "expanded": 25,
+    "peak_queue": 18,
+    "ms": 0.02687500000320142
+  },
+  {
+    "board": "312475680",
+    "depth": 4,
+    "method": "dfs",
+    "moves": 34380,
+    "expanded": 36609,
+    "peak_queue": 25556,
+    "ms": 46.7352089999622
+  },
+  {
+    "board": "312475680",
+    "depth": 4,
+    "method": "misplaced",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.4399999997986015
+  },
+  {
+    "board": "312475680",
+    "depth": 4,
+    "method": "manhattan",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.012833000255341176
+  },
+  {
+    "board": "142358670",
+    "depth": 4,
+    "method": "bfs",
+    "moves": 4,
+    "expanded": 17,
+    "peak_queue": 18,
+    "ms": 0.025417000870220363
+  },
+  {
+    "board": "142358670",
+    "depth": 4,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 62.83320900001854
+  },
+  {
+    "board": "142358670",
+    "depth": 4,
+    "method": "misplaced",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.022250000256462954
+  },
+  {
+    "board": "142358670",
+    "depth": 4,
+    "method": "manhattan",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.012708000213024206
+  },
+  {
+    "board": "310452678",
+    "depth": 4,
+    "method": "bfs",
+    "moves": 4,
+    "expanded": 21,
+    "peak_queue": 18,
+    "ms": 0.0413329998991685
+  },
+  {
+    "board": "310452678",
+    "depth": 4,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 67.55862499994691
+  },
+  {
+    "board": "310452678",
+    "depth": 4,
+    "method": "misplaced",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.02154200046788901
+  },
+  {
+    "board": "310452678",
+    "depth": 4,
+    "method": "manhattan",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.012708000213024206
+  },
+  {
+    "board": "320415678",
+    "depth": 4,
+    "method": "bfs",
+    "moves": 4,
+    "expanded": 25,
+    "peak_queue": 18,
+    "ms": 0.03216599998268066
+  },
+  {
+    "board": "320415678",
+    "depth": 4,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 65.9027910005534
+  },
+  {
+    "board": "320415678",
+    "depth": 4,
+    "method": "misplaced",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.019875000361935236
+  },
+  {
+    "board": "320415678",
+    "depth": 4,
+    "method": "manhattan",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.01262500063603511
+  },
+  {
+    "board": "032415678",
+    "depth": 4,
+    "method": "bfs",
+    "moves": 4,
+    "expanded": 25,
+    "peak_queue": 18,
+    "ms": 0.04183300006843638
+  },
+  {
+    "board": "032415678",
+    "depth": 4,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32487,
+    "ms": 64.72516600024392
+  },
+  {
+    "board": "032415678",
+    "depth": 4,
+    "method": "misplaced",
+    "moves": 4,
+    "expanded": 5,
+    "peak_queue": 7,
+    "ms": 0.020792000213987194
+  },
+  {
+    "board": "032415678",
+    "depth": 4,
+    "method": "manhattan",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.012834000699513126
+  },
+  {
+    "board": "142635078",
+    "depth": 4,
+    "method": "bfs",
+    "moves": 4,
+    "expanded": 17,
+    "peak_queue": 18,
+    "ms": 0.031209000553644728
+  },
+  {
+    "board": "142635078",
+    "depth": 4,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 64.47645899970667
+  },
+  {
+    "board": "142635078",
+    "depth": 4,
+    "method": "misplaced",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.021167000340938102
+  },
+  {
+    "board": "142635078",
+    "depth": 4,
+    "method": "manhattan",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.012832999345846474
+  },
+  {
+    "board": "125348670",
+    "depth": 4,
+    "method": "bfs",
+    "moves": 4,
+    "expanded": 16,
+    "peak_queue": 18,
+    "ms": 0.035582999771577306
+  },
+  {
+    "board": "125348670",
+    "depth": 4,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 64.52108399935241
+  },
+  {
+    "board": "125348670",
+    "depth": 4,
+    "method": "misplaced",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 4,
+    "ms": 0.023208999664348084
+  },
+  {
+    "board": "125348670",
+    "depth": 4,
+    "method": "manhattan",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 4,
+    "ms": 0.010542000381974503
+  },
+  {
+    "board": "142375680",
+    "depth": 4,
+    "method": "bfs",
+    "moves": 4,
+    "expanded": 23,
+    "peak_queue": 18,
+    "ms": 0.0318749998768908
+  },
+  {
+    "board": "142375680",
+    "depth": 4,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 63.84516700018139
+  },
+  {
+    "board": "142375680",
+    "depth": 4,
+    "method": "misplaced",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.022958000045036897
+  },
+  {
+    "board": "142375680",
+    "depth": 4,
+    "method": "manhattan",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.012500000593718141
+  },
+  {
+    "board": "125304678",
+    "depth": 4,
+    "method": "bfs",
+    "moves": 4,
+    "expanded": 34,
+    "peak_queue": 30,
+    "ms": 0.04316600006859517
+  },
+  {
+    "board": "125304678",
+    "depth": 4,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 69.37862500035408
+  },
+  {
+    "board": "125304678",
+    "depth": 4,
+    "method": "misplaced",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.026624999918567482
+  },
+  {
+    "board": "125304678",
+    "depth": 4,
+    "method": "manhattan",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.013249999938125256
+  },
+  {
+    "board": "142375068",
+    "depth": 4,
+    "method": "bfs",
+    "moves": 4,
+    "expanded": 23,
+    "peak_queue": 18,
+    "ms": 0.031708000278740656
+  },
+  {
+    "board": "142375068",
+    "depth": 4,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 64.67762499960372
+  },
+  {
+    "board": "142375068",
+    "depth": 4,
+    "method": "misplaced",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.023374999727820978
+  },
+  {
+    "board": "142375068",
+    "depth": 4,
+    "method": "manhattan",
+    "moves": 4,
+    "expanded": 4,
+    "peak_queue": 6,
+    "ms": 0.012250000509084202
+  },
+  {
+    "board": "140652738",
+    "depth": 8,
+    "method": "bfs",
+    "moves": 8,
+    "expanded": 187,
+    "peak_queue": 131,
+    "ms": 0.20812499951716745
+  },
+  {
+    "board": "140652738",
+    "depth": 8,
+    "method": "dfs",
+    "moves": 42928,
+    "expanded": 46833,
+    "peak_queue": 30968,
+    "ms": 62.861915999747
+  },
+  {
+    "board": "140652738",
+    "depth": 8,
+    "method": "misplaced",
+    "moves": 8,
+    "expanded": 14,
+    "peak_queue": 14,
+    "ms": 0.6568750004589674
+  },
+  {
+    "board": "140652738",
+    "depth": 8,
+    "method": "manhattan",
+    "moves": 8,
+    "expanded": 10,
+    "peak_queue": 11,
+    "ms": 0.027041999601351563
+  },
+  {
+    "board": "174302685",
+    "depth": 8,
+    "method": "bfs",
+    "moves": 8,
+    "expanded": 219,
+    "peak_queue": 145,
+    "ms": 0.2382080001552822
+  },
+  {
+    "board": "174302685",
+    "depth": 8,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 65.37166599991906
+  },
+  {
+    "board": "174302685",
+    "depth": 8,
+    "method": "misplaced",
+    "moves": 8,
+    "expanded": 17,
+    "peak_queue": 16,
+    "ms": 0.052584000513888896
+  },
+  {
+    "board": "174302685",
+    "depth": 8,
+    "method": "manhattan",
+    "moves": 8,
+    "expanded": 9,
+    "peak_queue": 10,
+    "ms": 0.02391599991824478
+  },
+  {
+    "board": "125638047",
+    "depth": 8,
+    "method": "bfs",
+    "moves": 8,
+    "expanded": 192,
+    "peak_queue": 133,
+    "ms": 0.20000000040454324
+  },
+  {
+    "board": "125638047",
+    "depth": 8,
+    "method": "dfs",
+    "moves": 38726,
+    "expanded": 41804,
+    "peak_queue": 28394,
+    "ms": 57.33312499978638
+  },
+  {
+    "board": "125638047",
+    "depth": 8,
+    "method": "misplaced",
+    "moves": 8,
+    "expanded": 8,
+    "peak_queue": 8,
+    "ms": 0.6104590001996257
+  },
+  {
+    "board": "125638047",
+    "depth": 8,
+    "method": "manhattan",
+    "moves": 8,
+    "expanded": 8,
+    "peak_queue": 8,
+    "ms": 0.020958000277460087
+  },
+  {
+    "board": "150328647",
+    "depth": 8,
+    "method": "bfs",
+    "moves": 8,
+    "expanded": 221,
+    "peak_queue": 136,
+    "ms": 0.255040999945777
+  },
+  {
+    "board": "150328647",
+    "depth": 8,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 66.68387500030803
+  },
+  {
+    "board": "150328647",
+    "depth": 8,
+    "method": "misplaced",
+    "moves": 8,
+    "expanded": 14,
+    "peak_queue": 12,
+    "ms": 0.048458000492246356
+  },
+  {
+    "board": "150328647",
+    "depth": 8,
+    "method": "manhattan",
+    "moves": 8,
+    "expanded": 9,
+    "peak_queue": 8,
+    "ms": 0.024916999791457783
+  },
+  {
+    "board": "120375468",
+    "depth": 8,
+    "method": "bfs",
+    "moves": 8,
+    "expanded": 252,
+    "peak_queue": 143,
+    "ms": 0.27187500018044375
+  },
+  {
+    "board": "120375468",
+    "depth": 8,
+    "method": "dfs",
+    "moves": 39940,
+    "expanded": 43145,
+    "peak_queue": 29123,
+    "ms": 57.808875000773696
+  },
+  {
+    "board": "120375468",
+    "depth": 8,
+    "method": "misplaced",
+    "moves": 8,
+    "expanded": 16,
+    "peak_queue": 18,
+    "ms": 0.8317080000779242
+  },
+  {
+    "board": "120375468",
+    "depth": 8,
+    "method": "manhattan",
+    "moves": 8,
+    "expanded": 10,
+    "peak_queue": 11,
+    "ms": 0.05066599987912923
+  },
+  {
+    "board": "142387650",
+    "depth": 8,
+    "method": "bfs",
+    "moves": 8,
+    "expanded": 195,
+    "peak_queue": 131,
+    "ms": 0.22329200055537513
+  },
+  {
+    "board": "142387650",
+    "depth": 8,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 64.78312500075845
+  },
+  {
+    "board": "142387650",
+    "depth": 8,
+    "method": "misplaced",
+    "moves": 8,
+    "expanded": 19,
+    "peak_queue": 15,
+    "ms": 0.05449999935080996
+  },
+  {
+    "board": "142387650",
+    "depth": 8,
+    "method": "manhattan",
+    "moves": 8,
+    "expanded": 17,
+    "peak_queue": 15,
+    "ms": 0.04304200047045015
+  },
+  {
+    "board": "312487065",
+    "depth": 8,
+    "method": "bfs",
+    "moves": 8,
+    "expanded": 245,
+    "peak_queue": 141,
+    "ms": 0.25054199977603275
+  },
+  {
+    "board": "312487065",
+    "depth": 8,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 63.918625000042084
+  },
+  {
+    "board": "312487065",
+    "depth": 8,
+    "method": "misplaced",
+    "moves": 8,
+    "expanded": 15,
+    "peak_queue": 15,
+    "ms": 0.04804199943464482
+  },
+  {
+    "board": "312487065",
+    "depth": 8,
+    "method": "manhattan",
+    "moves": 8,
+    "expanded": 10,
+    "peak_queue": 11,
+    "ms": 0.025874999664665665
+  },
+  {
+    "board": "432615780",
+    "depth": 8,
+    "method": "bfs",
+    "moves": 8,
+    "expanded": 252,
+    "peak_queue": 143,
+    "ms": 0.27187499927094905
+  },
+  {
+    "board": "432615780",
+    "depth": 8,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 63.41725000038423
+  },
+  {
+    "board": "432615780",
+    "depth": 8,
+    "method": "misplaced",
+    "moves": 8,
+    "expanded": 14,
+    "peak_queue": 16,
+    "ms": 0.04625000019586878
+  },
+  {
+    "board": "432615780",
+    "depth": 8,
+    "method": "manhattan",
+    "moves": 8,
+    "expanded": 8,
+    "peak_queue": 8,
+    "ms": 0.02020899955823552
+  },
+  {
+    "board": "125387640",
+    "depth": 8,
+    "method": "bfs",
+    "moves": 8,
+    "expanded": 194,
+    "peak_queue": 131,
+    "ms": 0.2525829995647655
+  },
+  {
+    "board": "125387640",
+    "depth": 8,
+    "method": "dfs",
+    "moves": 38726,
+    "expanded": 41804,
+    "peak_queue": 28394,
+    "ms": 56.04558300001372
+  },
+  {
+    "board": "125387640",
+    "depth": 8,
+    "method": "misplaced",
+    "moves": 8,
+    "expanded": 16,
+    "peak_queue": 15,
+    "ms": 0.5802089999633608
+  },
+  {
+    "board": "125387640",
+    "depth": 8,
+    "method": "manhattan",
+    "moves": 8,
+    "expanded": 11,
+    "peak_queue": 9,
+    "ms": 0.028124999516876414
+  },
+  {
+    "board": "312508467",
+    "depth": 8,
+    "method": "bfs",
+    "moves": 8,
+    "expanded": 303,
+    "peak_queue": 187,
+    "ms": 0.3114589999313466
+  },
+  {
+    "board": "312508467",
+    "depth": 8,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 65.28562499988766
+  },
+  {
+    "board": "312508467",
+    "depth": 8,
+    "method": "misplaced",
+    "moves": 8,
+    "expanded": 17,
+    "peak_queue": 16,
+    "ms": 0.04974999956175452
+  },
+  {
+    "board": "312508467",
+    "depth": 8,
+    "method": "manhattan",
+    "moves": 8,
+    "expanded": 9,
+    "peak_queue": 10,
+    "ms": 0.023874999897088856
+  },
+  {
+    "board": "320417685",
+    "depth": 8,
+    "method": "bfs",
+    "moves": 8,
+    "expanded": 245,
+    "peak_queue": 141,
+    "ms": 0.2606660000310512
+  },
+  {
+    "board": "320417685",
+    "depth": 8,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 63.69749999976193
+  },
+  {
+    "board": "320417685",
+    "depth": 8,
+    "method": "misplaced",
+    "moves": 8,
+    "expanded": 15,
+    "peak_queue": 14,
+    "ms": 0.04183300006843638
+  },
+  {
+    "board": "320417685",
+    "depth": 8,
+    "method": "manhattan",
+    "moves": 8,
+    "expanded": 10,
+    "peak_queue": 11,
+    "ms": 0.025207999897247646
+  },
+  {
+    "board": "142637085",
+    "depth": 8,
+    "method": "bfs",
+    "moves": 8,
+    "expanded": 206,
+    "peak_queue": 133,
+    "ms": 0.2453339993735426
+  },
+  {
+    "board": "142637085",
+    "depth": 8,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 65.54687500010914
+  },
+  {
+    "board": "142637085",
+    "depth": 8,
+    "method": "misplaced",
+    "moves": 8,
+    "expanded": 13,
+    "peak_queue": 13,
+    "ms": 0.0457500000266009
+  },
+  {
+    "board": "142637085",
+    "depth": 8,
+    "method": "manhattan",
+    "moves": 8,
+    "expanded": 10,
+    "peak_queue": 11,
+    "ms": 0.025833000108832493
+  },
+  {
+    "board": "381427650",
+    "depth": 12,
+    "method": "bfs",
+    "moves": 12,
+    "expanded": 1312,
+    "peak_queue": 829,
+    "ms": 1.524500000414264
+  },
+  {
+    "board": "381427650",
+    "depth": 12,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 64.6749160005129
+  },
+  {
+    "board": "381427650",
+    "depth": 12,
+    "method": "misplaced",
+    "moves": 12,
+    "expanded": 86,
+    "peak_queue": 63,
+    "ms": 0.18691700006456813
+  },
+  {
+    "board": "381427650",
+    "depth": 12,
+    "method": "manhattan",
+    "moves": 12,
+    "expanded": 19,
+    "peak_queue": 18,
+    "ms": 0.04454200006875908
+  },
+  {
+    "board": "015628437",
+    "depth": 12,
+    "method": "bfs",
+    "moves": 12,
+    "expanded": 1515,
+    "peak_queue": 912,
+    "ms": 1.6631250000500586
+  },
+  {
+    "board": "015628437",
+    "depth": 12,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32487,
+    "ms": 63.27733299985994
+  },
+  {
+    "board": "015628437",
+    "depth": 12,
+    "method": "misplaced",
+    "moves": 12,
+    "expanded": 75,
+    "peak_queue": 56,
+    "ms": 0.1634579994060914
+  },
+  {
+    "board": "015628437",
+    "depth": 12,
+    "method": "manhattan",
+    "moves": 12,
+    "expanded": 27,
+    "peak_queue": 20,
+    "ms": 0.05695899926649872
+  },
+  {
+    "board": "635201748",
+    "depth": 12,
+    "method": "bfs",
+    "moves": 12,
+    "expanded": 1958,
+    "peak_queue": 1161,
+    "ms": 2.2498750004160684
+  },
+  {
+    "board": "635201748",
+    "depth": 12,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 62.97762500071258
+  },
+  {
+    "board": "635201748",
+    "depth": 12,
+    "method": "misplaced",
+    "moves": 12,
+    "expanded": 105,
+    "peak_queue": 73,
+    "ms": 0.23837500066292705
+  },
+  {
+    "board": "635201748",
+    "depth": 12,
+    "method": "manhattan",
+    "moves": 12,
+    "expanded": 21,
+    "peak_queue": 19,
+    "ms": 0.04879100015386939
+  },
+  {
+    "board": "315248067",
+    "depth": 12,
+    "method": "bfs",
+    "moves": 12,
+    "expanded": 1585,
+    "peak_queue": 930,
+    "ms": 1.8050829994535889
+  },
+  {
+    "board": "315248067",
+    "depth": 12,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 62.67212499915331
+  },
+  {
+    "board": "315248067",
+    "depth": 12,
+    "method": "misplaced",
+    "moves": 12,
+    "expanded": 97,
+    "peak_queue": 63,
+    "ms": 0.2050419998340658
+  },
+  {
+    "board": "315248067",
+    "depth": 12,
+    "method": "manhattan",
+    "moves": 12,
+    "expanded": 37,
+    "peak_queue": 30,
+    "ms": 0.08183299996744609
+  },
+  {
+    "board": "435271680",
+    "depth": 12,
+    "method": "bfs",
+    "moves": 12,
+    "expanded": 1593,
+    "peak_queue": 930,
+    "ms": 1.5727909994893707
+  },
+  {
+    "board": "435271680",
+    "depth": 12,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 62.97770799938007
+  },
+  {
+    "board": "435271680",
+    "depth": 12,
+    "method": "misplaced",
+    "moves": 12,
+    "expanded": 92,
+    "peak_queue": 70,
+    "ms": 0.20412499998201383
+  },
+  {
+    "board": "435271680",
+    "depth": 12,
+    "method": "manhattan",
+    "moves": 12,
+    "expanded": 23,
+    "peak_queue": 20,
+    "ms": 0.05049999981565634
+  },
+  {
+    "board": "712458360",
+    "depth": 12,
+    "method": "bfs",
+    "moves": 12,
+    "expanded": 1413,
+    "peak_queue": 868,
+    "ms": 1.5189160003501456
+  },
+  {
+    "board": "712458360",
+    "depth": 12,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 61.54679199971724
+  },
+  {
+    "board": "712458360",
+    "depth": 12,
+    "method": "misplaced",
+    "moves": 12,
+    "expanded": 105,
+    "peak_queue": 74,
+    "ms": 0.23233299998537404
+  },
+  {
+    "board": "712458360",
+    "depth": 12,
+    "method": "manhattan",
+    "moves": 12,
+    "expanded": 41,
+    "peak_queue": 30,
+    "ms": 0.08379199971386697
+  },
+  {
+    "board": "128347065",
+    "depth": 12,
+    "method": "bfs",
+    "moves": 12,
+    "expanded": 1734,
+    "peak_queue": 987,
+    "ms": 2.0092499999009306
+  },
+  {
+    "board": "128347065",
+    "depth": 12,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 62.51983299989661
+  },
+  {
+    "board": "128347065",
+    "depth": 12,
+    "method": "misplaced",
+    "moves": 12,
+    "expanded": 84,
+    "peak_queue": 62,
+    "ms": 0.19216700002289144
+  },
+  {
+    "board": "128347065",
+    "depth": 12,
+    "method": "manhattan",
+    "moves": 12,
+    "expanded": 39,
+    "peak_queue": 33,
+    "ms": 0.09462500020163134
+  },
+  {
+    "board": "327405618",
+    "depth": 12,
+    "method": "bfs",
+    "moves": 12,
+    "expanded": 1828,
+    "peak_queue": 1110,
+    "ms": 2.2287080000751303
+  },
+  {
+    "board": "327405618",
+    "depth": 12,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 62.201332999393344
+  },
+  {
+    "board": "327405618",
+    "depth": 12,
+    "method": "misplaced",
+    "moves": 12,
+    "expanded": 133,
+    "peak_queue": 92,
+    "ms": 0.2941669999927399
+  },
+  {
+    "board": "327405618",
+    "depth": 12,
+    "method": "manhattan",
+    "moves": 12,
+    "expanded": 45,
+    "peak_queue": 36,
+    "ms": 0.0992499999483698
+  },
+  {
+    "board": "325604781",
+    "depth": 12,
+    "method": "bfs",
+    "moves": 12,
+    "expanded": 2322,
+    "peak_queue": 1278,
+    "ms": 2.7692079993357765
+  },
+  {
+    "board": "325604781",
+    "depth": 12,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 61.5936669992152
+  },
+  {
+    "board": "325604781",
+    "depth": 12,
+    "method": "misplaced",
+    "moves": 12,
+    "expanded": 114,
+    "peak_queue": 85,
+    "ms": 0.30341599995153956
+  },
+  {
+    "board": "325604781",
+    "depth": 12,
+    "method": "manhattan",
+    "moves": 12,
+    "expanded": 33,
+    "peak_queue": 28,
+    "ms": 0.07491700034734095
+  },
+  {
+    "board": "371405628",
+    "depth": 12,
+    "method": "bfs",
+    "moves": 12,
+    "expanded": 1861,
+    "peak_queue": 1121,
+    "ms": 2.4893750005503534
+  },
+  {
+    "board": "371405628",
+    "depth": 12,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 61.898291999568755
+  },
+  {
+    "board": "371405628",
+    "depth": 12,
+    "method": "misplaced",
+    "moves": 12,
+    "expanded": 137,
+    "peak_queue": 91,
+    "ms": 0.3206669998689904
+  },
+  {
+    "board": "371405628",
+    "depth": 12,
+    "method": "manhattan",
+    "moves": 12,
+    "expanded": 44,
+    "peak_queue": 36,
+    "ms": 0.10454199946252629
+  },
+  {
+    "board": "534128670",
+    "depth": 12,
+    "method": "bfs",
+    "moves": 12,
+    "expanded": 1262,
+    "peak_queue": 814,
+    "ms": 1.455416000680998
+  },
+  {
+    "board": "534128670",
+    "depth": 12,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 62.861207999958424
+  },
+  {
+    "board": "534128670",
+    "depth": 12,
+    "method": "misplaced",
+    "moves": 12,
+    "expanded": 89,
+    "peak_queue": 65,
+    "ms": 0.22491700019600103
+  },
+  {
+    "board": "534128670",
+    "depth": 12,
+    "method": "manhattan",
+    "moves": 12,
+    "expanded": 23,
+    "peak_queue": 19,
+    "ms": 0.05199999941396527
+  },
+  {
+    "board": "053412678",
+    "depth": 12,
+    "method": "bfs",
+    "moves": 12,
+    "expanded": 1301,
+    "peak_queue": 830,
+    "ms": 1.683040999523655
+  },
+  {
+    "board": "053412678",
+    "depth": 12,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32487,
+    "ms": 61.93024999993213
+  },
+  {
+    "board": "053412678",
+    "depth": 12,
+    "method": "misplaced",
+    "moves": 12,
+    "expanded": 108,
+    "peak_queue": 83,
+    "ms": 0.2480000002833549
+  },
+  {
+    "board": "053412678",
+    "depth": 12,
+    "method": "manhattan",
+    "moves": 12,
+    "expanded": 40,
+    "peak_queue": 32,
+    "ms": 0.08904100013751304
+  },
+  {
+    "board": "031675482",
+    "depth": 16,
+    "method": "bfs",
+    "moves": 16,
+    "expanded": 9584,
+    "peak_queue": 5090,
+    "ms": 11.439832999712962
+  },
+  {
+    "board": "031675482",
+    "depth": 16,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32487,
+    "ms": 63.102707999860286
+  },
+  {
+    "board": "031675482",
+    "depth": 16,
+    "method": "misplaced",
+    "moves": 16,
+    "expanded": 533,
+    "peak_queue": 326,
+    "ms": 1.249041999471956
+  },
+  {
+    "board": "031675482",
+    "depth": 16,
+    "method": "manhattan",
+    "moves": 16,
+    "expanded": 144,
+    "peak_queue": 99,
+    "ms": 0.2930410000772099
+  },
+  {
+    "board": "043158627",
+    "depth": 16,
+    "method": "bfs",
+    "moves": 16,
+    "expanded": 9989,
+    "peak_queue": 5211,
+    "ms": 11.064917000112473
+  },
+  {
+    "board": "043158627",
+    "depth": 16,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32487,
+    "ms": 63.305583000328625
+  },
+  {
+    "board": "043158627",
+    "depth": 16,
+    "method": "misplaced",
+    "moves": 16,
+    "expanded": 548,
+    "peak_queue": 343,
+    "ms": 1.1007499997504056
+  },
+  {
+    "board": "043158627",
+    "depth": 16,
+    "method": "manhattan",
+    "moves": 16,
+    "expanded": 98,
+    "peak_queue": 70,
+    "ms": 0.20254100036254385
+  },
+  {
+    "board": "350264718",
+    "depth": 16,
+    "method": "bfs",
+    "moves": 16,
+    "expanded": 11477,
+    "peak_queue": 5573,
+    "ms": 16.45054100026755
+  },
+  {
+    "board": "350264718",
+    "depth": 16,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 63.54591699982848
+  },
+  {
+    "board": "350264718",
+    "depth": 16,
+    "method": "misplaced",
+    "moves": 16,
+    "expanded": 547,
+    "peak_queue": 334,
+    "ms": 1.0873330002141302
+  },
+  {
+    "board": "350264718",
+    "depth": 16,
+    "method": "manhattan",
+    "moves": 16,
+    "expanded": 78,
+    "peak_queue": 50,
+    "ms": 0.15808399984962307
+  },
+  {
+    "board": "437681052",
+    "depth": 16,
+    "method": "bfs",
+    "moves": 16,
+    "expanded": 7890,
+    "peak_queue": 4660,
+    "ms": 9.370624999974098
+  },
+  {
+    "board": "437681052",
+    "depth": 16,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 62.900916999751644
+  },
+  {
+    "board": "437681052",
+    "depth": 16,
+    "method": "misplaced",
+    "moves": 16,
+    "expanded": 459,
+    "peak_queue": 286,
+    "ms": 0.9776669994607801
+  },
+  {
+    "board": "437681052",
+    "depth": 16,
+    "method": "manhattan",
+    "moves": 16,
+    "expanded": 24,
+    "peak_queue": 20,
+    "ms": 0.05437500021798769
+  },
+  {
+    "board": "147602385",
+    "depth": 16,
+    "method": "bfs",
+    "moves": 16,
+    "expanded": 12491,
+    "peak_queue": 6349,
+    "ms": 14.33612499931769
+  },
+  {
+    "board": "147602385",
+    "depth": 16,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 63.26979200002825
+  },
+  {
+    "board": "147602385",
+    "depth": 16,
+    "method": "misplaced",
+    "moves": 16,
+    "expanded": 742,
+    "peak_queue": 481,
+    "ms": 1.6714169996703276
+  },
+  {
+    "board": "147602385",
+    "depth": 16,
+    "method": "manhattan",
+    "moves": 16,
+    "expanded": 182,
+    "peak_queue": 116,
+    "ms": 0.3705829994942178
+  },
+  {
+    "board": "258401637",
+    "depth": 16,
+    "method": "bfs",
+    "moves": 16,
+    "expanded": 13947,
+    "peak_queue": 6624,
+    "ms": 16.547041999729117
+  },
+  {
+    "board": "258401637",
+    "depth": 16,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 64.21733399929508
+  },
+  {
+    "board": "258401637",
+    "depth": 16,
+    "method": "misplaced",
+    "moves": 16,
+    "expanded": 666,
+    "peak_queue": 407,
+    "ms": 1.3506670002243482
+  },
+  {
+    "board": "258401637",
+    "depth": 16,
+    "method": "manhattan",
+    "moves": 16,
+    "expanded": 137,
+    "peak_queue": 98,
+    "ms": 0.2839580001818831
+  },
+  {
+    "board": "231705684",
+    "depth": 16,
+    "method": "bfs",
+    "moves": 16,
+    "expanded": 12525,
+    "peak_queue": 6360,
+    "ms": 14.529041000059806
+  },
+  {
+    "board": "231705684",
+    "depth": 16,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 63.36620799993398
+  },
+  {
+    "board": "231705684",
+    "depth": 16,
+    "method": "misplaced",
+    "moves": 16,
+    "expanded": 712,
+    "peak_queue": 440,
+    "ms": 1.548290999380697
+  },
+  {
+    "board": "231705684",
+    "depth": 16,
+    "method": "manhattan",
+    "moves": 16,
+    "expanded": 176,
+    "peak_queue": 106,
+    "ms": 0.3508750005494221
+  },
+  {
+    "board": "184302765",
+    "depth": 16,
+    "method": "bfs",
+    "moves": 16,
+    "expanded": 9245,
+    "peak_queue": 5509,
+    "ms": 12.002292000033776
+  },
+  {
+    "board": "184302765",
+    "depth": 16,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 62.678624999534804
+  },
+  {
+    "board": "184302765",
+    "depth": 16,
+    "method": "misplaced",
+    "moves": 16,
+    "expanded": 743,
+    "peak_queue": 473,
+    "ms": 1.4639589999205782
+  },
+  {
+    "board": "184302765",
+    "depth": 16,
+    "method": "manhattan",
+    "moves": 16,
+    "expanded": 192,
+    "peak_queue": 116,
+    "ms": 0.3727919993252726
+  },
+  {
+    "board": "341807652",
+    "depth": 16,
+    "method": "bfs",
+    "moves": 16,
+    "expanded": 14212,
+    "peak_queue": 6675,
+    "ms": 15.852583000196319
+  },
+  {
+    "board": "341807652",
+    "depth": 16,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 63.98129199988034
+  },
+  {
+    "board": "341807652",
+    "depth": 16,
+    "method": "misplaced",
+    "moves": 16,
+    "expanded": 688,
+    "peak_queue": 420,
+    "ms": 1.4550000005328911
+  },
+  {
+    "board": "341807652",
+    "depth": 16,
+    "method": "manhattan",
+    "moves": 16,
+    "expanded": 142,
+    "peak_queue": 101,
+    "ms": 0.29437499961204594
+  },
+  {
+    "board": "431268570",
+    "depth": 16,
+    "method": "bfs",
+    "moves": 16,
+    "expanded": 10679,
+    "peak_queue": 5379,
+    "ms": 12.5713329998689
+  },
+  {
+    "board": "431268570",
+    "depth": 16,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 61.939832999996725
+  },
+  {
+    "board": "431268570",
+    "depth": 16,
+    "method": "misplaced",
+    "moves": 16,
+    "expanded": 522,
+    "peak_queue": 335,
+    "ms": 1.0387910006102175
+  },
+  {
+    "board": "431268570",
+    "depth": 16,
+    "method": "manhattan",
+    "moves": 16,
+    "expanded": 64,
+    "peak_queue": 42,
+    "ms": 0.13037499957135879
+  },
+  {
+    "board": "135628074",
+    "depth": 16,
+    "method": "bfs",
+    "moves": 16,
+    "expanded": 7612,
+    "peak_queue": 4586,
+    "ms": 9.617416999390116
+  },
+  {
+    "board": "135628074",
+    "depth": 16,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 60.88945800001966
+  },
+  {
+    "board": "135628074",
+    "depth": 16,
+    "method": "misplaced",
+    "moves": 16,
+    "expanded": 635,
+    "peak_queue": 395,
+    "ms": 1.5212080006676842
+  },
+  {
+    "board": "135628074",
+    "depth": 16,
+    "method": "manhattan",
+    "moves": 16,
+    "expanded": 203,
+    "peak_queue": 130,
+    "ms": 0.41479199990135385
+  },
+  {
+    "board": "470231685",
+    "depth": 16,
+    "method": "bfs",
+    "moves": 16,
+    "expanded": 10304,
+    "peak_queue": 5288,
+    "ms": 11.52429099965957
+  },
+  {
+    "board": "470231685",
+    "depth": 16,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 62.436832999992475
+  },
+  {
+    "board": "470231685",
+    "depth": 16,
+    "method": "misplaced",
+    "moves": 16,
+    "expanded": 572,
+    "peak_queue": 352,
+    "ms": 1.405083999998169
+  },
+  {
+    "board": "470231685",
+    "depth": 16,
+    "method": "manhattan",
+    "moves": 16,
+    "expanded": 135,
+    "peak_queue": 88,
+    "ms": 0.31483300062973285
+  },
+  {
+    "board": "627403185",
+    "depth": 20,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 18787,
+    "ms": 61.23020799986989
+  },
+  {
+    "board": "627403185",
+    "depth": 20,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 64.50224999935017
+  },
+  {
+    "board": "627403185",
+    "depth": 20,
+    "method": "misplaced",
+    "moves": 20,
+    "expanded": 3908,
+    "peak_queue": 2321,
+    "ms": 9.003208000649465
+  },
+  {
+    "board": "627403185",
+    "depth": 20,
+    "method": "manhattan",
+    "moves": 20,
+    "expanded": 368,
+    "peak_queue": 219,
+    "ms": 0.7916249996924307
+  },
+  {
+    "board": "274103568",
+    "depth": 20,
+    "method": "bfs",
+    "moves": 20,
+    "expanded": 45145,
+    "peak_queue": 18661,
+    "ms": 57.97370900017995
+  },
+  {
+    "board": "274103568",
+    "depth": 20,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 63.57591699998011
+  },
+  {
+    "board": "274103568",
+    "depth": 20,
+    "method": "misplaced",
+    "moves": 20,
+    "expanded": 4060,
+    "peak_queue": 2438,
+    "ms": 9.422000000085973
+  },
+  {
+    "board": "274103568",
+    "depth": 20,
+    "method": "manhattan",
+    "moves": 20,
+    "expanded": 482,
+    "peak_queue": 297,
+    "ms": 1.1610829997152905
+  },
+  {
+    "board": "062471853",
+    "depth": 20,
+    "method": "bfs",
+    "moves": 20,
+    "expanded": 47228,
+    "peak_queue": 17259,
+    "ms": 71.72549999995681
+  },
+  {
+    "board": "062471853",
+    "depth": 20,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32487,
+    "ms": 62.70679099998233
+  },
+  {
+    "board": "062471853",
+    "depth": 20,
+    "method": "misplaced",
+    "moves": 20,
+    "expanded": 3094,
+    "peak_queue": 1886,
+    "ms": 6.90920799934247
+  },
+  {
+    "board": "062471853",
+    "depth": 20,
+    "method": "manhattan",
+    "moves": 20,
+    "expanded": 307,
+    "peak_queue": 195,
+    "ms": 0.6037080001988215
+  },
+  {
+    "board": "742315086",
+    "depth": 20,
+    "method": "bfs",
+    "moves": 20,
+    "expanded": 44951,
+    "peak_queue": 17259,
+    "ms": 58.855207999840786
+  },
+  {
+    "board": "742315086",
+    "depth": 20,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 64.02541599982214
+  },
+  {
+    "board": "742315086",
+    "depth": 20,
+    "method": "misplaced",
+    "moves": 20,
+    "expanded": 3392,
+    "peak_queue": 2007,
+    "ms": 7.622916999935114
+  },
+  {
+    "board": "742315086",
+    "depth": 20,
+    "method": "manhattan",
+    "moves": 20,
+    "expanded": 585,
+    "peak_queue": 346,
+    "ms": 1.3100830001349095
+  },
+  {
+    "board": "170284356",
+    "depth": 20,
+    "method": "bfs",
+    "moves": 20,
+    "expanded": 45565,
+    "peak_queue": 17289,
+    "ms": 57.6186250000319
+  },
+  {
+    "board": "170284356",
+    "depth": 20,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 63.62175000049319
+  },
+  {
+    "board": "170284356",
+    "depth": 20,
+    "method": "misplaced",
+    "moves": 20,
+    "expanded": 3104,
+    "peak_queue": 1857,
+    "ms": 7.363374999840744
+  },
+  {
+    "board": "170284356",
+    "depth": 20,
+    "method": "manhattan",
+    "moves": 20,
+    "expanded": 349,
+    "peak_queue": 207,
+    "ms": 0.7120420004866901
+  },
+  {
+    "board": "450278631",
+    "depth": 20,
+    "method": "bfs",
+    "moves": 20,
+    "expanded": 44863,
+    "peak_queue": 17289,
+    "ms": 56.65812500046741
+  },
+  {
+    "board": "450278631",
+    "depth": 20,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 63.11887499941804
+  },
+  {
+    "board": "450278631",
+    "depth": 20,
+    "method": "misplaced",
+    "moves": 20,
+    "expanded": 3277,
+    "peak_queue": 2002,
+    "ms": 7.502875000682252
+  },
+  {
+    "board": "450278631",
+    "depth": 20,
+    "method": "manhattan",
+    "moves": 20,
+    "expanded": 407,
+    "peak_queue": 246,
+    "ms": 0.8097089994407725
+  },
+  {
+    "board": "542678130",
+    "depth": 20,
+    "method": "bfs",
+    "moves": 20,
+    "expanded": 39361,
+    "peak_queue": 17152,
+    "ms": 49.7799999993731
+  },
+  {
+    "board": "542678130",
+    "depth": 20,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 64.18079200011562
+  },
+  {
+    "board": "542678130",
+    "depth": 20,
+    "method": "misplaced",
+    "moves": 20,
+    "expanded": 3391,
+    "peak_queue": 2074,
+    "ms": 8.201667000321322
+  },
+  {
+    "board": "542678130",
+    "depth": 20,
+    "method": "manhattan",
+    "moves": 20,
+    "expanded": 512,
+    "peak_queue": 308,
+    "ms": 1.1027919999833102
+  },
+  {
+    "board": "731408256",
+    "depth": 20,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 18787,
+    "ms": 64.98795900006371
+  },
+  {
+    "board": "731408256",
+    "depth": 20,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 64.37808400005451
+  },
+  {
+    "board": "731408256",
+    "depth": 20,
+    "method": "misplaced",
+    "moves": 20,
+    "expanded": 3838,
+    "peak_queue": 2220,
+    "ms": 9.154750000561762
+  },
+  {
+    "board": "731408256",
+    "depth": 20,
+    "method": "manhattan",
+    "moves": 20,
+    "expanded": 348,
+    "peak_queue": 201,
+    "ms": 0.6933750000825967
+  },
+  {
+    "board": "475802136",
+    "depth": 20,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 18787,
+    "ms": 64.11791699974856
+  },
+  {
+    "board": "475802136",
+    "depth": 20,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 63.64733300051739
+  },
+  {
+    "board": "475802136",
+    "depth": 20,
+    "method": "misplaced",
+    "moves": 20,
+    "expanded": 3871,
+    "peak_queue": 2315,
+    "ms": 8.570707999751903
+  },
+  {
+    "board": "475802136",
+    "depth": 20,
+    "method": "manhattan",
+    "moves": 20,
+    "expanded": 320,
+    "peak_queue": 188,
+    "ms": 0.6194580000737915
+  },
+  {
+    "board": "180642357",
+    "depth": 20,
+    "method": "bfs",
+    "moves": 20,
+    "expanded": 39366,
+    "peak_queue": 17156,
+    "ms": 48.86387500027922
+  },
+  {
+    "board": "180642357",
+    "depth": 20,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 62.245167000583024
+  },
+  {
+    "board": "180642357",
+    "depth": 20,
+    "method": "misplaced",
+    "moves": 20,
+    "expanded": 3610,
+    "peak_queue": 2151,
+    "ms": 8.541999999579275
+  },
+  {
+    "board": "180642357",
+    "depth": 20,
+    "method": "manhattan",
+    "moves": 20,
+    "expanded": 777,
+    "peak_queue": 463,
+    "ms": 1.9493750005494803
+  },
+  {
+    "board": "421673058",
+    "depth": 20,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17259,
+    "ms": 60.26066600043123
+  },
+  {
+    "board": "421673058",
+    "depth": 20,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 63.07283299975097
+  },
+  {
+    "board": "421673058",
+    "depth": 20,
+    "method": "misplaced",
+    "moves": 20,
+    "expanded": 3614,
+    "peak_queue": 2169,
+    "ms": 7.845582999834733
+  },
+  {
+    "board": "421673058",
+    "depth": 20,
+    "method": "manhattan",
+    "moves": 20,
+    "expanded": 668,
+    "peak_queue": 414,
+    "ms": 1.5965410002536373
+  },
+  {
+    "board": "564127038",
+    "depth": 20,
+    "method": "bfs",
+    "moves": 20,
+    "expanded": 41898,
+    "peak_queue": 17250,
+    "ms": 50.86829199990461
+  },
+  {
+    "board": "564127038",
+    "depth": 20,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 61.034583000036946
+  },
+  {
+    "board": "564127038",
+    "depth": 20,
+    "method": "misplaced",
+    "moves": 20,
+    "expanded": 3173,
+    "peak_queue": 1941,
+    "ms": 6.80804200055718
+  },
+  {
+    "board": "564127038",
+    "depth": 20,
+    "method": "manhattan",
+    "moves": 20,
+    "expanded": 300,
+    "peak_queue": 174,
+    "ms": 0.5717909998566029
+  },
+  {
+    "board": "864273150",
+    "depth": 24,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17289,
+    "ms": 62.38916700021946
+  },
+  {
+    "board": "864273150",
+    "depth": 24,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 62.09604199921159
+  },
+  {
+    "board": "864273150",
+    "depth": 24,
+    "method": "misplaced",
+    "moves": 24,
+    "expanded": 16581,
+    "peak_queue": 8499,
+    "ms": 39.92670899970108
+  },
+  {
+    "board": "864273150",
+    "depth": 24,
+    "method": "manhattan",
+    "moves": 24,
+    "expanded": 576,
+    "peak_queue": 321,
+    "ms": 1.1595000005399925
+  },
+  {
+    "board": "437568210",
+    "depth": 24,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17289,
+    "ms": 61.577833000228566
+  },
+  {
+    "board": "437568210",
+    "depth": 24,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 67.31533300080628
+  },
+  {
+    "board": "437568210",
+    "depth": 24,
+    "method": "misplaced",
+    "moves": 24,
+    "expanded": 17308,
+    "peak_queue": 8742,
+    "ms": 40.847541999937675
+  },
+  {
+    "board": "437568210",
+    "depth": 24,
+    "method": "manhattan",
+    "moves": 24,
+    "expanded": 789,
+    "peak_queue": 443,
+    "ms": 1.7259169999306323
+  },
+  {
+    "board": "380647215",
+    "depth": 24,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17289,
+    "ms": 63.84904100013955
+  },
+  {
+    "board": "380647215",
+    "depth": 24,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 62.65170799997577
+  },
+  {
+    "board": "380647215",
+    "depth": 24,
+    "method": "misplaced",
+    "moves": 24,
+    "expanded": 17592,
+    "peak_queue": 8700,
+    "ms": 42.567540999698394
+  },
+  {
+    "board": "380647215",
+    "depth": 24,
+    "method": "manhattan",
+    "moves": 24,
+    "expanded": 1552,
+    "peak_queue": 902,
+    "ms": 3.1757919996380224
+  },
+  {
+    "board": "153607248",
+    "depth": 24,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 18787,
+    "ms": 64.20462499954738
+  },
+  {
+    "board": "153607248",
+    "depth": 24,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 65.05620799998724
+  },
+  {
+    "board": "153607248",
+    "depth": 24,
+    "method": "misplaced",
+    "moves": 24,
+    "expanded": 22350,
+    "peak_queue": 10433,
+    "ms": 51.85275000076217
+  },
+  {
+    "board": "153607248",
+    "depth": 24,
+    "method": "manhattan",
+    "moves": 24,
+    "expanded": 2879,
+    "peak_queue": 1590,
+    "ms": 6.35412500014354
+  },
+  {
+    "board": "542831760",
+    "depth": 24,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17289,
+    "ms": 63.10016600036761
+  },
+  {
+    "board": "542831760",
+    "depth": 24,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 63.70075000086217
+  },
+  {
+    "board": "542831760",
+    "depth": 24,
+    "method": "misplaced",
+    "moves": 24,
+    "expanded": 18428,
+    "peak_queue": 9140,
+    "ms": 44.64212499988207
+  },
+  {
+    "board": "542831760",
+    "depth": 24,
+    "method": "manhattan",
+    "moves": 24,
+    "expanded": 1968,
+    "peak_queue": 1131,
+    "ms": 4.536750000625034
+  },
+  {
+    "board": "385702614",
+    "depth": 24,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 18787,
+    "ms": 64.15574999937235
+  },
+  {
+    "board": "385702614",
+    "depth": 24,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32489,
+    "ms": 62.29337499917165
+  },
+  {
+    "board": "385702614",
+    "depth": 24,
+    "method": "misplaced",
+    "moves": 24,
+    "expanded": 23115,
+    "peak_queue": 10700,
+    "ms": 57.059750000007625
+  },
+  {
+    "board": "385702614",
+    "depth": 24,
+    "method": "manhattan",
+    "moves": 24,
+    "expanded": 3806,
+    "peak_queue": 2051,
+    "ms": 9.41899999997986
+  },
+  {
+    "board": "034267518",
+    "depth": 24,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17259,
+    "ms": 63.09016600062023
+  },
+  {
+    "board": "034267518",
+    "depth": 24,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32487,
+    "ms": 62.49050000042189
+  },
+  {
+    "board": "034267518",
+    "depth": 24,
+    "method": "misplaced",
+    "moves": 24,
+    "expanded": 18342,
+    "peak_queue": 9238,
+    "ms": 41.26375000032567
+  },
+  {
+    "board": "034267518",
+    "depth": 24,
+    "method": "manhattan",
+    "moves": 24,
+    "expanded": 1915,
+    "peak_queue": 1111,
+    "ms": 4.619458999513881
+  },
+  {
+    "board": "345872160",
+    "depth": 24,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17289,
+    "ms": 61.808874999769614
+  },
+  {
+    "board": "345872160",
+    "depth": 24,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 63.919915999576915
+  },
+  {
+    "board": "345872160",
+    "depth": 24,
+    "method": "misplaced",
+    "moves": 24,
+    "expanded": 18544,
+    "peak_queue": 9223,
+    "ms": 43.85937499955617
+  },
+  {
+    "board": "345872160",
+    "depth": 24,
+    "method": "manhattan",
+    "moves": 24,
+    "expanded": 2473,
+    "peak_queue": 1388,
+    "ms": 5.2710419995491975
+  },
+  {
+    "board": "046183725",
+    "depth": 24,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17259,
+    "ms": 57.672707999699924
+  },
+  {
+    "board": "046183725",
+    "depth": 24,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32487,
+    "ms": 64.7892500001035
+  },
+  {
+    "board": "046183725",
+    "depth": 24,
+    "method": "misplaced",
+    "moves": 24,
+    "expanded": 17687,
+    "peak_queue": 8800,
+    "ms": 43.925834000219766
+  },
+  {
+    "board": "046183725",
+    "depth": 24,
+    "method": "manhattan",
+    "moves": 24,
+    "expanded": 1557,
+    "peak_queue": 892,
+    "ms": 3.208915999493911
+  },
+  {
+    "board": "537684120",
+    "depth": 24,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17289,
+    "ms": 62.691082999663195
+  },
+  {
+    "board": "537684120",
+    "depth": 24,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 65.2042910005548
+  },
+  {
+    "board": "537684120",
+    "depth": 24,
+    "method": "misplaced",
+    "moves": 24,
+    "expanded": 17750,
+    "peak_queue": 9022,
+    "ms": 41.97854100038967
+  },
+  {
+    "board": "537684120",
+    "depth": 24,
+    "method": "manhattan",
+    "moves": 24,
+    "expanded": 1249,
+    "peak_queue": 719,
+    "ms": 2.5597499998184503
+  },
+  {
+    "board": "057263481",
+    "depth": 24,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17259,
+    "ms": 73.86004199997842
+  },
+  {
+    "board": "057263481",
+    "depth": 24,
+    "method": "dfs",
+    "moves": 17812,
+    "expanded": 18404,
+    "peak_queue": 13906,
+    "ms": 56.4507910003158
+  },
+  {
+    "board": "057263481",
+    "depth": 24,
+    "method": "misplaced",
+    "moves": 24,
+    "expanded": 17476,
+    "peak_queue": 8901,
+    "ms": 63.59566700029973
+  },
+  {
+    "board": "057263481",
+    "depth": 24,
+    "method": "manhattan",
+    "moves": 24,
+    "expanded": 1285,
+    "peak_queue": 729,
+    "ms": 2.824832999976934
+  },
+  {
+    "board": "430856712",
+    "depth": 24,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17289,
+    "ms": 63.40016600006493
+  },
+  {
+    "board": "430856712",
+    "depth": 24,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 66.05041700004222
+  },
+  {
+    "board": "430856712",
+    "depth": 24,
+    "method": "misplaced",
+    "moves": 24,
+    "expanded": 17345,
+    "peak_queue": 8723,
+    "ms": 42.33424999983981
+  },
+  {
+    "board": "430856712",
+    "depth": 24,
+    "method": "manhattan",
+    "moves": 24,
+    "expanded": 1179,
+    "peak_queue": 666,
+    "ms": 2.3782910002410063
+  },
+  {
+    "board": "810526473",
+    "depth": 28,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17289,
+    "ms": 63.593417000447516
+  },
+  {
+    "board": "810526473",
+    "depth": 28,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 64.61662499987142
+  },
+  {
+    "board": "810526473",
+    "depth": 28,
+    "method": "misplaced",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 19077,
+    "ms": 121.85258400040766
+  },
+  {
+    "board": "810526473",
+    "depth": 28,
+    "method": "manhattan",
+    "moves": 28,
+    "expanded": 7711,
+    "peak_queue": 3911,
+    "ms": 18.1199580001703
+  },
+  {
+    "board": "870416253",
+    "depth": 28,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17289,
+    "ms": 62.38420799945743
+  },
+  {
+    "board": "870416253",
+    "depth": 28,
+    "method": "dfs",
+    "moves": 42848,
+    "expanded": 46725,
+    "peak_queue": 30925,
+    "ms": 62.890415999390825
+  },
+  {
+    "board": "870416253",
+    "depth": 28,
+    "method": "misplaced",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 19323,
+    "ms": 123.28404199979559
+  },
+  {
+    "board": "870416253",
+    "depth": 28,
+    "method": "manhattan",
+    "moves": 28,
+    "expanded": 3315,
+    "peak_queue": 1736,
+    "ms": 7.359791999988374
+  },
+  {
+    "board": "350876142",
+    "depth": 28,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17289,
+    "ms": 64.71799999962968
+  },
+  {
+    "board": "350876142",
+    "depth": 28,
+    "method": "dfs",
+    "moves": 824,
+    "expanded": 843,
+    "peak_queue": 659,
+    "ms": 0.9514590001344914
+  },
+  {
+    "board": "350876142",
+    "depth": 28,
+    "method": "misplaced",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 19213,
+    "ms": 123.9129169998705
+  },
+  {
+    "board": "350876142",
+    "depth": 28,
+    "method": "manhattan",
+    "moves": 28,
+    "expanded": 9155,
+    "peak_queue": 4587,
+    "ms": 22.295208999821625
+  },
+  {
+    "board": "072851643",
+    "depth": 28,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17259,
+    "ms": 63.049708000107785
+  },
+  {
+    "board": "072851643",
+    "depth": 28,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32487,
+    "ms": 64.41633400027058
+  },
+  {
+    "board": "072851643",
+    "depth": 28,
+    "method": "misplaced",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 18686,
+    "ms": 124.44116700044106
+  },
+  {
+    "board": "072851643",
+    "depth": 28,
+    "method": "manhattan",
+    "moves": 28,
+    "expanded": 11092,
+    "peak_queue": 5387,
+    "ms": 26.302834000489383
+  },
+  {
+    "board": "146853027",
+    "depth": 28,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17259,
+    "ms": 65.34862500029703
+  },
+  {
+    "board": "146853027",
+    "depth": 28,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 64.76587499946618
+  },
+  {
+    "board": "146853027",
+    "depth": 28,
+    "method": "misplaced",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 19154,
+    "ms": 123.32033300026524
+  },
+  {
+    "board": "146853027",
+    "depth": 28,
+    "method": "manhattan",
+    "moves": 28,
+    "expanded": 7356,
+    "peak_queue": 3738,
+    "ms": 17.74741700046434
+  },
+  {
+    "board": "650874321",
+    "depth": 28,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17289,
+    "ms": 58.59912500000064
+  },
+  {
+    "board": "650874321",
+    "depth": 28,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32406,
+    "ms": 64.01725000068836
+  },
+  {
+    "board": "650874321",
+    "depth": 28,
+    "method": "misplaced",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 19226,
+    "ms": 118.89208399952622
+  },
+  {
+    "board": "650874321",
+    "depth": 28,
+    "method": "manhattan",
+    "moves": 28,
+    "expanded": 9509,
+    "peak_queue": 4797,
+    "ms": 23.160624999945867
+  },
+  {
+    "board": "056742813",
+    "depth": 28,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17259,
+    "ms": 62.76758300009533
+  },
+  {
+    "board": "056742813",
+    "depth": 28,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32487,
+    "ms": 64.40949999978329
+  },
+  {
+    "board": "056742813",
+    "depth": 28,
+    "method": "misplaced",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 19082,
+    "ms": 120.87516700012202
+  },
+  {
+    "board": "056742813",
+    "depth": 28,
+    "method": "manhattan",
+    "moves": 28,
+    "expanded": 6660,
+    "peak_queue": 3443,
+    "ms": 15.916665999611723
+  },
+  {
+    "board": "854763021",
+    "depth": 28,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17259,
+    "ms": 62.78512500011857
+  },
+  {
+    "board": "854763021",
+    "depth": 28,
+    "method": "dfs",
+    "moves": 40746,
+    "expanded": 44312,
+    "peak_queue": 29655,
+    "ms": 59.711666999646695
+  },
+  {
+    "board": "854763021",
+    "depth": 28,
+    "method": "misplaced",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 19103,
+    "ms": 125.92454199966596
+  },
+  {
+    "board": "854763021",
+    "depth": 28,
+    "method": "manhattan",
+    "moves": 28,
+    "expanded": 6358,
+    "peak_queue": 3316,
+    "ms": 14.796125000430038
+  },
+  {
+    "board": "853647120",
+    "depth": 28,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17289,
+    "ms": 63.3239170001616
+  },
+  {
+    "board": "853647120",
+    "depth": 28,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 63.56466600027488
+  },
+  {
+    "board": "853647120",
+    "depth": 28,
+    "method": "misplaced",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 18954,
+    "ms": 120.94333299955906
+  },
+  {
+    "board": "853647120",
+    "depth": 28,
+    "method": "manhattan",
+    "moves": 28,
+    "expanded": 7242,
+    "peak_queue": 3819,
+    "ms": 16.260999999758496
+  },
+  {
+    "board": "865742013",
+    "depth": 28,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17259,
+    "ms": 61.086374999831605
+  },
+  {
+    "board": "865742013",
+    "depth": 28,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 62.22829099988303
+  },
+  {
+    "board": "865742013",
+    "depth": 28,
+    "method": "misplaced",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 18993,
+    "ms": 116.62483300005988
+  },
+  {
+    "board": "865742013",
+    "depth": 28,
+    "method": "manhattan",
+    "moves": 28,
+    "expanded": 8486,
+    "peak_queue": 4270,
+    "ms": 20.090333000553073
+  },
+  {
+    "board": "583716240",
+    "depth": 28,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17289,
+    "ms": 63.939958000446495
+  },
+  {
+    "board": "583716240",
+    "depth": 28,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 64.4937500001106
+  },
+  {
+    "board": "583716240",
+    "depth": 28,
+    "method": "misplaced",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 19489,
+    "ms": 122.64862499978335
+  },
+  {
+    "board": "583716240",
+    "depth": 28,
+    "method": "manhattan",
+    "moves": 28,
+    "expanded": 5054,
+    "peak_queue": 2693,
+    "ms": 11.68820900056744
+  },
+  {
+    "board": "147583026",
+    "depth": 28,
+    "method": "bfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 17259,
+    "ms": 61.38387499959208
+  },
+  {
+    "board": "147583026",
+    "depth": 28,
+    "method": "dfs",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 32236,
+    "ms": 63.70033399980457
+  },
+  {
+    "board": "147583026",
+    "depth": 28,
+    "method": "misplaced",
+    "moves": null,
+    "expanded": 50000,
+    "peak_queue": 19011,
+    "ms": 123.65991599926929
+  },
+  {
+    "board": "147583026",
+    "depth": 28,
+    "method": "manhattan",
+    "moves": 28,
+    "expanded": 7283,
+    "peak_queue": 3763,
+    "ms": 18.17720899998676
+  }
+]
