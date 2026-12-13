@@ -1,5 +1,5 @@
 # Qwen3-14B decode: eager (dynamic cache) vs static cache vs static cache + CUDA graph
-# python bench_qwen.py --model /path/to/Qwen3-14B --out ../results
+# python3 bench_qwen.py --out ../results
 import argparse
 import json
 import time
@@ -83,7 +83,8 @@ def main():
     emb = model.get_input_embeddings().weight.numel()
     tied = getattr(model.config, "tie_word_embeddings", False)
     read_params = n_params if tied else n_params - emb
-    res = {"model": args.model, "params": n_params, "params_read_per_step": read_params,
+    model_id = Path(args.model).resolve().name if Path(args.model).is_dir() else args.model
+    res = {"model": model_id, "params": n_params, "params_read_per_step": read_params,
            "weight_gb": read_params * 2 / 1e9, "runs": []}
     dec = Path(args.out) / "decode_results.json"
     if dec.exists():

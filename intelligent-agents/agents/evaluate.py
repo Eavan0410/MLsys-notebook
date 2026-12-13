@@ -78,7 +78,7 @@ def summarize(rows):
 
 
 def main():
-    file = Path(os.environ["COURSE"]) / "hw/coding hw/C5/coms4701-project-starter.zip"
+    file = Path(os.getenv("COURSE") or Path(__file__).resolve().parents[1] / "data") / "hw/coding hw/C5/coms4701-project-starter.zip"
     with ZipFile(file) as z:
         runs = json.loads(z.read("coms4701-project/data/runs.json"))
     groups = {}

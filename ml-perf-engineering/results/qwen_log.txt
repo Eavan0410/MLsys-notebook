@@ -1,6 +1,6 @@
 [transformers] `torch_dtype` is deprecated! Use `dtype` instead!
 Loading weights:   0%|          | 0/443 [00:00<?, ?it/s]Loading weights: 100%|██████████| 443/443 [00:00<00:00, 18775.66it/s]
-/usr/local/miniconda3/envs/py312/lib/python3.12/site-packages/torch/nn/modules/module.py:1789: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3ForCausalLM.forward`. Use `cache` instead.
+torch/nn/modules/module.py:1789: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3ForCausalLM.forward`. Use `cache` instead.
   return forward_call(*args, **kwargs)
 [transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
 USDT:2026-12-09 11:26:12 3131:3131 SyncActivityProfilerHandler.cpp:52] profiler_start

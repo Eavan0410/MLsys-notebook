@@ -11,7 +11,9 @@ data/hf/
 .pytest_cache/
 build/
 
-/intelligent-agents/**/.venv/
+.venv/
+/intelligent-agents/data/
+/ml-perf-engineering/models/
 /intelligent-agents/**/*.csv
 /intelligent-agents/**/*.zip
 /intelligent-agents/**/runs.json

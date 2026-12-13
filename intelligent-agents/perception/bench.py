@@ -46,7 +46,7 @@ def predict(model, x):
 
 def main():
     torch.set_num_threads(4)
-    folder = Path(os.environ["COURSE"]) / "hw/coding hw/C3"
+    folder = Path(os.getenv("COURSE") or Path(__file__).resolve().parents[1] / "data") / "hw/coding hw/C3"
     x, a = load(folder / "train.csv")
     test, b = load(folder / "test.csv")
     labels = sorted(map(int, np.unique(a)))

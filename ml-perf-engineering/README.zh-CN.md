@@ -237,16 +237,18 @@ figures/      make_figures.py 和图
 ```
 
 ```bash
-pip install -r requirements.txt
-QWEN_MODEL=/path/to/Qwen3-14B ./run_all.sh    # 本 README 的所有数字，RTX 4090 上约 1 小时
-cd inference && python -m pytest -q          # 量化、KV cache、静态 decode 的 CPU 测试
-cd figures && python make_figures.py
+python3 -m pip install -r requirements.txt
+./run_all.sh
+(cd inference && python3 -m pytest -q)          # 量化、KV cache、静态 decode 的 CPU 测试
+(cd figures && python3 make_figures.py)
 ```
 
-SGLang 参照不在 `run_all.sh` 里，因为它需要单独的环境：
-`QWEN_MODEL=/path/to/Qwen3-14B ./inference/bench_sglang.sh` 会写出 `results/sglang.jsonl`。
+两个脚本默认使用当前环境的 `python3` 和模型 ID `Qwen/Qwen3-14B`。用 `PYTHON` 可指定解释器。使用本地权重时，两次运行都可设置 `QWEN_MODEL=./models/Qwen3-14B`，相对路径以项目目录为准。若 MKL 安装在 Python 环境之外，可通过 `MKLROOT` 指定。
 
-每个 benchmark 也会在结果旁边写一份日志（例如 `results/qwen_log.txt`）。
+SGLang 参照不在 `run_all.sh` 里，因为它需要单独的环境：
+`./inference/bench_sglang.sh` 会写出 `results/sglang.jsonl`。
+
+已从发布的日志与模型元数据中移除机器特有的路径前缀。每个 benchmark 也会在结果旁边写一份日志（例如 `results/qwen_log.txt`）。
 
 ## 来源
 

@@ -1,5 +1,5 @@
 {
- "model": "/model/ModelScope/Qwen/Qwen3-14B",
+ "model": "Qwen3-14B",
  "params": 14768307200,
  "params_read_per_step": 13990394880,
  "weight_gb": 27.98078976,

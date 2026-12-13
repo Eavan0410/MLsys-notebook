@@ -117,7 +117,7 @@ For seed 4701 trained through length 10, the first nine symbols were correct in 
 
 Training through length 12 fixed those 512 examples. At length 16 it still failed every exact match. I kept the architecture, batch size and 1,500 updates fixed. The wider range changed the examples and increased the expected number of training tokens. I only ran that control once.
 
-I implemented one encoder and one decoder block. The decoder masks future positions before softmax and reads the encoder through cross-attention. I compared attention outputs and gradients with PyTorch SDPA, then changed the suffix of a decoder input and checked that earlier logits stayed the same.
+I implemented one encoder block and one decoder block following the [original Transformer paper](https://arxiv.org/abs/1706.03762). The decoder masks future positions before softmax and reads the encoder through cross-attention. I compared attention outputs and gradients with PyTorch SDPA, then changed the suffix of a decoder input and checked that earlier logits stayed the same.
 
 [Model and generation](transformer/copy_task.py) · [Four runs and position counts](results/copy.json)
 
@@ -125,7 +125,7 @@ I implemented one encoder and one decoder block. The decoder masks future positi
 
 I used 420 **course-provided reference runs** of Claude Haiku 4.5. Each configuration has 35 tasks and three trials per task. I wrote the analysis and a small local tool example. I did not run a live model.
 
-The greedy policy can call one tool and cannot ask the user for another message. ReAct can ask questions, inspect tool replies and act again. This matters if an agent has to look up an order before changing it.
+The greedy policy can call one tool and cannot ask the user for another message. [ReAct](https://arxiv.org/abs/2210.03629) can ask questions, inspect tool replies and act again. This matters if an agent has to look up an order before changing it.
 
 | Policy | Complete | Ask | Multi | Overall | Passed all 3 / 35 | USD per success |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -146,7 +146,7 @@ With tool faults, ReAct passed 87 of 105 trials, yet only 22 of 35 tasks passed 
 
 ## 7. Back to 2048: can I learn those three weights?
 
-The AlphaGo lecture gave me a small experiment I could try with my existing code. I kept the search tree and replaced only the score at its leaves. I collected 37,878 boards from 60 games played by the hand-tuned one-move player. For each board I summed the points earned over the **next 16 moves**, excluding the move that produced the board. Then I fitted a linear regression.
+The lecture on [AlphaGo](https://doi.org/10.1038/nature16961) gave me a small experiment I could try with my existing code. I kept the search tree and replaced only the score at its leaves. I collected 37,878 boards from 60 games played by the hand-tuned one-move player. For each board I summed the points earned over the **next 16 moves**, excluding the move that produced the board. Then I fitted a linear regression.
 
 ### Why did the fit give an empty square −30.89 points?
 
@@ -210,22 +210,18 @@ I ran these experiments on a Mac CPU with Python 3.11.18, PyTorch 2.15.0, NumPy 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
 ./run_all.sh tests
 ./run_all.sh figures
 ./run_all.sh public
 ```
 
-Use `./run_all.sh models` for the tree, forest and MLP comparison alone. The public run regenerates search, 2048 and the four copy runs. It uses the included image and retail summaries for those plots. With authorized course inputs, use `COURSE=/path/to/AI ./run_all.sh all`.
+Use `./run_all.sh models` for the tree, forest and MLP comparison alone. The public run regenerates search, 2048 and the four copy runs. It uses the included image and retail summaries for those plots. With authorized course inputs, use `COURSE=./data ./run_all.sh all`.
 
 <details>
 <summary>Experiment settings, input files and result checks</summary>
 
-All paths are relative to this project. The default shell runner uses `python3`. Set `PYTHON` to an interpreter path to override it. For example, on the original machine:
-
-```bash
-SKLEARN_PYTHON=/opt/anaconda3/bin/python PYTHON=/opt/anaconda3/envs/hpf/bin/python COURSE="$HOME/Desktop/AI" ./run_all.sh all
-```
+Run from the project directory. The runner uses `python3` from the active environment. Set `PYTHON` to override it. The decision tree, forest and MLP default to the same interpreter unless you set `SKLEARN_PYTHON`. Relative input paths resolve from this project directory.
 
 | Command | New output in results/ | Inputs |
 | --- | --- | --- |
@@ -241,7 +237,7 @@ All benchmark modes redraw the figures at the end. Run in a clean working tree i
 
 ### Course inputs
 
-The default COURSE is `$HOME/Desktop/AI`. Use authorized local copies only. Do not commit the course files, solution templates, personal identifiers, messages or private traces.
+`COURSE` points to the directory containing `hw/` and defaults to `./data`. Use authorized local copies only. Do not commit the course files, solution templates, personal identifiers, messages or private traces.
 
 - `$COURSE/hw/coding hw/C3/train.csv` and `test.csv` contain a label followed by 784 grayscale pixels. The published run has 24 observed labels. Class IDs follow the original alphabet numbering.
 - `$COURSE/hw/coding hw/C5/coms4701-project-starter.zip` must contain `coms4701-project/data/runs.json`. The analyzer reads JSON directly from the archive. It never executes starter code.
@@ -258,7 +254,7 @@ The image benchmark uses a PyTorch rewrite for the MLP and CNN. The copy benchma
 
 At turns 0, 25, 50 and so on I keep boards with at least two legal choices. For each board, every candidate gets the same 16 random streams. Each continuation starts with a spawn, then uses the original hand-tuned policy. The field `chosen` is the average future score excluding the candidate move. Add `immediate` to include that merge. The simulation stops after 16 further moves or game over. The field `best` is the maximum sampled mean across legal moves, subject to sampling noise. These boards within a game are correlated.
 
-**Nonlinear models.** Use `./run_all.sh models` after installing requirements. On the original Mac, scikit-learn 1.7.2 and NumPy 2.3.5 were in a separate Python 3.13 environment. Set SKLEARN_PYTHON to select that environment if necessary. The original training and evaluation boards are regenerated using the same hand-tuned policy. Inputs are snake score, empty count and adjacent matching pairs. Board mass enters the scaled label and the conversion back to points for MAE only. Both targets exclude the immediate reward.
+**Nonlinear models.** Use `./run_all.sh models` after installing requirements. I used scikit-learn 1.7.2 and NumPy 2.3.5 with Python 3.13 for these regressors. The original training and evaluation boards are regenerated using the same hand-tuned policy. Inputs are snake score, empty count and adjacent matching pairs. Board mass enters the scaled label and the conversion back to points for MAE only. Both targets exclude the immediate reward.
 
 | Regressor | Fixed settings |
 | --- | --- |
@@ -286,20 +282,4 @@ The runner checks batched scores against direct enumeration and replays two seed
 
 ## Sources
 
-Columbia COMS W4701, Fall 2026, Ansaf Salleb-Aouissi and Adam Lin. I adapted five coding assignments, four conceptual assignments, lectures and my Week 1–10 notes.
-
-<details>
-<summary>Course map and references</summary>
-
-| Material | What carries into this study |
-| --- | --- |
-| Lectures 1–5, Weeks 1–3, conceptual HW1, C1 | PEAS, graph search and consistent lower bounds. Exact distance sampling and capped comparisons extend the puzzle exercise. |
-| Lectures 6–9, Weeks 3–5, conceptual HW2–3, C2 | The distinction between a worst-case branch and marginalizing a random variable motivates the two placement rules. CSP and Bayes nets provide context without a separate solver here. |
-| Lectures 10–17, Weeks 6–10, conceptual HW3–4, C3 | Holdout evaluation, least squares, nonlinear decision boundaries, softmax and shared visual filters. The linear 2048 fit and image comparison are new experiments. |
-| Lecture 18a, Week 10, C4 | Attention, residual paths, shifted targets and sequence generation. Added length extrapolation and gradient checks. |
-| Lectures 19–21, Week 10, C5 | Actions require feedback and oversight. A tool can retrieve information or change external state. A revision check illustrates the difference. No RAG benchmark or live deployment is claimed. |
-| Lecture 22, slide 11 | Search and learning meet through a learned leaf evaluation. The game and learning objective differ from AlphaGo. |
-
-Further reading: [Attention Is All You Need](https://arxiv.org/abs/1706.03762), [ReAct](https://arxiv.org/abs/2210.03629), [Mastering the game of Go with deep neural networks and tree search](https://doi.org/10.1038/nature16961).
-
-</details>
+This project grew out of the assignments for Artificial Intelligence (COMS W4701, Columbia University, Fall 2026), taught by Ansaf Salleb-Aouissi and Adam Lin. I compared evaluation functions for 2048, tested how well a Transformer copied longer sequences, and analyzed the customer service agent traces provided in the course.

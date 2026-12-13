@@ -1,4 +1,4 @@
-/root/MLsys-notebook/hpml/ml-perf-engineering/inference/bench_compression.py:203: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+inference/bench_compression.py:203: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
   Wc = Wp.to_sparse_csr()
 TinyGPT 102,016 params, eval loss 0.315
 config            loss       KL     bytes

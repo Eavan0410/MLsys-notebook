@@ -117,7 +117,7 @@ MLP 的测试准确率提高了 6.8 个百分点。到了第 24 轮，它已经�
 
 把训练长度上限提高到 12 后，同一批 512 条全部正确。但继续加到 16，还是没有一条完整复制成功。这个对照只跑了一次。网络结构、批大小和 1,500 次参数更新保持一致，训练样本随长度范围改变，平均每批也会看到更多 token。
 
-模型里我各写了一层编码器和解码器。解码器在自注意力的 softmax 前屏蔽未来位置，通过交叉注意力读取编码器输出。我把注意力的前向结果和梯度与 PyTorch SDPA 对照，还改动了解码器输入的后半段，检查前面的 logits 是否保持不变。
+我参考 [Transformer 原论文](https://arxiv.org/abs/1706.03762)，各实现了一层编码器和解码器。解码器在自注意力的 softmax 前屏蔽未来位置，通过交叉注意力读取编码器输出。我把注意力的前向结果和梯度与 PyTorch SDPA 对照，还改动了解码器输入的后半段，检查前面的 logits 是否保持不变。
 
 [模型与生成](transformer/copy_task.py) · [四次训练和逐位置统计](results/copy.json)
 
@@ -125,7 +125,7 @@ MLP 的测试准确率提高了 6.8 个百分点。到了第 24 轮，它已经�
 
 这部分用了**课程提供的 420 次 Claude Haiku 4.5 参考运行记录**。每种配置有 35 个任务，每个任务重复 3 次。我写了离线分析和一个本地工具调用示例，没有在线调用模型。
 
-Greedy 最多调用一次工具，也不能再向用户获取一条回复。ReAct 可以追问、查看工具返回值，再决定下一步。如果要先查订单再改订单，这个区别直接影响任务能不能完成。
+Greedy 最多调用一次工具，也不能再向用户获取一条回复。[ReAct](https://arxiv.org/abs/2210.03629) 可以追问、查看工具返回值，再决定下一步。如果要先查订单再改订单，这个区别直接影响任务能不能完成。
 
 | 策略 | 信息完整 | 需要追问 | 多步任务 | 总通过数 | 三次全通过 / 35 | 每次成功成本（美元） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -146,7 +146,7 @@ Greedy 最多调用一次工具，也不能再向用户获取一条回复。ReAc
 
 ## 7. 回到 2048，三个权重能从数据里学出来吗？
 
-讲 AlphaGo 时，课上提到可以让模型评价搜索树末端的局面。我想用已有的 2048 代码试一下，保持搜索过程不变，只换掉叶子上的评分函数。
+讲 [AlphaGo](https://doi.org/10.1038/nature16961) 时，课上提到可以让模型评价搜索树末端的局面。我想用已有的 2048 代码试一下，保持搜索过程不变，只换掉叶子上的评分函数。
 
 我让手调的一步玩家打了 60 局，收集 37,878 个移动后的棋盘。每个棋盘的标签是从**下一步**开始的 16 步合并得分，刚才这一步拿到的分不算在内。然后用原来的三个特征做线性回归。
 
@@ -212,13 +212,13 @@ Greedy 最多调用一次工具，也不能再向用户获取一条回复。ReAc
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
 ./run_all.sh tests
 ./run_all.sh figures
 ./run_all.sh public
 ```
 
-单独复现树模型和 MLP 对照可用 `./run_all.sh models`。公开实验会重跑搜索、2048 和四组序列复制。图像与客服部分使用随项目附带的统计结果重画图。有课程数据时，可用 `COURSE=/path/to/AI ./run_all.sh all` 重跑全部实验。
+单独复现树模型和 MLP 对照可用 `./run_all.sh models`。公开实验会重跑搜索、2048 和四组序列复制。图像与客服部分使用随项目附带的统计结果重画图。有课程数据时，可用 `COURSE=./data ./run_all.sh all` 重跑全部实验。
 
 <details>
 <summary>复现实验所需的数据和参数</summary>
@@ -235,7 +235,7 @@ pip install -r requirements.txt
 | `./run_all.sh private` | 手语分类和客服记录分析 |
 | `./run_all.sh all` | 全部实验和十份 JSON 结果 |
 
-课程数据默认从 `$HOME/Desktop/AI` 读取，使用 `COURSE` 可以更换路径。图像分类需要 `$COURSE/hw/coding hw/C3/train.csv` 和同目录的 `test.csv`。客服分析读取 `$COURSE/hw/coding hw/C5/coms4701-project-starter.zip` 中的 `coms4701-project/data/runs.json`。请使用有权限的本地副本。无需 API 密钥或 GPU。
+课程数据默认从 `./data` 读取，可将 `COURSE` 设为包含 `hw/` 的目录。相对路径以项目目录为准。图像分类需要 `$COURSE/hw/coding hw/C3/train.csv` 和同目录的 `test.csv`。客服分析读取 `$COURSE/hw/coding hw/C5/coms4701-project-starter.zip` 中的 `coms4701-project/data/runs.json`。请使用有权限的本地副本。无需 API 密钥或 GPU。
 
 重跑会更新对应结果和图，正文表格保留本次实验的数字。完整的随机种子、网络设置、抽样方式和指标定义见[英文版复现说明](README.md#reproduce-the-results)。
 
@@ -243,6 +243,4 @@ pip install -r requirements.txt
 
 ## 来源
 
-哥伦比亚大学 COMS W4701，2026 秋季，Ansaf Salleb-Aouissi 和 Adam Lin。基于五次编程作业、四次概念作业、课件和第 1–10 周笔记重新设计实验。
-
-[课程知识点与参考文献](README.md#sources)
+这个项目源于哥伦比亚大学 2026 年秋季的人工智能课程（COMS W4701，授课教师为 Ansaf Salleb-Aouissi 和 Adam Lin）。在原作业的基础上，我比较了 2048 的几种评价函数，测试了 Transformer 在更长序列上的表现，并分析了课程提供的客服智能体运行记录。

@@ -269,16 +269,18 @@ figures/      make_figures.py and the plots
 ```
 
 ```bash
-pip install -r requirements.txt
-QWEN_MODEL=/path/to/Qwen3-14B ./run_all.sh    # every number in this README, ~1 h on an RTX 4090
-cd inference && python -m pytest -q          # CPU tests for quantization, KV caches, static decode
-cd figures && python make_figures.py
+python3 -m pip install -r requirements.txt
+./run_all.sh
+(cd inference && python3 -m pytest -q)          # CPU tests for quantization, KV caches, static decode
+(cd figures && python3 make_figures.py)
 ```
 
-The SGLang reference is not part of `run_all.sh`, because it needs its own environment:
-`QWEN_MODEL=/path/to/Qwen3-14B ./inference/bench_sglang.sh` writes `results/sglang.jsonl`.
+Both scripts use `python3` from the active environment and default to `Qwen/Qwen3-14B`. Set `PYTHON` to select another interpreter. To use local weights, set `QWEN_MODEL=./models/Qwen3-14B` for both runs. Relative model paths start at the project directory. Set `MKLROOT` if MKL is outside the selected Python environment.
 
-Each benchmark also writes a log next to its results (for example `results/qwen_log.txt`).
+The SGLang reference is not part of `run_all.sh`, because it needs its own environment:
+`./inference/bench_sglang.sh` writes `results/sglang.jsonl`.
+
+Machine-specific path prefixes were removed from the published logs and model metadata. Each benchmark also writes a log next to its results (for example `results/qwen_log.txt`).
 
 ## Origin
 
